@@ -19,11 +19,19 @@
 #   GO_CACHED_GAF=/runs/inputs/goa_human.gaf.gz GO_CACHED_OBO=/runs/inputs/go.obo \
 #       .../run_go_only_test.sh /runs/go_cached
 #
+# Options (environment, all off by default):
+#   GO_STOP_AFTER_CREATEGO=1  run the GO block only up to translation, then the block's own
+#                             UniProt GOALL "cat" lines (needs no UniProt web service)
+#   LEGACY_REPO=/legacy       take create_genesets_release.sh and GenesetTools.jar from another
+#                             checkout (e.g. master, to reproduce on the unfixed revision)
+#   GO_CACHED_GAF may be gzipped or plain; GO_CACHED_OBO is copied to go.obo, so pointing it at
+#   go-basic.obo is what downloading go-basic.obo in download_GOhuman_data would do.
+#
 # Exit status: 0 if every expected GMT exists and is non-empty, 1 otherwise.
 
 set -u
 OUT=${1:?usage: run_go_only_test.sh OUTPUT_DIR}
-TOOLDIR=$(cd "$(dirname "$0")/../GeneSetTools" && pwd)
+TOOLDIR=$(cd "${LEGACY_REPO:-$(dirname "$0")/..}/GeneSetTools" && pwd)
 RELEASE_SCRIPT=${TOOLDIR}/create_genesets_release.sh
 
 if [ -e "${TOOLDIR}/slack_webhook" ]; then
@@ -52,18 +60,32 @@ if ! grep -q "download_GOhuman_data" "${GOBLOCK}" ; then
 	echo "could not find the Human GO block in ${RELEASE_SCRIPT}"
 	exit 2
 fi
+if [ "${GO_STOP_AFTER_CREATEGO:-0}" = 1 ]; then
+	# keep the block up to the translation loop, then the block's own UniProt GOALL lines
+	{ awk '/^for file in \*UniProt\.gmt; do/{exit} {print}' "${GOBLOCK}"
+	  grep -E '^cat \*_\$\{(WITHIEA|NOIEA)\}\*UniProt\.gmt > Human_GOALL_' "${GOBLOCK}"; } > "${GOBLOCK}.cut"
+	if [ "$(grep -c '^cat .*UniProt.gmt > Human_GOALL_' "${GOBLOCK}.cut")" -ne 2 ]; then
+		echo "could not find the two UniProt GOALL lines in the GO block"; exit 2
+	fi
+	mv "${GOBLOCK}.cut" "${GOBLOCK}"
+fi
 
 MODE=live
 if [ -n "${GO_CACHED_GAF:-}" ]; then MODE=cached; fi
 
 {
 	echo "mode=${MODE}"
+	echo "stop_after_createGo=${GO_STOP_AFTER_CREATEGO:-0}"
+	echo "legacy_repo=${LEGACY_REPO:-this checkout}"
+	echo "cached_gaf=${GO_CACHED_GAF:-}"
+	echo "cached_obo=${GO_CACHED_OBO:-}"
 	echo "started=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 	echo "release_script_sha256=$(sha256sum "${RELEASE_SCRIPT}" | cut -d' ' -f1)"
 	echo "functions_sha256=$(sha256sum "${FUNCS}" | cut -d' ' -f1)"
 	echo "go_block_sha256=$(sha256sum "${GOBLOCK}" | cut -d' ' -f1)"
 	echo "jar_sha256=$(sha256sum "${TOOLDIR}/GenesetTools.jar" | cut -d' ' -f1)"
 	# the image's git (Ubuntu 20.04) rejects a repo owned by another user, so read .git directly
+	echo "harness_sha256=$(sha256sum "$0" | cut -d' ' -f1)"
 	head_ref=$(cat "${TOOLDIR}/../.git/HEAD" 2>/dev/null)
 	case "$head_ref" in
 		ref:*) ref=${head_ref#ref: }
@@ -97,7 +119,10 @@ if [ "${MODE}" = cached ]; then
 	# same file names the live download writes; only the source of the bytes differs
 	function download_GOhuman_data {
 		echo "[cached GO inputs: ${GO_CACHED_GAF} ${GO_CACHED_OBO}]"
-		cp "${GO_CACHED_GAF}" "${GOSRC}/gene_association.goa_human.gz"
+		case "${GO_CACHED_GAF}" in
+			*.gz) cp "${GO_CACHED_GAF}" "${GOSRC}/gene_association.goa_human.gz" ;;
+			*)    cp "${GO_CACHED_GAF}" "${GOSRC}/gene_association.goa_human" ;;
+		esac
 		cp "${GO_CACHED_OBO}" "${GOSRC}/go.obo"
 		echo "GO_Human (cached) ${GO_CACHED_GAF}" > "${VERSIONS}/GO_Human.txt"
 		echo "GO_OBO_FILE (cached) ${GO_CACHED_OBO}" > "${VERSIONS}/GO_OBO_FILE.txt"
@@ -119,7 +144,17 @@ cp "${SOURCE}/GO/go.obo" "${OUT}/inputs/go.obo" 2>/dev/null
 # --- check the outputs ---------------------------------------------------------
 status=0
 : > "${OUT}/gmt_counts.tsv"
-for idtype in UniProt entrezgene symbol ensembl; do
+if [ "${GO_STOP_AFTER_CREATEGO:-0}" = 1 ]; then
+	for f in "${SOURCE}"/GO/Human_GO*UniProt.gmt; do
+		if [ ! -s "$f" ]; then echo "EMPTY OR MISSING: $f"; status=1; continue; fi
+		printf "%s\t%s\t%s\n" "${f#${OUT}/}" "$(wc -l < "$f")" \
+			"$(cut -f1 "$f" | awk -F% '{print $NF}' | sort -u | wc -l)" >> "${OUT}/gmt_counts.tsv"
+	done
+	expected=8   # 3 branches x 2 IEA settings + 2 GOALL
+else
+	expected=32
+fi
+for idtype in $( [ "${GO_STOP_AFTER_CREATEGO:-0}" = 1 ] || echo UniProt entrezgene symbol ensembl ); do
 	for f in "${OUTPUTDIR}"/${idtype}/GO/Human_GO*.gmt; do
 		if [ ! -s "$f" ]; then
 			echo "EMPTY OR MISSING: $f"; status=1; continue
@@ -129,8 +164,8 @@ for idtype in UniProt entrezgene symbol ensembl; do
 	done
 done
 n=$(wc -l < "${OUT}/gmt_counts.tsv")
-if [ "$n" -ne 32 ]; then
-	echo "expected 32 GO GMT files (8 per ID type), found $n"; status=1
+if [ "$n" -ne "$expected" ]; then
+	echo "expected $expected GO GMT files, found $n"; status=1
 fi
 
 {
