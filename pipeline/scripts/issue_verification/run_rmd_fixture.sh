@@ -5,9 +5,9 @@
 #
 #   run_rmd_fixture.sh RUN_ID REVISION CASE IMAGE OUT_ROOT
 #
-# CASE partial | unreachable | untrusted.  IMAGE: the production summaries base image
+# CASE partial | complete | unreachable | untrusted.  IMAGE: the production summaries base image
 # (risserlin/bcb420-base-image:winter2022, R 4.1.2) or an R >= 4.3 image for #44.
-# For 'partial' the fake site's certificate is added to the container's CA store
+# For 'partial' and 'complete' the fake site's certificate is added to the container's CA store
 # (update-ca-certificates); for 'untrusted' it is not.
 set -uo pipefail
 ID=$1; REV=$2; CASE=$3; IMAGE=$4; ROOT=$(mkdir -p "$5" && cd "$5" && pwd)
@@ -28,7 +28,7 @@ fi
 cat > "$D/inner.sh" <<'INNER'
 set -u
 echo '127.0.0.1 download.baderlab.org' >> /etc/hosts
-if [ "$CASE" = partial ]; then
+if [ "$CASE" = partial ] || [ "$CASE" = complete ]; then
 	cp /certs/site.pem /usr/local/share/ca-certificates/fake_download_site.crt
 	update-ca-certificates > /evidence/update_ca.log 2>&1
 fi

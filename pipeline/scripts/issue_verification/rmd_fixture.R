@@ -12,6 +12,8 @@
 # CASE  partial     certificate trusted by the system store; render the report
 #       unreachable no server at all; render the report
 #       untrusted   certificate NOT trusted (self-signed); render the report
+#       complete    as partial, but the partial newest release is taken off the site, so
+#                   every listed release is a good one (isolates #44 from #47)
 args <- commandArgs(TRUE)
 rmd <- args[1]; harness <- args[2]; out <- args[3]; case <- args[4]; cert <- args[5]; key <- args[6]
 dir.create(out, recursive = TRUE, showWarnings = FALSE)
@@ -27,6 +29,11 @@ if (is.na(a) || is.na(b)) stop("could not find the fake-site block in ", harness
 eval(parse(text = h[a:b]))
 srv <- file.path(out, "srv"); dir.create(srv, showWarnings = FALSE)
 file.symlink(site, file.path(srv, "EM_Genesets"))
+if (case == "complete") {
+  unlink(file.path(site, "November_01_2026"), recursive = TRUE)
+  idx <- readLines(file.path(site, "index.html"))
+  writeLines(idx[!grepl("November_01_2026", idx, fixed = TRUE)], file.path(site, "index.html"))
+}
 note("site_block_lines", sprintf("%d-%d of %s", a, b, basename(harness)))
 
 if (case != "unreachable") {
