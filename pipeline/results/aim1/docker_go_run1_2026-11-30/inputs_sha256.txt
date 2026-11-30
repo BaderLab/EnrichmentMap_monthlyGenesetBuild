@@ -1,0 +1,2 @@
+ae23c8d79a20f90c495428e98ea4897c26d9d78daa96ad8a64cef6790ca2f570  gene_association.goa_human
+d3593751d885ca160b2ab7baf6c7eccd88ca3c4599f79436c674bad661095ff0  go.obo

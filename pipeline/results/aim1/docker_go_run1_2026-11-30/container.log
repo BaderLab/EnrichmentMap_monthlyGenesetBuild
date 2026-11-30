@@ -1,0 +1,9 @@
+[Downloading current Go Human EBI data]
+cat: /code/GeneSetTools/slack_webhook: No such file or directory
+curl: no URL specified!
+curl: try 'curl --help' or 'curl --manual' for more information
+[Downloading current GO OBO file]
+cat: /code/GeneSetTools/slack_webhook: No such file or directory
+curl: no URL specified!
+curl: try 'curl --help' or 'curl --manual' for more information
+ERROR: translating Human_GO_bp_no_GO_iea_UniProt.gmt from UniProt to symbol failed (see translate_process.err)
