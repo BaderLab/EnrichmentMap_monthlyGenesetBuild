@@ -1,0 +1,4 @@
+source	method	gene_sets	memberships	mapped_memberships	valid_memberships	invalid_memberships	sets_with_0_mapped	sets_below_15_out_genes
+GO_2026-11-30	uniprot_file	21182	1416199	1397423	1396708	267	17	15039
+GO_2026-11-30	bridgedb	21182	1416199	1389552	1388807	339	36	15042
+GO_2026-11-30	ensembl116	21182	1416199	1394647	1393821	133	22	15017

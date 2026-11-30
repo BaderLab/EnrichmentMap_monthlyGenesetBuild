@@ -1,0 +1,3 @@
+source	method	gene_sets	memberships	mapped_memberships	valid_memberships	invalid_memberships	sets_with_0_mapped	sets_below_15_out_genes
+KEGG_2011	uniprot_file	236	17190	16684	16666	18	0	24
+KEGG_2011	bridgedb	236	17190	16523	16522	1	0	25

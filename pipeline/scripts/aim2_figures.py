@@ -74,9 +74,9 @@ def paired(df, before, after, outdir):
         ax.set_xlabel(f"after: {after}")
         ax.set_ylabel(f"before: {before}")
         ax.grid(False)
-        ax.set_title(f"{src}: same {len(b):,} IDs, status before → after", loc="left")
-        fig.text(0, -0.04, "Off-diagonal cells are IDs whose status changed. Truth = pinned HGNC complete set; "
-                 "'no truth' = HGNC cannot place the ID.", fontsize=7.5, color=TEXT2)
+        ax.set_title(f"{src}: same {len(b):,} IDs, status before → after\n", loc="left")
+        ax.text(0, 1.015, "Off-diagonal cells changed status. Truth = pinned HGNC complete set; "
+                "'no truth' = HGNC cannot place the ID.", transform=ax.transAxes, fontsize=7.5, color=TEXT2)
         fig.savefig(Path(outdir) / f"mapping_paired_{src}.png")
         plt.close(fig)
 
@@ -124,7 +124,7 @@ def impact(results, before, after, outdir):
         for x, v in clipped.items():
             ax.annotate(f"{v:,}", (x, v), xytext=(0, 2), textcoords="offset points", ha="center",
                         fontsize=7, color=TEXT2)
-        ax.set_xlabel(f"change in valid members ({after} − {before}); ends clipped at ±10")
+        ax.set_xlabel("change in valid members (after − before), clipped at ±10")
         ax.set_ylabel("gene sets (log)")
         ax.set_title(f"{src}: {len(m):,} gene sets", loc="left")
         ax.text(0.98, 0.97, f"gained ≥1: {int((d > 0).sum()):,}\nlost ≥1: {int((d < 0).sum()):,}\n"
@@ -138,7 +138,8 @@ def impact(results, before, after, outdir):
         top = m.assign(delta=d).sort_values("delta")
         pd.concat([top.head(15), top.tail(15)]).to_csv(Path(outdir) / f"geneset_extremes_{src}.tsv",
                                                       sep="\t", index=False)
-    fig.suptitle(f"Usable gene-set members: {after} vs {before}", x=0.01, y=1.06, ha="left", fontweight="bold")
+    fig.suptitle(f"Usable gene-set members, before = {before}, after = {after}", x=0.01, y=1.06, ha="left",
+                 fontweight="bold")
     fig.text(0.01, -0.04, f"Valid member = input ID mapped to its HGNC Entrez ID. {CUTOFF} = GSEA's default "
              "minimum set size (the build applies no cutoff); size here = distinct Entrez IDs after mapping.",
              fontsize=7.5, color=TEXT2)
