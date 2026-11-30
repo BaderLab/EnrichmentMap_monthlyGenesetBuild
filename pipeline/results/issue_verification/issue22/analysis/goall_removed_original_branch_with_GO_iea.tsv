@@ -1,0 +1,5 @@
+go_id	name	genes
+GO:0009106	lipoate metabolic process%GOmf%GO:0009106	1
+GO:0009107	lipoate biosynthetic process%GOmf%GO:0009107	1
+GO:0018260	protein guanylylation%GOmf%GO:0018260	1
+GO:0098734	macromolecule depalmitoylation%GOmf%GO:0098734	15

@@ -1,0 +1,42 @@
+iea	go_id	name	namespace	only_in_file	genes
+no_GO_iea	GO:0009106	lipoate metabolic process	bp	mf	1
+no_GO_iea	GO:0009107	lipoate biosynthetic process	bp	mf	1
+no_GO_iea	GO:0009224	CMP biosynthetic process	bp	mf	4
+no_GO_iea	GO:0015714	phosphoenolpyruvate transport	bp	mf	1
+no_GO_iea	GO:0015735	uronic acid transmembrane transport	bp	mf	1
+no_GO_iea	GO:0015736	hexuronate transmembrane transport	bp	mf	1
+no_GO_iea	GO:0015738	glucuronate transmembrane transport	bp	mf	1
+no_GO_iea	GO:0015761	mannose transmembrane transport	bp	mf	1
+no_GO_iea	GO:0015779	glucuronoside transport	bp	mf	1
+no_GO_iea	GO:0015787	UDP-glucuronate transmembrane transport	bp	mf	2
+no_GO_iea	GO:0015789	UDP-N-acetylgalactosamine transmembrane transport	bp	mf	2
+no_GO_iea	GO:0015904	tetracycline transmembrane transport	bp	mf	1
+no_GO_iea	GO:0018260	protein guanylylation	bp	mf	1
+no_GO_iea	GO:0018969	thiocyanate metabolic process	bp	mf	2
+no_GO_iea	GO:0031989	bombesin receptor signaling pathway	bp	mf	2
+no_GO_iea	GO:0035444	nickel cation transmembrane transport	bp	mf	1
+no_GO_iea	GO:0035445	borate transmembrane transport	bp	mf	1
+no_GO_iea	GO:0035600	tRNA methylthiolation	bp	mf	2
+no_GO_iea	GO:0038114	interleukin-21-mediated signaling pathway	bp	mf	1
+no_GO_iea	GO:0038193	thromboxane A2 signaling pathway	bp	mf	1
+no_GO_iea	GO:0042874	D-glucuronate transmembrane transport	bp	mf	1
+no_GO_iea	GO:0061615	glycolytic process through fructose-6-phosphate	bp	mf	3
+no_GO_iea	GO:0061753	substrate localization to autophagosome	bp	mf	2
+no_GO_iea	GO:0089722	phosphoenolpyruvate transmembrane transport	bp	mf	1
+no_GO_iea	GO:0097359	UDP-glucosylation	bp	mf	2
+no_GO_iea	GO:0098734	macromolecule depalmitoylation	bp	mf	14
+no_GO_iea	GO:0098756	response to interleukin-21	bp	mf	1
+no_GO_iea	GO:0098757	cellular response to interleukin-21	bp	mf	1
+no_GO_iea	GO:0099185	postsynaptic intermediate filament cytoskeleton organization	bp	mf	3
+no_GO_iea	GO:0099505	regulation of presynaptic membrane potential	bp	mf	14
+no_GO_iea	GO:0106005	RNA 5'-cap (guanine-N7)-methylation	bp	mf	1
+no_GO_iea	GO:0140865	interleukin-22-mediated signaling pathway	bp	mf	2
+no_GO_iea	GO:1902356	oxaloacetate(2-) transmembrane transport	bp	mf	2
+no_GO_iea	GO:1902559	3'-phospho-5'-adenylyl sulfate transmembrane transport	bp	mf	2
+no_GO_iea	GO:1902616	O-acyl-L-carnitine transmembrane transport	bp	mf	1
+no_GO_iea	GO:1903190	glyoxal catabolic process	bp	mf	1
+no_GO_iea	GO:1903424	fluoride transmembrane transport	bp	mf	1
+with_GO_iea	GO:0009106	lipoate metabolic process	bp	mf	1
+with_GO_iea	GO:0009107	lipoate biosynthetic process	bp	mf	1
+with_GO_iea	GO:0018260	protein guanylylation	bp	mf	1
+with_GO_iea	GO:0098734	macromolecule depalmitoylation	bp	mf	15

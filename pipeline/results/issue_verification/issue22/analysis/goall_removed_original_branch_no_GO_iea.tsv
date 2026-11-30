@@ -1,0 +1,38 @@
+go_id	name	genes
+GO:0009106	lipoate metabolic process%GOmf%GO:0009106	1
+GO:0009107	lipoate biosynthetic process%GOmf%GO:0009107	1
+GO:0009224	CMP biosynthetic process%GOmf%GO:0009224	4
+GO:0015714	phosphoenolpyruvate transport%GOmf%GO:0015714	1
+GO:0015735	uronic acid transmembrane transport%GOmf%GO:0015735	1
+GO:0015736	hexuronate transmembrane transport%GOmf%GO:0015736	1
+GO:0015738	glucuronate transmembrane transport%GOmf%GO:0015738	1
+GO:0015761	mannose transmembrane transport%GOmf%GO:0015761	1
+GO:0015779	glucuronoside transport%GOmf%GO:0015779	1
+GO:0015787	UDP-glucuronate transmembrane transport%GOmf%GO:0015787	2
+GO:0015789	UDP-N-acetylgalactosamine transmembrane transport%GOmf%GO:0015789	2
+GO:0015904	tetracycline transmembrane transport%GOmf%GO:0015904	1
+GO:0018260	protein guanylylation%GOmf%GO:0018260	1
+GO:0018969	thiocyanate metabolic process%GOmf%GO:0018969	2
+GO:0031989	bombesin receptor signaling pathway%GOmf%GO:0031989	2
+GO:0035444	nickel cation transmembrane transport%GOmf%GO:0035444	1
+GO:0035445	borate transmembrane transport%GOmf%GO:0035445	1
+GO:0035600	tRNA methylthiolation%GOmf%GO:0035600	2
+GO:0038114	interleukin-21-mediated signaling pathway%GOmf%GO:0038114	1
+GO:0038193	thromboxane A2 signaling pathway%GOmf%GO:0038193	1
+GO:0042874	D-glucuronate transmembrane transport%GOmf%GO:0042874	1
+GO:0061615	glycolytic process through fructose-6-phosphate%GOmf%GO:0061615	3
+GO:0061753	substrate localization to autophagosome%GOmf%GO:0061753	2
+GO:0089722	phosphoenolpyruvate transmembrane transport%GOmf%GO:0089722	1
+GO:0097359	UDP-glucosylation%GOmf%GO:0097359	2
+GO:0098734	macromolecule depalmitoylation%GOmf%GO:0098734	14
+GO:0098756	response to interleukin-21%GOmf%GO:0098756	1
+GO:0098757	cellular response to interleukin-21%GOmf%GO:0098757	1
+GO:0099185	postsynaptic intermediate filament cytoskeleton organization%GOmf%GO:0099185	3
+GO:0099505	regulation of presynaptic membrane potential%GOmf%GO:0099505	14
+GO:0106005	RNA 5'-cap (guanine-N7)-methylation%GOmf%GO:0106005	1
+GO:0140865	interleukin-22-mediated signaling pathway%GOmf%GO:0140865	2
+GO:1902356	oxaloacetate(2-) transmembrane transport%GOmf%GO:1902356	2
+GO:1902559	3'-phospho-5'-adenylyl sulfate transmembrane transport%GOmf%GO:1902559	2
+GO:1902616	O-acyl-L-carnitine transmembrane transport%GOmf%GO:1902616	1
+GO:1903190	glyoxal catabolic process%GOmf%GO:1903190	1
+GO:1903424	fluoride transmembrane transport%GOmf%GO:1903424	1

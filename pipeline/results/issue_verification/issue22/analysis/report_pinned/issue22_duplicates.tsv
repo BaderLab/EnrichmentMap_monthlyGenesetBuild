@@ -1,0 +1,2613 @@
+iea	go_id	name	namespace	in_files	genes_per_copy
+no_GO_iea	GO:0000017	alpha-glucoside transport	bp	bp,mf	2,2
+no_GO_iea	GO:0000041	transition metal ion transport	bp	bp,mf	77,64
+no_GO_iea	GO:0000045	autophagosome assembly	bp	bp,mf	72,2
+no_GO_iea	GO:0000096	sulfur amino acid metabolic process	bp	bp,mf	34,1
+no_GO_iea	GO:0000097	sulfur amino acid biosynthetic process	bp	bp,mf	11,1
+no_GO_iea	GO:0000101	sulfur amino acid transport	bp	bp,mf	10,8
+no_GO_iea	GO:0000122	negative regulation of transcription by RNA polymerase II	bp	bp,mf	874,257
+no_GO_iea	GO:0000154	rRNA modification	bp	bp,mf	40,3
+no_GO_iea	GO:0000165	MAPK cascade	bp	bp,mf	124,64
+no_GO_iea	GO:0000226	microtubule cytoskeleton organization	bp	bp,mf	568,15
+no_GO_iea	GO:0000296	spermine transport	bp	bp,mf	3,1
+no_GO_iea	GO:0000302	response to reactive oxygen species	bp	bp,mf	113,5
+no_GO_iea	GO:0000303	response to superoxide	bp	bp,mf	16,5
+no_GO_iea	GO:0000305	response to oxygen radical	bp	bp,mf	17,5
+no_GO_iea	GO:0000375	RNA splicing, via transesterification reactions	bp	bp,mf	317,1
+no_GO_iea	GO:0000451	rRNA 2'-O-methylation	bp	bp,mf	10,2
+no_GO_iea	GO:0000902	cell morphogenesis	bp	bp,mf	447,8
+no_GO_iea	GO:0000959	mitochondrial RNA metabolic process	bp	bp,mf	60,4
+no_GO_iea	GO:0000966	RNA 5'-end processing	bp	bp,mf	46,4
+no_GO_iea	GO:0001172	RNA-templated transcription	bp	bp,mf	3,5
+no_GO_iea	GO:0001188	RNA polymerase I preinitiation complex assembly	bp	bp,mf	2,10
+no_GO_iea	GO:0001408	guanine nucleotide transport	bp	bp,mf	9,7
+no_GO_iea	GO:0001504	neurotransmitter uptake	bp	bp,mf	24,3
+no_GO_iea	GO:0001508	action potential	bp	bp,mf	110,22
+no_GO_iea	GO:0001510	RNA methylation	bp	bp,mf	91,8
+no_GO_iea	GO:0001523	retinoid metabolic process	bp	bp,mf	75,27
+no_GO_iea	GO:0001541	ovarian follicle development	bp	bp,mf	29,2
+no_GO_iea	GO:0001580	detection of chemical stimulus involved in sensory perception of bitter taste	bp	bp,mf	33,20
+no_GO_iea	GO:0001581	detection of chemical stimulus involved in sensory perception of sour taste	bp	bp,mf	2,2
+no_GO_iea	GO:0001582	detection of chemical stimulus involved in sensory perception of sweet taste	bp	bp,mf	2,3
+no_GO_iea	GO:0001676	long-chain fatty acid metabolic process	bp	bp,mf	99,19
+no_GO_iea	GO:0001762	beta-alanine transport	bp	bp,mf	2,2
+no_GO_iea	GO:0001959	regulation of cytokine-mediated signaling pathway	bp	bp,mf	185,5
+no_GO_iea	GO:0001960	negative regulation of cytokine-mediated signaling pathway	bp	bp,mf	105,5
+no_GO_iea	GO:0001963	synaptic transmission, dopaminergic	bp	bp,mf	8,5
+no_GO_iea	GO:0001973	G protein-coupled adenosine receptor signaling pathway	bp	bp,mf	3,4
+no_GO_iea	GO:0002237	response to molecule of bacterial origin	bp	bp,mf	205,8
+no_GO_iea	GO:0002253	activation of immune response	bp	bp,mf	459,12
+no_GO_iea	GO:0002376	immune system process	bp	bp,mf	2034,37
+no_GO_iea	GO:0002429	immune response-activating cell surface receptor signaling pathway	bp	bp,mf	304,12
+no_GO_iea	GO:0002430	complement receptor mediated signaling pathway	bp	bp,mf	15,12
+no_GO_iea	GO:0002682	regulation of immune system process	bp	bp,mf	1624,26
+no_GO_iea	GO:0002684	positive regulation of immune system process	bp	bp,mf	1021,12
+no_GO_iea	GO:0002757	immune response-activating signaling pathway	bp	bp,mf	390,12
+no_GO_iea	GO:0002764	immune response-regulating signaling pathway	bp	bp,mf	454,26
+no_GO_iea	GO:0002768	immune response-regulating cell surface receptor signaling pathway	bp	bp,mf	367,26
+no_GO_iea	GO:0002943	tRNA dihydrouridine synthesis	bp	bp,mf	4,4
+no_GO_iea	GO:0003006	developmental process involved in reproduction	bp	bp,mf	630,2
+no_GO_iea	GO:0003008	system process	bp	bp,mf	1466,522
+no_GO_iea	GO:0003012	muscle system process	bp	bp,mf	277,12
+no_GO_iea	GO:0003013	circulatory system process	bp	bp,mf	390,12
+no_GO_iea	GO:0003015	heart process	bp	bp,mf	87,12
+no_GO_iea	GO:0003333	amino acid transmembrane transport	bp	bp,mf	86,131
+no_GO_iea	GO:0003376	sphingosine-1-phosphate receptor signaling pathway	bp	bp,mf	10,7
+no_GO_iea	GO:0005975	carbohydrate metabolic process	bp	bp,mf	272,7
+no_GO_iea	GO:0006011	UDP-alpha-D-glucose metabolic process	bp	bp,mf	3,2
+no_GO_iea	GO:0006066	alcohol metabolic process	bp	bp,mf	229,33
+no_GO_iea	GO:0006081	aldehyde metabolic process	bp	bp,mf	53,3
+no_GO_iea	GO:0006090	pyruvate metabolic process	bp	bp,mf	59,7
+no_GO_iea	GO:0006091	generation of precursor metabolites and energy	bp	bp,mf	301,9
+no_GO_iea	GO:0006096	glycolytic process	bp	bp,mf	42,7
+no_GO_iea	GO:0006139	nucleobase-containing compound metabolic process	bp	bp,mf	2610,238
+no_GO_iea	GO:0006163	purine nucleotide metabolic process	bp	bp,mf	299,48
+no_GO_iea	GO:0006164	purine nucleotide biosynthetic process	bp	bp,mf	147,33
+no_GO_iea	GO:0006167	AMP biosynthetic process	bp	bp,mf	9,1
+no_GO_iea	GO:0006170	dAMP biosynthetic process	bp	bp,mf	1,3
+no_GO_iea	GO:0006177	GMP biosynthetic process	bp	bp,mf	8,1
+no_GO_iea	GO:0006182	cGMP biosynthetic process	bp	bp,mf	10,10
+no_GO_iea	GO:0006195	purine nucleotide catabolic process	bp	bp,mf	66,7
+no_GO_iea	GO:0006220	pyrimidine nucleotide metabolic process	bp	bp,mf	45,5
+no_GO_iea	GO:0006221	pyrimidine nucleotide biosynthetic process	bp	bp,mf	23,5
+no_GO_iea	GO:0006222	UMP biosynthetic process	bp	bp,mf	4,4
+no_GO_iea	GO:0006259	DNA metabolic process	bp	bp,mf	696,38
+no_GO_iea	GO:0006278	RNA-templated DNA biosynthetic process	bp	bp,mf	24,10
+no_GO_iea	GO:0006310	DNA recombination	bp	bp,mf	230,2
+no_GO_iea	GO:0006325	chromatin organization	bp	bp,mf	819,544
+no_GO_iea	GO:0006338	chromatin remodeling	bp	bp,mf	716,423
+no_GO_iea	GO:0006351	DNA-templated transcription	bp	bp,mf	466,81
+no_GO_iea	GO:0006352	DNA-templated transcription initiation	bp	bp,mf	229,10
+no_GO_iea	GO:0006353	DNA-templated transcription termination	bp	bp,mf	45,2
+no_GO_iea	GO:0006355	regulation of DNA-templated transcription	bp	bp,mf	3402,2114
+no_GO_iea	GO:0006357	regulation of transcription by RNA polymerase II	bp	bp,mf	2698,1556
+no_GO_iea	GO:0006360	transcription by RNA polymerase I	bp	bp,mf	27,11
+no_GO_iea	GO:0006361	transcription initiation at RNA polymerase I promoter	bp	bp,mf	20,10
+no_GO_iea	GO:0006364	rRNA processing	bp	bp,mf	203,3
+no_GO_iea	GO:0006366	transcription by RNA polymerase II	bp	bp,mf	362,56
+no_GO_iea	GO:0006370	7-methylguanosine mRNA capping	bp	bp,mf	8,2
+no_GO_iea	GO:0006383	transcription by RNA polymerase III	bp	bp,mf	43,14
+no_GO_iea	GO:0006390	mitochondrial transcription	bp	bp,mf	11,4
+no_GO_iea	GO:0006396	RNA processing	bp	bp,mf	876,20
+no_GO_iea	GO:0006397	mRNA processing	bp	bp,mf	401,2
+no_GO_iea	GO:0006399	tRNA metabolic process	bp	bp,mf	207,20
+no_GO_iea	GO:0006400	tRNA modification	bp	bp,mf	101,9
+no_GO_iea	GO:0006403	RNA localization	bp	bp,mf	147,2
+no_GO_iea	GO:0006412	translation	bp	bp,mf	386,88
+no_GO_iea	GO:0006413	translational initiation	bp	bp,mf	68,56
+no_GO_iea	GO:0006414	translational elongation	bp	bp,mf	66,16
+no_GO_iea	GO:0006415	translational termination	bp	bp,mf	14,8
+no_GO_iea	GO:0006417	regulation of translation	bp	bp,mf	399,71
+no_GO_iea	GO:0006446	regulation of translational initiation	bp	bp,mf	91,4
+no_GO_iea	GO:0006450	regulation of translational fidelity	bp	bp,mf	4,7
+no_GO_iea	GO:0006457	protein folding	bp	bp,mf	189,81
+no_GO_iea	GO:0006468	protein phosphorylation	bp	bp,mf	304,8
+no_GO_iea	GO:0006487	protein N-linked glycosylation	bp	bp,mf	95,1
+no_GO_iea	GO:0006488	dolichol-linked oligosaccharide biosynthetic process	bp	bp,mf	22,1
+no_GO_iea	GO:0006493	protein O-linked glycosylation	bp	bp,mf	138,9
+no_GO_iea	GO:0006518	peptide metabolic process	bp	bp,mf	47,1
+no_GO_iea	GO:0006520	amino acid metabolic process	bp	bp,mf	227,3
+no_GO_iea	GO:0006555	L-methionine metabolic process	bp	bp,mf	17,1
+no_GO_iea	GO:0006571	L-tyrosine biosynthetic process	bp	bp,mf	1,1
+no_GO_iea	GO:0006575	modified amino acid metabolic process	bp	bp,mf	156,2
+no_GO_iea	GO:0006591	ornithine metabolic process	bp	bp,mf	3,1
+no_GO_iea	GO:0006629	lipid metabolic process	bp	bp,mf	1017,75
+no_GO_iea	GO:0006631	fatty acid metabolic process	bp	bp,mf	263,24
+no_GO_iea	GO:0006633	fatty acid biosynthetic process	bp	bp,mf	98,2
+no_GO_iea	GO:0006644	phospholipid metabolic process	bp	bp,mf	339,21
+no_GO_iea	GO:0006650	glycerophospholipid metabolic process	bp	bp,mf	276,21
+no_GO_iea	GO:0006690	icosanoid metabolic process	bp	bp,mf	105,7
+no_GO_iea	GO:0006691	leukotriene metabolic process	bp	bp,mf	32,4
+no_GO_iea	GO:0006692	prostanoid metabolic process	bp	bp,mf	32,3
+no_GO_iea	GO:0006693	prostaglandin metabolic process	bp	bp,mf	29,3
+no_GO_iea	GO:0006694	steroid biosynthetic process	bp	bp,mf	68,5
+no_GO_iea	GO:0006720	isoprenoid metabolic process	bp	bp,mf	99,27
+no_GO_iea	GO:0006721	terpenoid metabolic process	bp	bp,mf	86,27
+no_GO_iea	GO:0006743	ubiquinone metabolic process	bp	bp,mf	20,5
+no_GO_iea	GO:0006744	ubiquinone biosynthetic process	bp	bp,mf	18,5
+no_GO_iea	GO:0006749	glutathione metabolic process	bp	bp,mf	47,1
+no_GO_iea	GO:0006750	glutathione biosynthetic process	bp	bp,mf	7,1
+no_GO_iea	GO:0006753	nucleoside phosphate metabolic process	bp	bp,mf	500,56
+no_GO_iea	GO:0006754	ATP biosynthetic process	bp	bp,mf	81,18
+no_GO_iea	GO:0006760	folic acid-containing compound metabolic process	bp	bp,mf	23,1
+no_GO_iea	GO:0006766	vitamin metabolic process	bp	bp,mf	24,6
+no_GO_iea	GO:0006790	sulfur compound metabolic process	bp	bp,mf	255,4
+no_GO_iea	GO:0006793	phosphorus metabolic process	bp	bp,mf	875,83
+no_GO_iea	GO:0006796	phosphate-containing compound metabolic process	bp	bp,mf	466,8
+no_GO_iea	GO:0006801	superoxide metabolic process	bp	bp,mf	40,5
+no_GO_iea	GO:0006810	transport	bp	bp,mf	3188,1568
+no_GO_iea	GO:0006811	monoatomic ion transport	bp	bp,mf	753,867
+no_GO_iea	GO:0006812	monoatomic cation transport	bp	bp,mf	640,739
+no_GO_iea	GO:0006813	potassium ion transport	bp	bp,mf	178,179
+no_GO_iea	GO:0006814	sodium ion transport	bp	bp,mf	143,197
+no_GO_iea	GO:0006816	calcium ion transport	bp	bp,mf	240,150
+no_GO_iea	GO:0006820	monoatomic anion transport	bp	bp,mf	109,161
+no_GO_iea	GO:0006821	chloride transport	bp	bp,mf	97,138
+no_GO_iea	GO:0006824	cobalt ion transport	bp	bp,mf	4,1
+no_GO_iea	GO:0006825	copper ion transport	bp	bp,mf	11,6
+no_GO_iea	GO:0006826	iron ion transport	bp	bp,mf	35,17
+no_GO_iea	GO:0006828	manganese ion transport	bp	bp,mf	10,9
+no_GO_iea	GO:0006829	zinc ion transport	bp	bp,mf	31,41
+no_GO_iea	GO:0006833	water transport	bp	bp,mf	21,17
+no_GO_iea	GO:0006835	dicarboxylic acid transport	bp	bp,mf	52,86
+no_GO_iea	GO:0006836	neurotransmitter transport	bp	bp,mf	109,21
+no_GO_iea	GO:0006839	mitochondrial transport	bp	bp,mf	81,2
+no_GO_iea	GO:0006842	tricarboxylic acid transport	bp	bp,mf	4,6
+no_GO_iea	GO:0006848	pyruvate transport	bp	bp,mf	7,7
+no_GO_iea	GO:0006857	oligopeptide transport	bp	bp,mf	11,13
+no_GO_iea	GO:0006862	nucleotide transport	bp	bp,mf	39,32
+no_GO_iea	GO:0006863	purine nucleobase transport	bp	bp,mf	10,10
+no_GO_iea	GO:0006864	pyrimidine nucleotide transport	bp	bp,mf	2,4
+no_GO_iea	GO:0006865	amino acid transport	bp	bp,mf	113,131
+no_GO_iea	GO:0006867	asparagine transport	bp	bp,mf	3,8
+no_GO_iea	GO:0006868	L-glutamine transport	bp	bp,mf	8,8
+no_GO_iea	GO:0006869	lipid transport	bp	bp,mf	272,198
+no_GO_iea	GO:0006873	intracellular monoatomic ion homeostasis	bp	bp,mf	416,4
+no_GO_iea	GO:0006874	intracellular calcium ion homeostasis	bp	bp,mf	164,4
+no_GO_iea	GO:0006913	nucleocytoplasmic transport	bp	bp,mf	221,57
+no_GO_iea	GO:0006914	autophagy	bp	bp,mf	258,2
+no_GO_iea	GO:0006915	apoptotic process	bp	bp,mf	529,14
+no_GO_iea	GO:0006935	chemotaxis	bp	bp,mf	271,110
+no_GO_iea	GO:0006936	muscle contraction	bp	bp,mf	235,12
+no_GO_iea	GO:0006941	striated muscle contraction	bp	bp,mf	149,12
+no_GO_iea	GO:0006950	response to stress	bp	bp,mf	3031,34
+no_GO_iea	GO:0006952	defense response	bp	bp,mf	1214,25
+no_GO_iea	GO:0006955	immune response	bp	bp,mf	1450,25
+no_GO_iea	GO:0006979	response to oxidative stress	bp	bp,mf	299,5
+no_GO_iea	GO:0006996	organelle organization	bp	bp,mf	2915,137
+no_GO_iea	GO:0007009	plasma membrane organization	bp	bp,mf	98,23
+no_GO_iea	GO:0007010	cytoskeleton organization	bp	bp,mf	1177,130
+no_GO_iea	GO:0007017	microtubule-based process	bp	bp,mf	899,15
+no_GO_iea	GO:0007033	vacuole organization	bp	bp,mf	160,2
+no_GO_iea	GO:0007154	cell communication	bp	bp,mf	4474,1547
+no_GO_iea	GO:0007155	cell adhesion	bp	bp,mf	788,106
+no_GO_iea	GO:0007160	cell-matrix adhesion	bp	bp,mf	137,16
+no_GO_iea	GO:0007165	signal transduction	bp	bp,mf	4122,1523
+no_GO_iea	GO:0007166	cell surface receptor signaling pathway	bp	bp,mf	1843,488
+no_GO_iea	GO:0007167	enzyme-linked receptor protein signaling pathway	bp	bp,mf	535,90
+no_GO_iea	GO:0007169	cell surface receptor protein tyrosine kinase signaling pathway	bp	bp,mf	362,68
+no_GO_iea	GO:0007173	epidermal growth factor receptor signaling pathway	bp	bp,mf	52,2
+no_GO_iea	GO:0007178	cell surface receptor protein serine/threonine kinase signaling pathway	bp	bp,mf	155,20
+no_GO_iea	GO:0007186	G protein-coupled receptor signaling pathway	bp	bp,mf	798,417
+no_GO_iea	GO:0007188	adenylate cyclase-modulating G protein-coupled receptor signaling pathway	bp	bp,mf	267,12
+no_GO_iea	GO:0007189	adenylate cyclase-activating G protein-coupled receptor signaling pathway	bp	bp,mf	175,3
+no_GO_iea	GO:0007193	adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway	bp	bp,mf	89,9
+no_GO_iea	GO:0007196	adenylate cyclase-inhibiting G protein-coupled glutamate receptor signaling pathway	bp	bp,mf	3,9
+no_GO_iea	GO:0007200	phospholipase C-activating G protein-coupled receptor signaling pathway	bp	bp,mf	134,1
+no_GO_iea	GO:0007210	serotonin receptor signaling pathway	bp	bp,mf	19,10
+no_GO_iea	GO:0007212	G protein-coupled dopamine receptor signaling pathway	bp	bp,mf	18,5
+no_GO_iea	GO:0007213	G protein-coupled acetylcholine receptor signaling pathway	bp	bp,mf	18,5
+no_GO_iea	GO:0007215	glutamate receptor signaling pathway	bp	bp,mf	70,48
+no_GO_iea	GO:0007216	G protein-coupled glutamate receptor signaling pathway	bp	bp,mf	14,9
+no_GO_iea	GO:0007217	tachykinin receptor signaling pathway	bp	bp,mf	9,3
+no_GO_iea	GO:0007218	neuropeptide signaling pathway	bp	bp,mf	84,51
+no_GO_iea	GO:0007249	canonical NF-kappaB signal transduction	bp	bp,mf	45,4
+no_GO_iea	GO:0007252	I-kappaB phosphorylation	bp	bp,mf	2,4
+no_GO_iea	GO:0007254	JNK cascade	bp	bp,mf	34,5
+no_GO_iea	GO:0007267	cell-cell signaling	bp	bp,mf	675,64
+no_GO_iea	GO:0007268	chemical synaptic transmission	bp	bp,mf	327,63
+no_GO_iea	GO:0007271	synaptic transmission, cholinergic	bp	bp,mf	24,19
+no_GO_iea	GO:0007275	multicellular organism development	bp	bp,mf	2620,10
+no_GO_iea	GO:0007399	nervous system development	bp	bp,mf	1520,8
+no_GO_iea	GO:0007409	axonogenesis	bp	bp,mf	251,8
+no_GO_iea	GO:0007411	axon guidance	bp	bp,mf	161,8
+no_GO_iea	GO:0007548	sex differentiation	bp	bp,mf	122,2
+no_GO_iea	GO:0007584	response to nutrient	bp	bp,mf	47,3
+no_GO_iea	GO:0007600	sensory perception	bp	bp,mf	637,447
+no_GO_iea	GO:0007606	sensory perception of chemical stimulus	bp	bp,mf	345,447
+no_GO_iea	GO:0007608	sensory perception of smell	bp	bp,mf	278,420
+no_GO_iea	GO:0008015	blood circulation	bp	bp,mf	300,12
+no_GO_iea	GO:0008016	regulation of heart contraction	bp	bp,mf	185,21
+no_GO_iea	GO:0008033	tRNA processing	bp	bp,mf	140,13
+no_GO_iea	GO:0008104	intracellular protein localization	bp	bp,mf	1338,27
+no_GO_iea	GO:0008150	biological_process	bp	bp,mf	19351,7249
+no_GO_iea	GO:0008152	metabolic process	bp	bp,mf	7182,556
+no_GO_iea	GO:0008202	steroid metabolic process	bp	bp,mf	203,5
+no_GO_iea	GO:0008219	cell death	bp	bp,mf	583,35
+no_GO_iea	GO:0008277	regulation of G protein-coupled receptor signaling pathway	bp	bp,mf	152,1
+no_GO_iea	GO:0008286	insulin receptor signaling pathway	bp	bp,mf	54,7
+no_GO_iea	GO:0008380	RNA splicing	bp	bp,mf	362,1
+no_GO_iea	GO:0008406	gonad development	bp	bp,mf	91,2
+no_GO_iea	GO:0008543	fibroblast growth factor receptor signaling pathway	bp	bp,mf	38,5
+no_GO_iea	GO:0008585	female gonad development	bp	bp,mf	41,2
+no_GO_iea	GO:0008610	lipid biosynthetic process	bp	bp,mf	520,28
+no_GO_iea	GO:0008625	extrinsic apoptotic signaling pathway via death domain receptors	bp	bp,mf	41,1
+no_GO_iea	GO:0008643	carbohydrate transport	bp	bp,mf	48,39
+no_GO_iea	GO:0008645	hexose transmembrane transport	bp	bp,mf	35,25
+no_GO_iea	GO:0008652	amino acid biosynthetic process	bp	bp,mf	48,2
+no_GO_iea	GO:0008654	phospholipid biosynthetic process	bp	bp,mf	224,21
+no_GO_iea	GO:0009056	catabolic process	bp	bp,mf	2113,21
+no_GO_iea	GO:0009057	macromolecule catabolic process	bp	bp,mf	1276,6
+no_GO_iea	GO:0009058	biosynthetic process	bp	bp,mf	3625,429
+no_GO_iea	GO:0009059	macromolecule biosynthetic process	bp	bp,mf	2646,351
+no_GO_iea	GO:0009060	aerobic respiration	bp	bp,mf	191,7
+no_GO_iea	GO:0009062	fatty acid catabolic process	bp	bp,mf	81,4
+no_GO_iea	GO:0009067	aspartate family amino acid biosynthetic process	bp	bp,mf	11,1
+no_GO_iea	GO:0009072	aromatic amino acid metabolic process	bp	bp,mf	24,1
+no_GO_iea	GO:0009073	aromatic amino acid biosynthetic process	bp	bp,mf	1,1
+no_GO_iea	GO:0009100	glycoprotein metabolic process	bp	bp,mf	313,10
+no_GO_iea	GO:0009101	glycoprotein biosynthetic process	bp	bp,mf	259,10
+no_GO_iea	GO:0009106	lipoate metabolic process	bp	bp,mf	2,1
+no_GO_iea	GO:0009107	lipoate biosynthetic process	bp	bp,mf	2,1
+no_GO_iea	GO:0009110	vitamin biosynthetic process	bp	bp,mf	9,6
+no_GO_iea	GO:0009117	nucleotide metabolic process	bp	bp,mf	351,52
+no_GO_iea	GO:0009123	nucleoside monophosphate metabolic process	bp	bp,mf	43,18
+no_GO_iea	GO:0009124	nucleoside monophosphate biosynthetic process	bp	bp,mf	27,10
+no_GO_iea	GO:0009126	purine nucleoside monophosphate metabolic process	bp	bp,mf	26,13
+no_GO_iea	GO:0009127	purine nucleoside monophosphate biosynthetic process	bp	bp,mf	15,5
+no_GO_iea	GO:0009129	pyrimidine nucleoside monophosphate metabolic process	bp	bp,mf	16,5
+no_GO_iea	GO:0009130	pyrimidine nucleoside monophosphate biosynthetic process	bp	bp,mf	10,5
+no_GO_iea	GO:0009132	nucleoside diphosphate metabolic process	bp	bp,mf	68,15
+no_GO_iea	GO:0009134	nucleoside diphosphate catabolic process	bp	bp,mf	52,7
+no_GO_iea	GO:0009135	purine nucleoside diphosphate metabolic process	bp	bp,mf	48,15
+no_GO_iea	GO:0009137	purine nucleoside diphosphate catabolic process	bp	bp,mf	44,7
+no_GO_iea	GO:0009141	nucleoside triphosphate metabolic process	bp	bp,mf	173,25
+no_GO_iea	GO:0009142	nucleoside triphosphate biosynthetic process	bp	bp,mf	94,18
+no_GO_iea	GO:0009144	purine nucleoside triphosphate metabolic process	bp	bp,mf	167,25
+no_GO_iea	GO:0009145	purine nucleoside triphosphate biosynthetic process	bp	bp,mf	85,18
+no_GO_iea	GO:0009150	purine ribonucleotide metabolic process	bp	bp,mf	232,45
+no_GO_iea	GO:0009151	purine deoxyribonucleotide metabolic process	bp	bp,mf	12,3
+no_GO_iea	GO:0009152	purine ribonucleotide biosynthetic process	bp	bp,mf	123,30
+no_GO_iea	GO:0009153	purine deoxyribonucleotide biosynthetic process	bp	bp,mf	3,3
+no_GO_iea	GO:0009154	purine ribonucleotide catabolic process	bp	bp,mf	58,7
+no_GO_iea	GO:0009156	ribonucleoside monophosphate biosynthetic process	bp	bp,mf	20,7
+no_GO_iea	GO:0009157	deoxyribonucleoside monophosphate biosynthetic process	bp	bp,mf	7,4
+no_GO_iea	GO:0009165	nucleotide biosynthetic process	bp	bp,mf	177,37
+no_GO_iea	GO:0009166	nucleotide catabolic process	bp	bp,mf	91,7
+no_GO_iea	GO:0009167	purine ribonucleoside monophosphate metabolic process	bp	bp,mf	25,10
+no_GO_iea	GO:0009168	purine ribonucleoside monophosphate biosynthetic process	bp	bp,mf	14,2
+no_GO_iea	GO:0009170	purine deoxyribonucleoside monophosphate metabolic process	bp	bp,mf	6,3
+no_GO_iea	GO:0009171	purine deoxyribonucleoside monophosphate biosynthetic process	bp	bp,mf	1,3
+no_GO_iea	GO:0009173	pyrimidine ribonucleoside monophosphate metabolic process	bp	bp,mf	10,5
+no_GO_iea	GO:0009174	pyrimidine ribonucleoside monophosphate biosynthetic process	bp	bp,mf	4,5
+no_GO_iea	GO:0009179	purine ribonucleoside diphosphate metabolic process	bp	bp,mf	48,15
+no_GO_iea	GO:0009181	purine ribonucleoside diphosphate catabolic process	bp	bp,mf	44,7
+no_GO_iea	GO:0009185	ribonucleoside diphosphate metabolic process	bp	bp,mf	63,15
+no_GO_iea	GO:0009187	cyclic nucleotide metabolic process	bp	bp,mf	27,10
+no_GO_iea	GO:0009190	cyclic nucleotide biosynthetic process	bp	bp,mf	20,10
+no_GO_iea	GO:0009191	ribonucleoside diphosphate catabolic process	bp	bp,mf	50,7
+no_GO_iea	GO:0009201	ribonucleoside triphosphate biosynthetic process	bp	bp,mf	89,18
+no_GO_iea	GO:0009205	purine ribonucleoside triphosphate metabolic process	bp	bp,mf	163,25
+no_GO_iea	GO:0009206	purine ribonucleoside triphosphate biosynthetic process	bp	bp,mf	85,18
+no_GO_iea	GO:0009218	pyrimidine ribonucleotide metabolic process	bp	bp,mf	22,5
+no_GO_iea	GO:0009220	pyrimidine ribonucleotide biosynthetic process	bp	bp,mf	11,5
+no_GO_iea	GO:0009225	nucleotide-sugar metabolic process	bp	bp,mf	37,3
+no_GO_iea	GO:0009226	nucleotide-sugar biosynthetic process	bp	bp,mf	27,1
+no_GO_iea	GO:0009259	ribonucleotide metabolic process	bp	bp,mf	249,50
+no_GO_iea	GO:0009260	ribonucleotide biosynthetic process	bp	bp,mf	134,35
+no_GO_iea	GO:0009261	ribonucleotide catabolic process	bp	bp,mf	65,7
+no_GO_iea	GO:0009265	2'-deoxyribonucleotide biosynthetic process	bp	bp,mf	18,3
+no_GO_iea	GO:0009314	response to radiation	bp	bp,mf	311,17
+no_GO_iea	GO:0009394	2'-deoxyribonucleotide metabolic process	bp	bp,mf	39,3
+no_GO_iea	GO:0009396	folic acid-containing compound biosynthetic process	bp	bp,mf	11,1
+no_GO_iea	GO:0009416	response to light stimulus	bp	bp,mf	228,17
+no_GO_iea	GO:0009438	methylglyoxal metabolic process	bp	bp,mf	3,2
+no_GO_iea	GO:0009441	glycolate metabolic process	bp	bp,mf	3,1
+no_GO_iea	GO:0009451	RNA modification	bp	bp,mf	185,15
+no_GO_iea	GO:0009452	7-methylguanosine RNA capping	bp	bp,mf	8,2
+no_GO_iea	GO:0009581	detection of external stimulus	bp	bp,mf	97,15
+no_GO_iea	GO:0009582	detection of abiotic stimulus	bp	bp,mf	100,15
+no_GO_iea	GO:0009583	detection of light stimulus	bp	bp,mf	51,15
+no_GO_iea	GO:0009584	detection of visible light	bp	bp,mf	21,15
+no_GO_iea	GO:0009593	detection of chemical stimulus	bp	bp,mf	215,447
+no_GO_iea	GO:0009605	response to external stimulus	bp	bp,mf	1463,158
+no_GO_iea	GO:0009607	response to biotic stimulus	bp	bp,mf	1145,33
+no_GO_iea	GO:0009617	response to bacterium	bp	bp,mf	472,8
+no_GO_iea	GO:0009628	response to abiotic stimulus	bp	bp,mf	731,17
+no_GO_iea	GO:0009636	response to toxic substance	bp	bp,mf	131,77
+no_GO_iea	GO:0009637	response to blue light	bp	bp,mf	6,2
+no_GO_iea	GO:0009653	anatomical structure morphogenesis	bp	bp,mf	1437,8
+no_GO_iea	GO:0009719	response to endogenous stimulus	bp	bp,mf	843,73
+no_GO_iea	GO:0009725	response to hormone	bp	bp,mf	498,47
+no_GO_iea	GO:0009755	hormone-mediated signaling pathway	bp	bp,mf	116,29
+no_GO_iea	GO:0009785	blue light signaling pathway	bp	bp,mf	2,2
+no_GO_iea	GO:0009889	regulation of biosynthetic process	bp	bp,mf	5629,2570
+no_GO_iea	GO:0009890	negative regulation of biosynthetic process	bp	bp,mf	2523,856
+no_GO_iea	GO:0009891	positive regulation of biosynthetic process	bp	bp,mf	2458,669
+no_GO_iea	GO:0009892	negative regulation of metabolic process	bp	bp,mf	3013,856
+no_GO_iea	GO:0009893	positive regulation of metabolic process	bp	bp,mf	3325,682
+no_GO_iea	GO:0009894	regulation of catabolic process	bp	bp,mf	1134,2
+no_GO_iea	GO:0009896	positive regulation of catabolic process	bp	bp,mf	625,2
+no_GO_iea	GO:0009914	hormone transport	bp	bp,mf	50,8
+no_GO_iea	GO:0009966	regulation of signal transduction	bp	bp,mf	3061,10
+no_GO_iea	GO:0009968	negative regulation of signal transduction	bp	bp,mf	1365,7
+no_GO_iea	GO:0009987	cellular process	bp	bp,mf	15475,4358
+no_GO_iea	GO:0010248	establishment or maintenance of transmembrane electrochemical gradient	bp	bp,mf	18,12
+no_GO_iea	GO:0010256	endomembrane system organization	bp	bp,mf	510,23
+no_GO_iea	GO:0010467	gene expression	bp	bp,mf	2280,274
+no_GO_iea	GO:0010468	regulation of gene expression	bp	bp,mf	5343,2570
+no_GO_iea	GO:0010498	proteasomal protein catabolic process	bp	bp,mf	682,6
+no_GO_iea	GO:0010556	regulation of macromolecule biosynthetic process	bp	bp,mf	5456,2570
+no_GO_iea	GO:0010557	positive regulation of macromolecule biosynthetic process	bp	bp,mf	2342,669
+no_GO_iea	GO:0010558	negative regulation of macromolecule biosynthetic process	bp	bp,mf	2459,856
+no_GO_iea	GO:0010604	positive regulation of macromolecule metabolic process	bp	bp,mf	3066,682
+no_GO_iea	GO:0010605	negative regulation of macromolecule metabolic process	bp	bp,mf	2846,856
+no_GO_iea	GO:0010608	post-transcriptional regulation of gene expression	bp	bp,mf	870,430
+no_GO_iea	GO:0010628	positive regulation of gene expression	bp	bp,mf	1084,14
+no_GO_iea	GO:0010629	negative regulation of gene expression	bp	bp,mf	1503,392
+no_GO_iea	GO:0010644	cell communication by electrical coupling	bp	bp,mf	16,7
+no_GO_iea	GO:0010646	regulation of cell communication	bp	bp,mf	3405,10
+no_GO_iea	GO:0010648	negative regulation of cell communication	bp	bp,mf	1425,7
+no_GO_iea	GO:0010817	regulation of hormone levels	bp	bp,mf	398,35
+no_GO_iea	GO:0010876	lipid localization	bp	bp,mf	273,198
+no_GO_iea	GO:0010998	regulation of translational initiation by eIF2 alpha phosphorylation	bp	bp,mf	1,4
+no_GO_iea	GO:0012501	programmed cell death	bp	bp,mf	577,35
+no_GO_iea	GO:0014072	response to isoquinoline alkaloid	bp	bp,mf	5,1
+no_GO_iea	GO:0015031	protein transport	bp	bp,mf	623,27
+no_GO_iea	GO:0015669	gas transport	bp	bp,mf	27,28
+no_GO_iea	GO:0015670	carbon dioxide transport	bp	bp,mf	21,5
+no_GO_iea	GO:0015671	oxygen transport	bp	bp,mf	23,23
+no_GO_iea	GO:0015673	silver ion transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015675	nickel cation transport	bp	bp,mf	2,1
+no_GO_iea	GO:0015676	vanadium ion transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015689	molybdate ion transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015691	cadmium ion transport	bp	bp,mf	5,2
+no_GO_iea	GO:0015692	lead ion transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015693	magnesium ion transport	bp	bp,mf	17,15
+no_GO_iea	GO:0015697	quaternary ammonium group transport	bp	bp,mf	14,14
+no_GO_iea	GO:0015698	inorganic anion transport	bp	bp,mf	128,146
+no_GO_iea	GO:0015701	bicarbonate transport	bp	bp,mf	21,32
+no_GO_iea	GO:0015705	iodide transport	bp	bp,mf	6,6
+no_GO_iea	GO:0015706	nitrate transmembrane transport	bp	bp,mf	2,1
+no_GO_iea	GO:0015709	thiosulfate transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015712	hexose phosphate transport	bp	bp,mf	4,3
+no_GO_iea	GO:0015718	monocarboxylic acid transport	bp	bp,mf	128,78
+no_GO_iea	GO:0015721	bile acid and bile salt transport	bp	bp,mf	36,19
+no_GO_iea	GO:0015722	canalicular bile acid transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015723	bilirubin transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015724	formate transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015727	lactate transport	bp	bp,mf	6,5
+no_GO_iea	GO:0015728	mevalonate transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015729	oxaloacetate transport	bp	bp,mf	2,2
+no_GO_iea	GO:0015732	prostaglandin transport	bp	bp,mf	11,12
+no_GO_iea	GO:0015734	taurine transmembrane transport	bp	bp,mf	4,4
+no_GO_iea	GO:0015739	sialic acid transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015740	C4-dicarboxylate transport	bp	bp,mf	21,16
+no_GO_iea	GO:0015741	fumarate transport	bp	bp,mf	2,1
+no_GO_iea	GO:0015742	alpha-ketoglutarate transport	bp	bp,mf	5,6
+no_GO_iea	GO:0015743	malate transport	bp	bp,mf	1,3
+no_GO_iea	GO:0015744	succinate transport	bp	bp,mf	5,6
+no_GO_iea	GO:0015746	citrate transport	bp	bp,mf	4,6
+no_GO_iea	GO:0015747	urate transport	bp	bp,mf	8,11
+no_GO_iea	GO:0015748	organophosphate ester transport	bp	bp,mf	149,126
+no_GO_iea	GO:0015749	monosaccharide transmembrane transport	bp	bp,mf	37,27
+no_GO_iea	GO:0015750	pentose transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:0015755	fructose transmembrane transport	bp	bp,mf	7,8
+no_GO_iea	GO:0015756	fucose transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:0015757	galactose transmembrane transport	bp	bp,mf	5,4
+no_GO_iea	GO:0015760	glucose-6-phosphate transport	bp	bp,mf	4,3
+no_GO_iea	GO:0015766	disaccharide transport	bp	bp,mf	3,4
+no_GO_iea	GO:0015770	sucrose transport	bp	bp,mf	3,4
+no_GO_iea	GO:0015772	oligosaccharide transport	bp	bp,mf	3,4
+no_GO_iea	GO:0015780	nucleotide-sugar transmembrane transport	bp	bp,mf	11,12
+no_GO_iea	GO:0015782	CMP-N-acetylneuraminate transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015783	GDP-fucose transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015786	UDP-glucose transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:0015790	UDP-xylose transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015791	polyol transmembrane transport	bp	bp,mf	11,12
+no_GO_iea	GO:0015793	glycerol transmembrane transport	bp	bp,mf	8,8
+no_GO_iea	GO:0015798	myo-inositol transport	bp	bp,mf	4,4
+no_GO_iea	GO:0015800	acidic amino acid transport	bp	bp,mf	34,19
+no_GO_iea	GO:0015801	aromatic amino acid transport	bp	bp,mf	11,11
+no_GO_iea	GO:0015802	basic amino acid transport	bp	bp,mf	20,21
+no_GO_iea	GO:0015803	branched-chain amino acid transport	bp	bp,mf	13,11
+no_GO_iea	GO:0015804	neutral amino acid transport	bp	bp,mf	44,52
+no_GO_iea	GO:0015805	S-adenosyl-L-methionine transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015807	L-amino acid transport	bp	bp,mf	61,66
+no_GO_iea	GO:0015808	L-alanine transport	bp	bp,mf	11,9
+no_GO_iea	GO:0015810	aspartate transmembrane transport	bp	bp,mf	15,9
+no_GO_iea	GO:0015811	L-cystine transport	bp	bp,mf	5,5
+no_GO_iea	GO:0015812	gamma-aminobutyric acid transport	bp	bp,mf	9,11
+no_GO_iea	GO:0015813	L-glutamate transmembrane transport	bp	bp,mf	16,17
+no_GO_iea	GO:0015816	glycine transport	bp	bp,mf	13,15
+no_GO_iea	GO:0015821	methionine transport	bp	bp,mf	3,1
+no_GO_iea	GO:0015822	ornithine transport	bp	bp,mf	7,5
+no_GO_iea	GO:0015823	phenylalanine transport	bp	bp,mf	4,2
+no_GO_iea	GO:0015825	L-serine transport	bp	bp,mf	4,6
+no_GO_iea	GO:0015826	threonine transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015827	tryptophan transport	bp	bp,mf	5,3
+no_GO_iea	GO:0015828	tyrosine transport	bp	bp,mf	3,1
+no_GO_iea	GO:0015829	valine transport	bp	bp,mf	4,1
+no_GO_iea	GO:0015833	peptide transport	bp	bp,mf	53,16
+no_GO_iea	GO:0015835	peptidoglycan transport	bp	bp,mf	3,2
+no_GO_iea	GO:0015837	amine transport	bp	bp,mf	20,8
+no_GO_iea	GO:0015838	amino-acid betaine transport	bp	bp,mf	10,9
+no_GO_iea	GO:0015840	urea transport	bp	bp,mf	5,8
+no_GO_iea	GO:0015843	methylammonium transport	bp	bp,mf	2,2
+no_GO_iea	GO:0015846	polyamine transport	bp	bp,mf	11,11
+no_GO_iea	GO:0015847	putrescine transport	bp	bp,mf	3,5
+no_GO_iea	GO:0015848	spermidine transport	bp	bp,mf	5,5
+no_GO_iea	GO:0015849	organic acid transport	bp	bp,mf	240,227
+no_GO_iea	GO:0015850	organic hydroxy compound transport	bp	bp,mf	143,81
+no_GO_iea	GO:0015851	nucleobase transport	bp	bp,mf	11,11
+no_GO_iea	GO:0015853	adenine transport	bp	bp,mf	3,5
+no_GO_iea	GO:0015854	guanine transport	bp	bp,mf	3,4
+no_GO_iea	GO:0015855	pyrimidine nucleobase transport	bp	bp,mf	5,7
+no_GO_iea	GO:0015857	uracil transport	bp	bp,mf	3,3
+no_GO_iea	GO:0015858	nucleoside transport	bp	bp,mf	7,10
+no_GO_iea	GO:0015860	purine nucleoside transmembrane transport	bp	bp,mf	4,4
+no_GO_iea	GO:0015861	cytidine transport	bp	bp,mf	4,4
+no_GO_iea	GO:0015862	uridine transmembrane transport	bp	bp,mf	6,6
+no_GO_iea	GO:0015864	pyrimidine nucleoside transport	bp	bp,mf	6,6
+no_GO_iea	GO:0015865	purine nucleotide transport	bp	bp,mf	33,26
+no_GO_iea	GO:0015866	ADP transport	bp	bp,mf	8,11
+no_GO_iea	GO:0015867	ATP transport	bp	bp,mf	18,14
+no_GO_iea	GO:0015868	purine ribonucleotide transport	bp	bp,mf	30,16
+no_GO_iea	GO:0015871	choline transport	bp	bp,mf	17,17
+no_GO_iea	GO:0015876	acetyl-CoA transport	bp	bp,mf	1,2
+no_GO_iea	GO:0015878	biotin transport	bp	bp,mf	3,3
+no_GO_iea	GO:0015879	carnitine transport	bp	bp,mf	7,6
+no_GO_iea	GO:0015880	coenzyme A transport	bp	bp,mf	2,3
+no_GO_iea	GO:0015881	creatine transmembrane transport	bp	bp,mf	4,4
+no_GO_iea	GO:0015882	L-ascorbic acid transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:0015883	FAD transport	bp	bp,mf	1,2
+no_GO_iea	GO:0015884	folic acid transport	bp	bp,mf	7,7
+no_GO_iea	GO:0015886	heme transport	bp	bp,mf	6,8
+no_GO_iea	GO:0015887	pantothenate transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:0015888	thiamine transport	bp	bp,mf	8,6
+no_GO_iea	GO:0015889	cobalamin transport	bp	bp,mf	10,3
+no_GO_iea	GO:0015908	fatty acid transport	bp	bp,mf	67,31
+no_GO_iea	GO:0015909	long-chain fatty acid transport	bp	bp,mf	35,17
+no_GO_iea	GO:0015912	short-chain fatty acid transport	bp	bp,mf	3,2
+no_GO_iea	GO:0015914	phospholipid transport	bp	bp,mf	93,75
+no_GO_iea	GO:0015916	fatty-acyl-CoA transport	bp	bp,mf	1,3
+no_GO_iea	GO:0015917	aminophospholipid transport	bp	bp,mf	6,11
+no_GO_iea	GO:0015918	sterol transport	bp	bp,mf	66,32
+no_GO_iea	GO:0015931	nucleobase-containing compound transport	bp	bp,mf	182,58
+no_GO_iea	GO:0015980	energy derivation by oxidation of organic compounds	bp	bp,mf	254,9
+no_GO_iea	GO:0015986	proton motive force-driven ATP synthesis	bp	bp,mf	74,18
+no_GO_iea	GO:0016032	viral process	bp	bp,mf	170,35
+no_GO_iea	GO:0016042	lipid catabolic process	bp	bp,mf	244,4
+no_GO_iea	GO:0016043	cellular component organization	bp	bp,mf	5380,899
+no_GO_iea	GO:0016052	carbohydrate catabolic process	bp	bp,mf	107,7
+no_GO_iea	GO:0016055	Wnt signaling pathway	bp	bp,mf	109,15
+no_GO_iea	GO:0016070	RNA metabolic process	bp	bp,mf	1506,146
+no_GO_iea	GO:0016071	mRNA metabolic process	bp	bp,mf	599,2
+no_GO_iea	GO:0016072	rRNA metabolic process	bp	bp,mf	245,3
+no_GO_iea	GO:0016101	diterpenoid metabolic process	bp	bp,mf	77,27
+no_GO_iea	GO:0016192	vesicle-mediated transport	bp	bp,mf	1051,118
+no_GO_iea	GO:0016236	macroautophagy	bp	bp,mf	224,2
+no_GO_iea	GO:0016310	phosphorylation	bp	bp,mf	329,8
+no_GO_iea	GO:0016441	post-transcriptional gene silencing	bp	bp,mf	428,359
+no_GO_iea	GO:0016477	cell migration	bp	bp,mf	696,51
+no_GO_iea	GO:0016567	protein ubiquitination	bp	bp,mf	434,3
+no_GO_iea	GO:0017121	plasma membrane phospholipid scrambling	bp	bp,mf	18,23
+no_GO_iea	GO:0017148	negative regulation of translation	bp	bp,mf	208,33
+no_GO_iea	GO:0018175	protein nucleotidylation	bp	bp,mf	2,2
+no_GO_iea	GO:0018205	peptidyl-lysine modification	bp	bp,mf	101,2
+no_GO_iea	GO:0019058	viral life cycle	bp	bp,mf	109,35
+no_GO_iea	GO:0019184	nonribosomal peptide biosynthetic process	bp	bp,mf	8,1
+no_GO_iea	GO:0019219	regulation of nucleobase-containing compound metabolic process	bp	bp,mf	4185,2116
+no_GO_iea	GO:0019221	cytokine-mediated signaling pathway	bp	bp,mf	422,208
+no_GO_iea	GO:0019222	regulation of metabolic process	bp	bp,mf	6684,2580
+no_GO_iea	GO:0019364	pyridine nucleotide catabolic process	bp	bp,mf	45,7
+no_GO_iea	GO:0019430	removal of superoxide radicals	bp	bp,mf	15,5
+no_GO_iea	GO:0019532	oxalate transport	bp	bp,mf	7,10
+no_GO_iea	GO:0019538	protein metabolic process	bp	bp,mf	3186,202
+no_GO_iea	GO:0019637	organophosphate metabolic process	bp	bp,mf	872,83
+no_GO_iea	GO:0019693	ribose phosphate metabolic process	bp	bp,mf	256,50
+no_GO_iea	GO:0019722	calcium-mediated signaling	bp	bp,mf	126,26
+no_GO_iea	GO:0019725	cellular homeostasis	bp	bp,mf	624,4
+no_GO_iea	GO:0019751	polyol metabolic process	bp	bp,mf	78,5
+no_GO_iea	GO:0019752	carboxylic acid metabolic process	bp	bp,mf	650,35
+no_GO_iea	GO:0019755	one-carbon compound transport	bp	bp,mf	26,13
+no_GO_iea	GO:0019988	charged-tRNA amino acid modification	bp	bp,mf	2,1
+no_GO_iea	GO:0022008	neurogenesis	bp	bp,mf	934,8
+no_GO_iea	GO:0022411	cellular component disassembly	bp	bp,mf	295,8
+no_GO_iea	GO:0022414	reproductive process	bp	bp,mf	1015,2
+no_GO_iea	GO:0022602	ovulation cycle process	bp	bp,mf	18,2
+no_GO_iea	GO:0022607	cellular component assembly	bp	bp,mf	2588,12
+no_GO_iea	GO:0022613	ribonucleoprotein complex biogenesis	bp	bp,mf	461,3
+no_GO_iea	GO:0022900	electron transport chain	bp	bp,mf	95,2
+no_GO_iea	GO:0022904	respiratory electron transport chain	bp	bp,mf	87,2
+no_GO_iea	GO:0023051	regulation of signaling	bp	bp,mf	3397,10
+no_GO_iea	GO:0023052	signaling	bp	bp,mf	4433,1524
+no_GO_iea	GO:0023057	negative regulation of signaling	bp	bp,mf	1430,7
+no_GO_iea	GO:0030001	metal ion transport	bp	bp,mf	570,500
+no_GO_iea	GO:0030003	intracellular monoatomic cation homeostasis	bp	bp,mf	412,4
+no_GO_iea	GO:0030029	actin filament-based process	bp	bp,mf	567,21
+no_GO_iea	GO:0030030	cell projection organization	bp	bp,mf	960,8
+no_GO_iea	GO:0030036	actin cytoskeleton organization	bp	bp,mf	496,9
+no_GO_iea	GO:0030048	actin filament-based movement	bp	bp,mf	99,12
+no_GO_iea	GO:0030154	cell differentiation	bp	bp,mf	2482,8
+no_GO_iea	GO:0030163	protein catabolic process	bp	bp,mf	973,6
+no_GO_iea	GO:0030182	neuron differentiation	bp	bp,mf	770,8
+no_GO_iea	GO:0030185	nitric oxide transport	bp	bp,mf	5,1
+no_GO_iea	GO:0030302	deoxynucleotide transport	bp	bp,mf	1,1
+no_GO_iea	GO:0030488	tRNA methylation	bp	bp,mf	41,2
+no_GO_iea	GO:0030509	BMP signaling pathway	bp	bp,mf	59,8
+no_GO_iea	GO:0030518	nuclear receptor-mediated steroid hormone signaling pathway	bp	bp,mf	54,20
+no_GO_iea	GO:0030522	intracellular receptor signaling pathway	bp	bp,mf	160,65
+no_GO_iea	GO:0030974	thiamine pyrophosphate transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:0031047	regulatory ncRNA-mediated gene silencing	bp	bp,mf	494,359
+no_GO_iea	GO:0031123	RNA 3'-end processing	bp	bp,mf	105,3
+no_GO_iea	GO:0031167	rRNA methylation	bp	bp,mf	29,3
+no_GO_iea	GO:0031175	neuron projection development	bp	bp,mf	495,8
+no_GO_iea	GO:0031396	regulation of protein ubiquitination	bp	bp,mf	164,11
+no_GO_iea	GO:0031398	positive regulation of protein ubiquitination	bp	bp,mf	93,11
+no_GO_iea	GO:0031399	regulation of protein modification process	bp	bp,mf	604,11
+no_GO_iea	GO:0031401	positive regulation of protein modification process	bp	bp,mf	350,11
+no_GO_iea	GO:0031460	glycine betaine transport	bp	bp,mf	2,1
+no_GO_iea	GO:0031547	brain-derived neurotrophic factor receptor signaling pathway	bp	bp,mf	4,1
+no_GO_iea	GO:0031589	cell-substrate adhesion	bp	bp,mf	174,16
+no_GO_iea	GO:0031663	lipopolysaccharide-mediated signaling pathway	bp	bp,mf	20,8
+no_GO_iea	GO:0031667	response to nutrient levels	bp	bp,mf	306,3
+no_GO_iea	GO:0031669	cellular response to nutrient levels	bp	bp,mf	213,3
+no_GO_iea	GO:0031670	cellular response to nutrient	bp	bp,mf	24,3
+no_GO_iea	GO:0031958	nuclear receptor-mediated corticosteroid signaling pathway	bp	bp,mf	3,1
+no_GO_iea	GO:0032218	riboflavin transport	bp	bp,mf	6,6
+no_GO_iea	GO:0032259	methylation	bp	bp,mf	127,8
+no_GO_iea	GO:0032328	alanine transport	bp	bp,mf	17,19
+no_GO_iea	GO:0032329	serine transport	bp	bp,mf	7,6
+no_GO_iea	GO:0032446	protein modification by small protein conjugation	bp	bp,mf	507,3
+no_GO_iea	GO:0032496	response to lipopolysaccharide	bp	bp,mf	183,8
+no_GO_iea	GO:0032501	multicellular organismal process	bp	bp,mf	4692,532
+no_GO_iea	GO:0032502	developmental process	bp	bp,mf	4165,10
+no_GO_iea	GO:0032774	RNA biosynthetic process	bp	bp,mf	1296,139
+no_GO_iea	GO:0032787	monocarboxylic acid metabolic process	bp	bp,mf	417,32
+no_GO_iea	GO:0032868	response to insulin	bp	bp,mf	126,7
+no_GO_iea	GO:0032869	cellular response to insulin stimulus	bp	bp,mf	111,7
+no_GO_iea	GO:0032870	cellular response to hormone stimulus	bp	bp,mf	397,47
+no_GO_iea	GO:0032924	activin receptor signaling pathway	bp	bp,mf	29,9
+no_GO_iea	GO:0032925	regulation of activin receptor signaling pathway	bp	bp,mf	23,2
+no_GO_iea	GO:0032926	negative regulation of activin receptor signaling pathway	bp	bp,mf	18,2
+no_GO_iea	GO:0032984	protein-containing complex disassembly	bp	bp,mf	145,8
+no_GO_iea	GO:0033036	macromolecule localization	bp	bp,mf	1712,226
+no_GO_iea	GO:0033209	tumor necrosis factor-mediated signaling pathway	bp	bp,mf	49,19
+no_GO_iea	GO:0033210	leptin-mediated signaling pathway	bp	bp,mf	8,2
+no_GO_iea	GO:0033273	response to vitamin	bp	bp,mf	25,3
+no_GO_iea	GO:0033554	cellular response to stress	bp	bp,mf	1545,9
+no_GO_iea	GO:0033559	unsaturated fatty acid metabolic process	bp	bp,mf	91,3
+no_GO_iea	GO:0033762	response to glucagon	bp	bp,mf	17,3
+no_GO_iea	GO:0033993	response to lipid	bp	bp,mf	488,28
+no_GO_iea	GO:0034097	response to cytokine	bp	bp,mf	691,208
+no_GO_iea	GO:0034109	homotypic cell-cell adhesion	bp	bp,mf	53,6
+no_GO_iea	GO:0034113	heterotypic cell-cell adhesion	bp	bp,mf	33,11
+no_GO_iea	GO:0034203	glycolipid translocation	bp	bp,mf	1,1
+no_GO_iea	GO:0034204	lipid translocation	bp	bp,mf	48,74
+no_GO_iea	GO:0034219	carbohydrate transmembrane transport	bp	bp,mf	46,39
+no_GO_iea	GO:0034220	monoatomic ion transmembrane transport	bp	bp,mf	624,861
+no_GO_iea	GO:0034229	ethanolamine transport	bp	bp,mf	2,4
+no_GO_iea	GO:0034308	primary alcohol metabolic process	bp	bp,mf	66,28
+no_GO_iea	GO:0034309	primary alcohol biosynthetic process	bp	bp,mf	7,1
+no_GO_iea	GO:0034330	cell junction organization	bp	bp,mf	416,26
+no_GO_iea	GO:0034331	cell junction maintenance	bp	bp,mf	34,12
+no_GO_iea	GO:0034337	RNA folding	bp	bp,mf	1,6
+no_GO_iea	GO:0034340	response to type I interferon	bp	bp,mf	112,18
+no_GO_iea	GO:0034341	response to type II interferon	bp	bp,mf	90,3
+no_GO_iea	GO:0034342	response to type III interferon	bp	bp,mf	14,4
+no_GO_iea	GO:0034589	hydroxyproline transport	bp	bp,mf	1,1
+no_GO_iea	GO:0034599	cellular response to oxidative stress	bp	bp,mf	183,5
+no_GO_iea	GO:0034612	response to tumor necrosis factor	bp	bp,mf	127,19
+no_GO_iea	GO:0034614	cellular response to reactive oxygen species	bp	bp,mf	94,5
+no_GO_iea	GO:0034633	retinol transport	bp	bp,mf	2,3
+no_GO_iea	GO:0034635	glutathione transport	bp	bp,mf	6,7
+no_GO_iea	GO:0034654	nucleobase-containing compound biosynthetic process	bp	bp,mf	1623,212
+no_GO_iea	GO:0034655	nucleobase-containing compound catabolic process	bp	bp,mf	383,7
+no_GO_iea	GO:0034755	iron ion transmembrane transport	bp	bp,mf	13,10
+no_GO_iea	GO:0034775	glutathione transmembrane transport	bp	bp,mf	4,7
+no_GO_iea	GO:0035194	regulatory ncRNA-mediated post-transcriptional gene silencing	bp	bp,mf	421,359
+no_GO_iea	GO:0035195	miRNA-mediated post-transcriptional gene silencing	bp	bp,mf	392,2
+no_GO_iea	GO:0035235	ionotropic glutamate receptor signaling pathway	bp	bp,mf	27,40
+no_GO_iea	GO:0035269	protein O-linked glycosylation via mannose	bp	bp,mf	18,8
+no_GO_iea	GO:0035279	miRNA-mediated gene silencing by mRNA destabilization	bp	bp,mf	108,2
+no_GO_iea	GO:0035349	coenzyme A transmembrane transport	bp	bp,mf	2,3
+no_GO_iea	GO:0035350	FAD transmembrane transport	bp	bp,mf	1,2
+no_GO_iea	GO:0035351	heme transmembrane transport	bp	bp,mf	2,1
+no_GO_iea	GO:0035352	NAD transmembrane transport	bp	bp,mf	2,5
+no_GO_iea	GO:0035378	carbon dioxide transmembrane transport	bp	bp,mf	2,5
+no_GO_iea	GO:0035434	copper ion transmembrane transport	bp	bp,mf	3,6
+no_GO_iea	GO:0035442	dipeptide transmembrane transport	bp	bp,mf	4,5
+no_GO_iea	GO:0035443	tripeptide transmembrane transport	bp	bp,mf	6,7
+no_GO_iea	GO:0035461	vitamin transmembrane transport	bp	bp,mf	15,32
+no_GO_iea	GO:0035524	proline transmembrane transport	bp	bp,mf	7,7
+no_GO_iea	GO:0035556	intracellular signal transduction	bp	bp,mf	1452,159
+no_GO_iea	GO:0035588	G protein-coupled purinergic receptor signaling pathway	bp	bp,mf	3,4
+no_GO_iea	GO:0035589	G protein-coupled purinergic nucleotide receptor signaling pathway	bp	bp,mf	3,10
+no_GO_iea	GO:0035590	purinergic nucleotide receptor signaling pathway	bp	bp,mf	10,21
+no_GO_iea	GO:0035601	protein deacylation	bp	bp,mf	18,2
+no_GO_iea	GO:0035627	ceramide transport	bp	bp,mf	17,9
+no_GO_iea	GO:0035655	interleukin-18-mediated signaling pathway	bp	bp,mf	6,3
+no_GO_iea	GO:0035672	oligopeptide transmembrane transport	bp	bp,mf	9,13
+no_GO_iea	GO:0035674	tricarboxylic acid transmembrane transport	bp	bp,mf	1,6
+no_GO_iea	GO:0035722	interleukin-12-mediated signaling pathway	bp	bp,mf	9,2
+no_GO_iea	GO:0035723	interleukin-15-mediated signaling pathway	bp	bp,mf	11,4
+no_GO_iea	GO:0035725	sodium ion transmembrane transport	bp	bp,mf	113,197
+no_GO_iea	GO:0035771	interleukin-4-mediated signaling pathway	bp	bp,mf	10,4
+no_GO_iea	GO:0035772	interleukin-13-mediated signaling pathway	bp	bp,mf	8,3
+no_GO_iea	GO:0035790	platelet-derived growth factor receptor-alpha signaling pathway	bp	bp,mf	4,2
+no_GO_iea	GO:0035791	platelet-derived growth factor receptor-beta signaling pathway	bp	bp,mf	7,2
+no_GO_iea	GO:0035860	glial cell-derived neurotrophic factor receptor signaling pathway	bp	bp,mf	13,5
+no_GO_iea	GO:0035873	lactate transmembrane transport	bp	bp,mf	4,5
+no_GO_iea	GO:0035924	cellular response to vascular endothelial growth factor stimulus	bp	bp,mf	51,7
+no_GO_iea	GO:0035962	response to interleukin-13	bp	bp,mf	10,3
+no_GO_iea	GO:0035963	cellular response to interleukin-13	bp	bp,mf	10,3
+no_GO_iea	GO:0036005	response to macrophage colony-stimulating factor	bp	bp,mf	7,3
+no_GO_iea	GO:0036006	cellular response to macrophage colony-stimulating factor stimulus	bp	bp,mf	7,3
+no_GO_iea	GO:0036015	response to interleukin-3	bp	bp,mf	4,3
+no_GO_iea	GO:0036016	cellular response to interleukin-3	bp	bp,mf	4,3
+no_GO_iea	GO:0036017	response to erythropoietin	bp	bp,mf	9,2
+no_GO_iea	GO:0036018	cellular response to erythropoietin	bp	bp,mf	9,2
+no_GO_iea	GO:0036048	protein desuccinylation	bp	bp,mf	1,2
+no_GO_iea	GO:0036049	peptidyl-lysine desuccinylation	bp	bp,mf	1,2
+no_GO_iea	GO:0036066	protein O-linked glycosylation via fucose	bp	bp,mf	6,1
+no_GO_iea	GO:0036092	phosphatidylinositol-3-phosphate biosynthetic process	bp	bp,mf	14,21
+no_GO_iea	GO:0036100	leukotriene catabolic process	bp	bp,mf	5,4
+no_GO_iea	GO:0036101	leukotriene B4 catabolic process	bp	bp,mf	3,4
+no_GO_iea	GO:0036102	leukotriene B4 metabolic process	bp	bp,mf	4,4
+no_GO_iea	GO:0036119	response to platelet-derived growth factor	bp	bp,mf	12,4
+no_GO_iea	GO:0036120	cellular response to platelet-derived growth factor stimulus	bp	bp,mf	11,4
+no_GO_iea	GO:0036211	protein modification process	bp	bp,mf	1229,17
+no_GO_iea	GO:0036260	RNA capping	bp	bp,mf	20,3
+no_GO_iea	GO:0036261	7-methylguanosine cap hypermethylation	bp	bp,mf	12,1
+no_GO_iea	GO:0036265	RNA (guanine-N7)-methylation	bp	bp,mf	5,5
+no_GO_iea	GO:0036323	vascular endothelial growth factor receptor-1 signaling pathway	bp	bp,mf	1,1
+no_GO_iea	GO:0036462	TRAIL-activated apoptotic signaling pathway	bp	bp,mf	8,1
+no_GO_iea	GO:0038003	G protein-coupled opioid receptor signaling pathway	bp	bp,mf	4,7
+no_GO_iea	GO:0038007	netrin-activated signaling pathway	bp	bp,mf	3,7
+no_GO_iea	GO:0038026	reelin-mediated signaling pathway	bp	bp,mf	10,2
+no_GO_iea	GO:0038027	apolipoprotein A-I-mediated signaling pathway	bp	bp,mf	5,2
+no_GO_iea	GO:0038043	interleukin-5-mediated signaling pathway	bp	bp,mf	10,3
+no_GO_iea	GO:0038063	collagen-activated tyrosine kinase receptor signaling pathway	bp	bp,mf	6,2
+no_GO_iea	GO:0038065	collagen-activated signaling pathway	bp	bp,mf	9,5
+no_GO_iea	GO:0038084	vascular endothelial growth factor signaling pathway	bp	bp,mf	22,7
+no_GO_iea	GO:0038093	Fc receptor signaling pathway	bp	bp,mf	50,14
+no_GO_iea	GO:0038094	Fc-gamma receptor signaling pathway	bp	bp,mf	30,7
+no_GO_iea	GO:0038095	Fc-epsilon receptor signaling pathway	bp	bp,mf	23,3
+no_GO_iea	GO:0038110	interleukin-2-mediated signaling pathway	bp	bp,mf	9,4
+no_GO_iea	GO:0038111	interleukin-7-mediated signaling pathway	bp	bp,mf	9,4
+no_GO_iea	GO:0038112	interleukin-8-mediated signaling pathway	bp	bp,mf	6,2
+no_GO_iea	GO:0038113	interleukin-9-mediated signaling pathway	bp	bp,mf	8,1
+no_GO_iea	GO:0038115	chemokine (C-C motif) ligand 19 signaling pathway	bp	bp,mf	2,1
+no_GO_iea	GO:0038116	chemokine (C-C motif) ligand 21 signaling pathway	bp	bp,mf	4,1
+no_GO_iea	GO:0038127	ERBB signaling pathway	bp	bp,mf	62,2
+no_GO_iea	GO:0038145	macrophage colony-stimulating factor signaling pathway	bp	bp,mf	3,3
+no_GO_iea	GO:0038146	chemokine (C-X-C motif) ligand 12 signaling pathway	bp	bp,mf	7,1
+no_GO_iea	GO:0038154	interleukin-11-mediated signaling pathway	bp	bp,mf	6,4
+no_GO_iea	GO:0038155	interleukin-23-mediated signaling pathway	bp	bp,mf	9,3
+no_GO_iea	GO:0038156	interleukin-3-mediated signaling pathway	bp	bp,mf	8,3
+no_GO_iea	GO:0038157	granulocyte-macrophage colony-stimulating factor signaling pathway	bp	bp,mf	5,1
+no_GO_iea	GO:0038161	prolactin signaling pathway	bp	bp,mf	2,2
+no_GO_iea	GO:0038162	erythropoietin-mediated signaling pathway	bp	bp,mf	7,2
+no_GO_iea	GO:0038163	thrombopoietin-mediated signaling pathway	bp	bp,mf	8,2
+no_GO_iea	GO:0038165	oncostatin-M-mediated signaling pathway	bp	bp,mf	8,3
+no_GO_iea	GO:0038166	angiotensin-activated signaling pathway	bp	bp,mf	14,3
+no_GO_iea	GO:0038171	cannabinoid signaling pathway	bp	bp,mf	3,3
+no_GO_iea	GO:0038172	interleukin-33-mediated signaling pathway	bp	bp,mf	9,2
+no_GO_iea	GO:0038178	complement component C5a signaling pathway	bp	bp,mf	1,3
+no_GO_iea	GO:0038179	neurotrophin signaling pathway	bp	bp,mf	17,3
+no_GO_iea	GO:0038180	nerve growth factor signaling pathway	bp	bp,mf	11,1
+no_GO_iea	GO:0038183	bile acid signaling pathway	bp	bp,mf	5,3
+no_GO_iea	GO:0038184	adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway	bp	bp,mf	3,3
+no_GO_iea	GO:0038188	cholecystokinin signaling pathway	bp	bp,mf	2,2
+no_GO_iea	GO:0038192	gastric inhibitory peptide signaling pathway	bp	bp,mf	2,1
+no_GO_iea	GO:0038194	thyroid-stimulating hormone signaling pathway	bp	bp,mf	1,2
+no_GO_iea	GO:0038195	urokinase plasminogen activator signaling pathway	bp	bp,mf	4,1
+no_GO_iea	GO:0038196	type III interferon-mediated signaling pathway	bp	bp,mf	13,4
+no_GO_iea	GO:0040011	locomotion	bp	bp,mf	275,110
+no_GO_iea	GO:0042044	fluid transport	bp	bp,mf	24,17
+no_GO_iea	GO:0042180	ketone metabolic process	bp	bp,mf	66,7
+no_GO_iea	GO:0042181	ketone biosynthetic process	bp	bp,mf	32,5
+no_GO_iea	GO:0042182	ketone catabolic process	bp	bp,mf	8,2
+no_GO_iea	GO:0042221	response to chemical	bp	bp,mf	2689,915
+no_GO_iea	GO:0042254	ribosome biogenesis	bp	bp,mf	291,3
+no_GO_iea	GO:0042330	taxis	bp	bp,mf	271,110
+no_GO_iea	GO:0042350	GDP-L-fucose biosynthetic process	bp	bp,mf	5,1
+no_GO_iea	GO:0042359	vitamin D metabolic process	bp	bp,mf	16,5
+no_GO_iea	GO:0042362	fat-soluble vitamin biosynthetic process	bp	bp,mf	5,5
+no_GO_iea	GO:0042364	water-soluble vitamin biosynthetic process	bp	bp,mf	4,1
+no_GO_iea	GO:0042368	vitamin D biosynthetic process	bp	bp,mf	3,5
+no_GO_iea	GO:0042391	regulation of membrane potential	bp	bp,mf	355,111
+no_GO_iea	GO:0042398	modified amino acid biosynthetic process	bp	bp,mf	36,2
+no_GO_iea	GO:0042445	hormone metabolic process	bp	bp,mf	161,27
+no_GO_iea	GO:0042558	pteridine-containing compound metabolic process	bp	bp,mf	29,1
+no_GO_iea	GO:0042559	pteridine-containing compound biosynthetic process	bp	bp,mf	15,1
+no_GO_iea	GO:0042572	retinol metabolic process	bp	bp,mf	25,27
+no_GO_iea	GO:0042592	homeostatic process	bp	bp,mf	1232,4
+no_GO_iea	GO:0042698	ovulation cycle	bp	bp,mf	22,2
+no_GO_iea	GO:0042699	follicle-stimulating hormone signaling pathway	bp	bp,mf	4,2
+no_GO_iea	GO:0042700	luteinizing hormone signaling pathway	bp	bp,mf	3,1
+no_GO_iea	GO:0042758	long-chain fatty acid catabolic process	bp	bp,mf	7,4
+no_GO_iea	GO:0042780	tRNA 3'-end processing	bp	bp,mf	9,3
+no_GO_iea	GO:0042816	vitamin B6 metabolic process	bp	bp,mf	5,1
+no_GO_iea	GO:0042819	vitamin B6 biosynthetic process	bp	bp,mf	3,1
+no_GO_iea	GO:0042822	pyridoxal 5'-phosphate metabolic process	bp	bp,mf	3,1
+no_GO_iea	GO:0042823	pyridoxal 5'-phosphate biosynthetic process	bp	bp,mf	2,1
+no_GO_iea	GO:0042883	L-cysteine transport	bp	bp,mf	2,2
+no_GO_iea	GO:0042908	xenobiotic transport	bp	bp,mf	35,26
+no_GO_iea	GO:0042918	alkanesulfonate transmembrane transport	bp	bp,mf	4,4
+no_GO_iea	GO:0042921	nuclear receptor-mediated glucocorticoid signaling pathway	bp	bp,mf	3,1
+no_GO_iea	GO:0042938	dipeptide transport	bp	bp,mf	4,5
+no_GO_iea	GO:0042939	tripeptide transport	bp	bp,mf	8,9
+no_GO_iea	GO:0042940	D-amino acid transport	bp	bp,mf	4,1
+no_GO_iea	GO:0042946	glucoside transport	bp	bp,mf	2,3
+no_GO_iea	GO:0043043	peptide biosynthetic process	bp	bp,mf	15,1
+no_GO_iea	GO:0043085	positive regulation of catalytic activity	bp	bp,mf	287,11
+no_GO_iea	GO:0043094	metabolic compound salvage	bp	bp,mf	31,1
+no_GO_iea	GO:0043102	amino acid salvage	bp	bp,mf	4,1
+no_GO_iea	GO:0043132	NAD transport	bp	bp,mf	2,5
+no_GO_iea	GO:0043170	macromolecule metabolic process	bp	bp,mf	5146,397
+no_GO_iea	GO:0043207	response to external biotic stimulus	bp	bp,mf	1104,33
+no_GO_iea	GO:0043278	response to morphine	bp	bp,mf	5,1
+no_GO_iea	GO:0043279	response to alkaloid	bp	bp,mf	26,1
+no_GO_iea	GO:0043401	steroid hormone receptor signaling pathway	bp	bp,mf	56,20
+no_GO_iea	GO:0043412	macromolecule modification	bp	bp,mf	1430,46
+no_GO_iea	GO:0043414	macromolecule methylation	bp	bp,mf	116,8
+no_GO_iea	GO:0043434	response to peptide hormone	bp	bp,mf	228,18
+no_GO_iea	GO:0043435	response to corticotropin-releasing hormone	bp	bp,mf	4,2
+no_GO_iea	GO:0043436	oxoacid metabolic process	bp	bp,mf	668,35
+no_GO_iea	GO:0043487	regulation of RNA stability	bp	bp,mf	311,2
+no_GO_iea	GO:0043488	regulation of mRNA stability	bp	bp,mf	298,2
+no_GO_iea	GO:0043555	regulation of translation in response to stress	bp	bp,mf	21,4
+no_GO_iea	GO:0043558	regulation of translational initiation in response to stress	bp	bp,mf	8,4
+no_GO_iea	GO:0043687	post-translational protein modification	bp	bp,mf	636,5
+no_GO_iea	GO:0043933	protein-containing complex organization	bp	bp,mf	1320,18
+no_GO_iea	GO:0043954	cellular component maintenance	bp	bp,mf	45,12
+no_GO_iea	GO:0044057	regulation of system process	bp	bp,mf	496,21
+no_GO_iea	GO:0044085	cellular component biogenesis	bp	bp,mf	2810,15
+no_GO_iea	GO:0044093	positive regulation of molecular function	bp	bp,mf	367,11
+no_GO_iea	GO:0044238	primary metabolic process	bp	bp,mf	6463,517
+no_GO_iea	GO:0044272	sulfur compound biosynthetic process	bp	bp,mf	106,3
+no_GO_iea	GO:0044281	small molecule metabolic process	bp	bp,mf	1293,121
+no_GO_iea	GO:0044282	small molecule catabolic process	bp	bp,mf	312,6
+no_GO_iea	GO:0044283	small molecule biosynthetic process	bp	bp,mf	386,16
+no_GO_iea	GO:0044320	cellular response to leptin stimulus	bp	bp,mf	10,2
+no_GO_iea	GO:0044321	response to leptin	bp	bp,mf	13,2
+no_GO_iea	GO:0044344	cellular response to fibroblast growth factor stimulus	bp	bp,mf	60,5
+no_GO_iea	GO:0044403	biological process involved in symbiotic interaction	bp	bp,mf	85,36
+no_GO_iea	GO:0044406	adhesion of symbiont to host	bp	bp,mf	11,1
+no_GO_iea	GO:0044409	symbiont entry into host	bp	bp,mf	43,35
+no_GO_iea	GO:0044419	biological process involved in interspecies interaction between organisms	bp	bp,mf	1235,69
+no_GO_iea	GO:0044650	adhesion of symbiont to host cell	bp	bp,mf	10,1
+no_GO_iea	GO:0045017	glycerolipid biosynthetic process	bp	bp,mf	205,21
+no_GO_iea	GO:0045087	innate immune response	bp	bp,mf	600,25
+no_GO_iea	GO:0045103	intermediate filament-based process	bp	bp,mf	88,3
+no_GO_iea	GO:0045104	intermediate filament cytoskeleton organization	bp	bp,mf	87,3
+no_GO_iea	GO:0045117	azole transmembrane transport	bp	bp,mf	13,13
+no_GO_iea	GO:0045137	development of primary sexual characteristics	bp	bp,mf	93,2
+no_GO_iea	GO:0045184	establishment of protein localization	bp	bp,mf	825,44
+no_GO_iea	GO:0045332	phospholipid translocation	bp	bp,mf	46,34
+no_GO_iea	GO:0045333	cellular respiration	bp	bp,mf	203,9
+no_GO_iea	GO:0045727	positive regulation of translation	bp	bp,mf	133,14
+no_GO_iea	GO:0045744	negative regulation of G protein-coupled receptor signaling pathway	bp	bp,mf	71,1
+no_GO_iea	GO:0045892	negative regulation of DNA-templated transcription	bp	bp,mf	1259,466
+no_GO_iea	GO:0045893	positive regulation of DNA-templated transcription	bp	bp,mf	1459,655
+no_GO_iea	GO:0045934	negative regulation of nucleobase-containing compound metabolic process	bp	bp,mf	1516,466
+no_GO_iea	GO:0045944	positive regulation of transcription by RNA polymerase II	bp	bp,mf	1092,362
+no_GO_iea	GO:0046031	ADP metabolic process	bp	bp,mf	45,7
+no_GO_iea	GO:0046032	ADP catabolic process	bp	bp,mf	42,7
+no_GO_iea	GO:0046033	AMP metabolic process	bp	bp,mf	18,1
+no_GO_iea	GO:0046034	ATP metabolic process	bp	bp,mf	147,25
+no_GO_iea	GO:0046035	CMP metabolic process	bp	bp,mf	2,4
+no_GO_iea	GO:0046037	GMP metabolic process	bp	bp,mf	12,9
+no_GO_iea	GO:0046049	UMP metabolic process	bp	bp,mf	9,4
+no_GO_iea	GO:0046053	dAMP metabolic process	bp	bp,mf	4,3
+no_GO_iea	GO:0046068	cGMP metabolic process	bp	bp,mf	12,10
+no_GO_iea	GO:0046165	alcohol biosynthetic process	bp	bp,mf	81,6
+no_GO_iea	GO:0046173	polyol biosynthetic process	bp	bp,mf	42,5
+no_GO_iea	GO:0046184	aldehyde biosynthetic process	bp	bp,mf	8,1
+no_GO_iea	GO:0046185	aldehyde catabolic process	bp	bp,mf	14,2
+no_GO_iea	GO:0046295	glycolate biosynthetic process	bp	bp,mf	1,1
+no_GO_iea	GO:0046368	GDP-L-fucose metabolic process	bp	bp,mf	6,1
+no_GO_iea	GO:0046385	deoxyribose phosphate biosynthetic process	bp	bp,mf	18,3
+no_GO_iea	GO:0046390	ribose phosphate biosynthetic process	bp	bp,mf	140,35
+no_GO_iea	GO:0046394	carboxylic acid biosynthetic process	bp	bp,mf	221,5
+no_GO_iea	GO:0046395	carboxylic acid catabolic process	bp	bp,mf	208,4
+no_GO_iea	GO:0046425	regulation of receptor signaling pathway via JAK-STAT	bp	bp,mf	86,3
+no_GO_iea	GO:0046434	organophosphate catabolic process	bp	bp,mf	159,7
+no_GO_iea	GO:0046474	glycerophospholipid biosynthetic process	bp	bp,mf	188,21
+no_GO_iea	GO:0046486	glycerolipid metabolic process	bp	bp,mf	334,21
+no_GO_iea	GO:0046496	nicotinamide nucleotide metabolic process	bp	bp,mf	98,7
+no_GO_iea	GO:0046545	development of primary female sexual characteristics	bp	bp,mf	42,2
+no_GO_iea	GO:0046660	female sex differentiation	bp	bp,mf	48,2
+no_GO_iea	GO:0046710	GDP metabolic process	bp	bp,mf	3,8
+no_GO_iea	GO:0046713	borate transport	bp	bp,mf	1,1
+no_GO_iea	GO:0046718	symbiont entry into host cell	bp	bp,mf	43,35
+no_GO_iea	GO:0046836	glycolipid transport	bp	bp,mf	7,5
+no_GO_iea	GO:0046854	phosphatidylinositol phosphate biosynthetic process	bp	bp,mf	43,21
+no_GO_iea	GO:0046864	isoprenoid transport	bp	bp,mf	3,3
+no_GO_iea	GO:0046865	terpenoid transport	bp	bp,mf	3,3
+no_GO_iea	GO:0046900	tetrahydrofolylpolyglutamate metabolic process	bp	bp,mf	2,1
+no_GO_iea	GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	bp	bp,mf	1,1
+no_GO_iea	GO:0046903	secretion	bp	bp,mf	345,1
+no_GO_iea	GO:0046907	intracellular transport	bp	bp,mf	1209,59
+no_GO_iea	GO:0046942	carboxylic acid transport	bp	bp,mf	240,227
+no_GO_iea	GO:0046963	3'-phosphoadenosine 5'-phosphosulfate transport	bp	bp,mf	2,2
+no_GO_iea	GO:0048008	platelet-derived growth factor receptor signaling pathway	bp	bp,mf	25,4
+no_GO_iea	GO:0048009	insulin-like growth factor receptor signaling pathway	bp	bp,mf	13,2
+no_GO_iea	GO:0048010	vascular endothelial growth factor receptor signaling pathway	bp	bp,mf	31,1
+no_GO_iea	GO:0048012	hepatocyte growth factor receptor signaling pathway	bp	bp,mf	8,1
+no_GO_iea	GO:0048013	ephrin receptor signaling pathway	bp	bp,mf	45,17
+no_GO_iea	GO:0048468	cell development	bp	bp,mf	1558,8
+no_GO_iea	GO:0048511	rhythmic process	bp	bp,mf	123,2
+no_GO_iea	GO:0048513	animal organ development	bp	bp,mf	1640,2
+no_GO_iea	GO:0048518	positive regulation of biological process	bp	bp,mf	6141,694
+no_GO_iea	GO:0048519	negative regulation of biological process	bp	bp,mf	5398,863
+no_GO_iea	GO:0048522	positive regulation of cellular process	bp	bp,mf	5637,682
+no_GO_iea	GO:0048523	negative regulation of cellular process	bp	bp,mf	5113,863
+no_GO_iea	GO:0048545	response to steroid hormone	bp	bp,mf	129,20
+no_GO_iea	GO:0048583	regulation of response to stimulus	bp	bp,mf	4174,36
+no_GO_iea	GO:0048584	positive regulation of response to stimulus	bp	bp,mf	2362,12
+no_GO_iea	GO:0048585	negative regulation of response to stimulus	bp	bp,mf	1708,7
+no_GO_iea	GO:0048608	reproductive structure development	bp	bp,mf	111,2
+no_GO_iea	GO:0048609	multicellular organismal reproductive process	bp	bp,mf	606,2
+no_GO_iea	GO:0048666	neuron development	bp	bp,mf	597,8
+no_GO_iea	GO:0048667	cell morphogenesis involved in neuron differentiation	bp	bp,mf	293,8
+no_GO_iea	GO:0048699	generation of neurons	bp	bp,mf	820,8
+no_GO_iea	GO:0048731	system development	bp	bp,mf	2375,10
+no_GO_iea	GO:0048790	maintenance of presynaptic active zone structure	bp	bp,mf	2,7
+no_GO_iea	GO:0048812	neuron projection morphogenesis	bp	bp,mf	339,8
+no_GO_iea	GO:0048856	anatomical structure development	bp	bp,mf	3752,10
+no_GO_iea	GO:0048858	cell projection morphogenesis	bp	bp,mf	347,8
+no_GO_iea	GO:0048861	leukemia inhibitory factor signaling pathway	bp	bp,mf	6,2
+no_GO_iea	GO:0048869	cellular developmental process	bp	bp,mf	2484,8
+no_GO_iea	GO:0048870	cell motility	bp	bp,mf	936,51
+no_GO_iea	GO:0048878	chemical homeostasis	bp	bp,mf	829,4
+no_GO_iea	GO:0050657	nucleic acid transport	bp	bp,mf	123,2
+no_GO_iea	GO:0050658	RNA transport	bp	bp,mf	123,2
+no_GO_iea	GO:0050776	regulation of immune response	bp	bp,mf	1070,26
+no_GO_iea	GO:0050778	positive regulation of immune response	bp	bp,mf	727,12
+no_GO_iea	GO:0050779	RNA destabilization	bp	bp,mf	204,2
+no_GO_iea	GO:0050789	regulation of biological process	bp	bp,mf	12395,4098
+no_GO_iea	GO:0050790	regulation of catalytic activity	bp	bp,mf	513,11
+no_GO_iea	GO:0050794	regulation of cellular process	bp	bp,mf	11836,4078
+no_GO_iea	GO:0050801	monoatomic ion homeostasis	bp	bp,mf	462,4
+no_GO_iea	GO:0050808	synapse organization	bp	bp,mf	250,26
+no_GO_iea	GO:0050877	nervous system process	bp	bp,mf	880,510
+no_GO_iea	GO:0050896	response to stimulus	bp	bp,mf	7178,2036
+no_GO_iea	GO:0050906	detection of stimulus involved in sensory perception	bp	bp,mf	222,447
+no_GO_iea	GO:0050907	detection of chemical stimulus involved in sensory perception	bp	bp,mf	182,447
+no_GO_iea	GO:0050909	sensory perception of taste	bp	bp,mf	55,27
+no_GO_iea	GO:0050911	detection of chemical stimulus involved in sensory perception of smell	bp	bp,mf	143,420
+no_GO_iea	GO:0050912	detection of chemical stimulus involved in sensory perception of taste	bp	bp,mf	37,27
+no_GO_iea	GO:0050913	sensory perception of bitter taste	bp	bp,mf	35,20
+no_GO_iea	GO:0050915	sensory perception of sour taste	bp	bp,mf	12,2
+no_GO_iea	GO:0050916	sensory perception of sweet taste	bp	bp,mf	5,3
+no_GO_iea	GO:0050918	positive chemotaxis	bp	bp,mf	20,41
+no_GO_iea	GO:0050919	negative chemotaxis	bp	bp,mf	29,26
+no_GO_iea	GO:0051156	glucose 6-phosphate metabolic process	bp	bp,mf	19,5
+no_GO_iea	GO:0051168	nuclear export	bp	bp,mf	144,14
+no_GO_iea	GO:0051169	nuclear transport	bp	bp,mf	222,57
+no_GO_iea	GO:0051170	import into nucleus	bp	bp,mf	94,23
+no_GO_iea	GO:0051179	localization	bp	bp,mf	3988,1586
+no_GO_iea	GO:0051180	vitamin transport	bp	bp,mf	53,35
+no_GO_iea	GO:0051234	establishment of localization	bp	bp,mf	3407,1586
+no_GO_iea	GO:0051236	establishment of RNA localization	bp	bp,mf	125,2
+no_GO_iea	GO:0051239	regulation of multicellular organismal process	bp	bp,mf	2757,21
+no_GO_iea	GO:0051246	regulation of protein metabolic process	bp	bp,mf	1495,82
+no_GO_iea	GO:0051247	positive regulation of protein metabolic process	bp	bp,mf	754,25
+no_GO_iea	GO:0051248	negative regulation of protein metabolic process	bp	bp,mf	594,33
+no_GO_iea	GO:0051252	regulation of RNA metabolic process	bp	bp,mf	3862,2116
+no_GO_iea	GO:0051253	negative regulation of RNA metabolic process	bp	bp,mf	1395,466
+no_GO_iea	GO:0051254	positive regulation of RNA metabolic process	bp	bp,mf	1711,657
+no_GO_iea	GO:0051338	regulation of transferase activity	bp	bp,mf	288,11
+no_GO_iea	GO:0051438	regulation of ubiquitin-protein transferase activity	bp	bp,mf	18,11
+no_GO_iea	GO:0051443	positive regulation of ubiquitin-protein transferase activity	bp	bp,mf	11,11
+no_GO_iea	GO:0051480	regulation of cytosolic calcium ion concentration	bp	bp,mf	45,4
+no_GO_iea	GO:0051503	adenine nucleotide transport	bp	bp,mf	32,23
+no_GO_iea	GO:0051593	response to folic acid	bp	bp,mf	1,3
+no_GO_iea	GO:0051595	response to methylglyoxal	bp	bp,mf	2,2
+no_GO_iea	GO:0051596	methylglyoxal catabolic process	bp	bp,mf	2,2
+no_GO_iea	GO:0051604	protein maturation	bp	bp,mf	546,81
+no_GO_iea	GO:0051606	detection of stimulus	bp	bp,mf	334,462
+no_GO_iea	GO:0051610	serotonin uptake	bp	bp,mf	9,3
+no_GO_iea	GO:0051620	norepinephrine uptake	bp	bp,mf	6,1
+no_GO_iea	GO:0051641	cellular localization	bp	bp,mf	1785,82
+no_GO_iea	GO:0051649	establishment of localization in cell	bp	bp,mf	1451,64
+no_GO_iea	GO:0051668	localization within membrane	bp	bp,mf	522,18
+no_GO_iea	GO:0051701	biological process involved in interaction with host	bp	bp,mf	77,36
+no_GO_iea	GO:0051707	response to other organism	bp	bp,mf	1104,33
+no_GO_iea	GO:0051716	cellular response to stimulus	bp	bp,mf	5602,1606
+no_GO_iea	GO:0051726	regulation of cell cycle	bp	bp,mf	1089,53
+no_GO_iea	GO:0051899	membrane depolarization	bp	bp,mf	71,8
+no_GO_iea	GO:0051938	L-glutamate import	bp	bp,mf	17,17
+no_GO_iea	GO:0051958	methotrexate transport	bp	bp,mf	1,2
+no_GO_iea	GO:0051977	lysophospholipid transport	bp	bp,mf	3,2
+no_GO_iea	GO:0052652	cyclic purine nucleotide metabolic process	bp	bp,mf	27,10
+no_GO_iea	GO:0055074	calcium ion homeostasis	bp	bp,mf	182,4
+no_GO_iea	GO:0055080	monoatomic cation homeostasis	bp	bp,mf	453,4
+no_GO_iea	GO:0055082	intracellular chemical homeostasis	bp	bp,mf	525,4
+no_GO_iea	GO:0055085	transmembrane transport	bp	bp,mf	1006,1249
+no_GO_iea	GO:0055086	nucleobase-containing small molecule metabolic process	bp	bp,mf	539,56
+no_GO_iea	GO:0060047	heart contraction	bp	bp,mf	82,12
+no_GO_iea	GO:0060048	cardiac muscle contraction	bp	bp,mf	72,12
+no_GO_iea	GO:0060078	regulation of postsynaptic membrane potential	bp	bp,mf	27,81
+no_GO_iea	GO:0060079	excitatory postsynaptic potential	bp	bp,mf	21,52
+no_GO_iea	GO:0060183	apelin receptor signaling pathway	bp	bp,mf	3,1
+no_GO_iea	GO:0060255	regulation of macromolecule metabolic process	bp	bp,mf	6214,2580
+no_GO_iea	GO:0060326	cell chemotaxis	bp	bp,mf	194,51
+no_GO_iea	GO:0060333	type II interferon-mediated signaling pathway	bp	bp,mf	14,3
+no_GO_iea	GO:0060337	type I interferon-mediated signaling pathway	bp	bp,mf	65,18
+no_GO_iea	GO:0060759	regulation of response to cytokine stimulus	bp	bp,mf	197,5
+no_GO_iea	GO:0060761	negative regulation of response to cytokine stimulus	bp	bp,mf	110,5
+no_GO_iea	GO:0061013	regulation of mRNA catabolic process	bp	bp,mf	331,2
+no_GO_iea	GO:0061014	positive regulation of mRNA catabolic process	bp	bp,mf	217,2
+no_GO_iea	GO:0061024	membrane organization	bp	bp,mf	675,188
+no_GO_iea	GO:0061025	membrane fusion	bp	bp,mf	136,40
+no_GO_iea	GO:0061157	mRNA destabilization	bp	bp,mf	201,2
+no_GO_iea	GO:0061337	cardiac conduction	bp	bp,mf	67,21
+no_GO_iea	GO:0061458	reproductive system development	bp	bp,mf	111,2
+no_GO_iea	GO:0061564	axon development	bp	bp,mf	292,8
+no_GO_iea	GO:0061615	glycolytic process through fructose-6-phosphate	bp	bp,mf	26,4
+no_GO_iea	GO:0061642	chemoattraction of axon	bp	bp,mf	2,1
+no_GO_iea	GO:0061737	leukotriene signaling pathway	bp	bp,mf	1,4
+no_GO_iea	GO:0061753	substrate localization to autophagosome	bp	bp,mf	3,2
+no_GO_iea	GO:0061919	process utilizing autophagic mechanism	bp	bp,mf	258,2
+no_GO_iea	GO:0062197	cellular response to chemical stress	bp	bp,mf	224,5
+no_GO_iea	GO:0065003	protein-containing complex assembly	bp	bp,mf	1164,10
+no_GO_iea	GO:0065004	protein-DNA complex assembly	bp	bp,mf	140,10
+no_GO_iea	GO:0065007	biological regulation	bp	bp,mf	12834,4238
+no_GO_iea	GO:0065008	regulation of biological quality	bp	bp,mf	2566,229
+no_GO_iea	GO:0065009	regulation of molecular function	bp	bp,mf	691,11
+no_GO_iea	GO:0070050	neuron cellular homeostasis	bp	bp,mf	28,2
+no_GO_iea	GO:0070098	chemokine-mediated signaling pathway	bp	bp,mf	65,36
+no_GO_iea	GO:0070099	regulation of chemokine-mediated signaling pathway	bp	bp,mf	13,1
+no_GO_iea	GO:0070100	negative regulation of chemokine-mediated signaling pathway	bp	bp,mf	9,1
+no_GO_iea	GO:0070102	interleukin-6-mediated signaling pathway	bp	bp,mf	18,6
+no_GO_iea	GO:0070106	interleukin-27-mediated signaling pathway	bp	bp,mf	11,3
+no_GO_iea	GO:0070120	ciliary neurotrophic factor-mediated signaling pathway	bp	bp,mf	8,4
+no_GO_iea	GO:0070252	actin-mediated cell contraction	bp	bp,mf	76,12
+no_GO_iea	GO:0070327	thyroid hormone transport	bp	bp,mf	8,8
+no_GO_iea	GO:0070475	rRNA base methylation	bp	bp,mf	11,1
+no_GO_iea	GO:0070476	rRNA (guanine-N7)-methylation	bp	bp,mf	3,1
+no_GO_iea	GO:0070493	thrombin-activated receptor signaling pathway	bp	bp,mf	6,4
+no_GO_iea	GO:0070498	interleukin-1-mediated signaling pathway	bp	bp,mf	31,7
+no_GO_iea	GO:0070555	response to interleukin-1	bp	bp,mf	86,7
+no_GO_iea	GO:0070574	cadmium ion transmembrane transport	bp	bp,mf	5,2
+no_GO_iea	GO:0070588	calcium ion transmembrane transport	bp	bp,mf	175,150
+no_GO_iea	GO:0070647	protein modification by small protein conjugation or removal	bp	bp,mf	589,3
+no_GO_iea	GO:0070669	response to interleukin-2	bp	bp,mf	10,4
+no_GO_iea	GO:0070670	response to interleukin-4	bp	bp,mf	25,4
+no_GO_iea	GO:0070671	response to interleukin-12	bp	bp,mf	11,2
+no_GO_iea	GO:0070672	response to interleukin-15	bp	bp,mf	11,4
+no_GO_iea	GO:0070673	response to interleukin-18	bp	bp,mf	6,3
+no_GO_iea	GO:0070741	response to interleukin-6	bp	bp,mf	35,6
+no_GO_iea	GO:0070777	D-aspartate transmembrane transport	bp	bp,mf	3,1
+no_GO_iea	GO:0070778	L-aspartate transmembrane transport	bp	bp,mf	6,9
+no_GO_iea	GO:0070837	dehydroascorbic acid transport	bp	bp,mf	13,8
+no_GO_iea	GO:0070848	response to growth factor	bp	bp,mf	356,26
+no_GO_iea	GO:0070887	cellular response to chemical stimulus	bp	bp,mf	1576,208
+no_GO_iea	GO:0070897	transcription preinitiation complex assembly	bp	bp,mf	72,10
+no_GO_iea	GO:0070925	organelle assembly	bp	bp,mf	866,2
+no_GO_iea	GO:0071104	response to interleukin-9	bp	bp,mf	9,1
+no_GO_iea	GO:0071214	cellular response to abiotic stimulus	bp	bp,mf	264,2
+no_GO_iea	GO:0071216	cellular response to biotic stimulus	bp	bp,mf	172,8
+no_GO_iea	GO:0071219	cellular response to molecule of bacterial origin	bp	bp,mf	152,8
+no_GO_iea	GO:0071222	cellular response to lipopolysaccharide	bp	bp,mf	136,8
+no_GO_iea	GO:0071231	cellular response to folic acid	bp	bp,mf	1,3
+no_GO_iea	GO:0071265	L-methionine biosynthetic process	bp	bp,mf	8,1
+no_GO_iea	GO:0071267	L-methionine salvage	bp	bp,mf	4,1
+no_GO_iea	GO:0071295	cellular response to vitamin	bp	bp,mf	11,3
+no_GO_iea	GO:0071312	cellular response to alkaloid	bp	bp,mf	21,1
+no_GO_iea	GO:0071315	cellular response to morphine	bp	bp,mf	2,1
+no_GO_iea	GO:0071317	cellular response to isoquinoline alkaloid	bp	bp,mf	2,1
+no_GO_iea	GO:0071345	cellular response to cytokine stimulus	bp	bp,mf	614,208
+no_GO_iea	GO:0071346	cellular response to type II interferon	bp	bp,mf	52,3
+no_GO_iea	GO:0071347	cellular response to interleukin-1	bp	bp,mf	68,7
+no_GO_iea	GO:0071349	cellular response to interleukin-12	bp	bp,mf	11,2
+no_GO_iea	GO:0071350	cellular response to interleukin-15	bp	bp,mf	11,4
+no_GO_iea	GO:0071351	cellular response to interleukin-18	bp	bp,mf	6,3
+no_GO_iea	GO:0071352	cellular response to interleukin-2	bp	bp,mf	9,4
+no_GO_iea	GO:0071353	cellular response to interleukin-4	bp	bp,mf	24,4
+no_GO_iea	GO:0071354	cellular response to interleukin-6	bp	bp,mf	31,6
+no_GO_iea	GO:0071355	cellular response to interleukin-9	bp	bp,mf	8,1
+no_GO_iea	GO:0071356	cellular response to tumor necrosis factor	bp	bp,mf	107,19
+no_GO_iea	GO:0071357	cellular response to type I interferon	bp	bp,mf	104,18
+no_GO_iea	GO:0071358	cellular response to type III interferon	bp	bp,mf	13,4
+no_GO_iea	GO:0071363	cellular response to growth factor stimulus	bp	bp,mf	339,26
+no_GO_iea	GO:0071375	cellular response to peptide hormone stimulus	bp	bp,mf	185,18
+no_GO_iea	GO:0071376	cellular response to corticotropin-releasing hormone stimulus	bp	bp,mf	4,2
+no_GO_iea	GO:0071377	cellular response to glucagon stimulus	bp	bp,mf	15,3
+no_GO_iea	GO:0071383	cellular response to steroid hormone stimulus	bp	bp,mf	103,20
+no_GO_iea	GO:0071396	cellular response to lipid	bp	bp,mf	370,28
+no_GO_iea	GO:0071421	manganese ion transmembrane transport	bp	bp,mf	5,9
+no_GO_iea	GO:0071422	succinate transmembrane transport	bp	bp,mf	4,6
+no_GO_iea	GO:0071423	malate transmembrane transport	bp	bp,mf	1,3
+no_GO_iea	GO:0071450	cellular response to oxygen radical	bp	bp,mf	16,5
+no_GO_iea	GO:0071451	cellular response to superoxide	bp	bp,mf	16,5
+no_GO_iea	GO:0071478	cellular response to radiation	bp	bp,mf	148,2
+no_GO_iea	GO:0071482	cellular response to light stimulus	bp	bp,mf	102,2
+no_GO_iea	GO:0071483	cellular response to blue light	bp	bp,mf	2,2
+no_GO_iea	GO:0071495	cellular response to endogenous stimulus	bp	bp,mf	709,73
+no_GO_iea	GO:0071526	semaphorin-plexin signaling pathway	bp	bp,mf	41,12
+no_GO_iea	GO:0071577	zinc ion transmembrane transport	bp	bp,mf	28,41
+no_GO_iea	GO:0071705	nitrogen compound transport	bp	bp,mf	433,249
+no_GO_iea	GO:0071715	icosanoid transport	bp	bp,mf	25,14
+no_GO_iea	GO:0071772	response to BMP	bp	bp,mf	67,8
+no_GO_iea	GO:0071773	cellular response to BMP stimulus	bp	bp,mf	67,8
+no_GO_iea	GO:0071774	response to fibroblast growth factor	bp	bp,mf	62,5
+no_GO_iea	GO:0071805	potassium ion transmembrane transport	bp	bp,mf	165,179
+no_GO_iea	GO:0071806	protein transmembrane transport	bp	bp,mf	64,27
+no_GO_iea	GO:0071824	protein-DNA complex organization	bp	bp,mf	159,10
+no_GO_iea	GO:0071840	cellular component organization or biogenesis	bp	bp,mf	5583,902
+no_GO_iea	GO:0071867	response to monoamine	bp	bp,mf	47,15
+no_GO_iea	GO:0071868	cellular response to monoamine stimulus	bp	bp,mf	47,15
+no_GO_iea	GO:0071869	response to catecholamine	bp	bp,mf	47,15
+no_GO_iea	GO:0071870	cellular response to catecholamine stimulus	bp	bp,mf	47,15
+no_GO_iea	GO:0071875	adrenergic receptor signaling pathway	bp	bp,mf	20,11
+no_GO_iea	GO:0071897	DNA biosynthetic process	bp	bp,mf	67,36
+no_GO_iea	GO:0071918	urea transmembrane transport	bp	bp,mf	3,8
+no_GO_iea	GO:0071934	thiamine transmembrane transport	bp	bp,mf	6,6
+no_GO_iea	GO:0071951	conversion of methionyl-tRNA to N-formyl-methionyl-tRNA	bp	bp,mf	1,1
+no_GO_iea	GO:0072329	monocarboxylic acid catabolic process	bp	bp,mf	98,4
+no_GO_iea	GO:0072330	monocarboxylic acid biosynthetic process	bp	bp,mf	141,3
+no_GO_iea	GO:0072334	UDP-galactose transmembrane transport	bp	bp,mf	2,3
+no_GO_iea	GO:0072337	modified amino acid transport	bp	bp,mf	31,37
+no_GO_iea	GO:0072348	sulfur compound transport	bp	bp,mf	52,52
+no_GO_iea	GO:0072488	ammonium transmembrane transport	bp	bp,mf	9,9
+no_GO_iea	GO:0072489	methylammonium transmembrane transport	bp	bp,mf	1,2
+no_GO_iea	GO:0072521	purine-containing compound metabolic process	bp	bp,mf	442,48
+no_GO_iea	GO:0072522	purine-containing compound biosynthetic process	bp	bp,mf	212,33
+no_GO_iea	GO:0072523	purine-containing compound catabolic process	bp	bp,mf	87,7
+no_GO_iea	GO:0072524	pyridine-containing compound metabolic process	bp	bp,mf	114,8
+no_GO_iea	GO:0072525	pyridine-containing compound biosynthetic process	bp	bp,mf	18,1
+no_GO_iea	GO:0072526	pyridine-containing compound catabolic process	bp	bp,mf	48,7
+no_GO_iea	GO:0072527	pyrimidine-containing compound metabolic process	bp	bp,mf	62,5
+no_GO_iea	GO:0072528	pyrimidine-containing compound biosynthetic process	bp	bp,mf	29,5
+no_GO_iea	GO:0072530	purine-containing compound transmembrane transport	bp	bp,mf	31,27
+no_GO_iea	GO:0072531	pyrimidine-containing compound transmembrane transport	bp	bp,mf	14,14
+no_GO_iea	GO:0072593	reactive oxygen species metabolic process	bp	bp,mf	75,5
+no_GO_iea	GO:0080090	regulation of primary metabolic process	bp	bp,mf	5446,2193
+no_GO_iea	GO:0080121	AMP transport	bp	bp,mf	1,2
+no_GO_iea	GO:0080170	hydrogen peroxide transmembrane transport	bp	bp,mf	2,3
+no_GO_iea	GO:0086001	cardiac muscle cell action potential	bp	bp,mf	61,22
+no_GO_iea	GO:0086002	cardiac muscle cell action potential involved in contraction	bp	bp,mf	44,12
+no_GO_iea	GO:0086003	cardiac muscle cell contraction	bp	bp,mf	49,12
+no_GO_iea	GO:0086005	ventricular cardiac muscle cell action potential	bp	bp,mf	18,11
+no_GO_iea	GO:0086009	membrane repolarization	bp	bp,mf	32,14
+no_GO_iea	GO:0086010	membrane depolarization during action potential	bp	bp,mf	31,8
+no_GO_iea	GO:0086011	membrane repolarization during action potential	bp	bp,mf	24,14
+no_GO_iea	GO:0086012	membrane depolarization during cardiac muscle cell action potential	bp	bp,mf	20,8
+no_GO_iea	GO:0086013	membrane repolarization during cardiac muscle cell action potential	bp	bp,mf	19,14
+no_GO_iea	GO:0086014	atrial cardiac muscle cell action potential	bp	bp,mf	13,4
+no_GO_iea	GO:0086015	SA node cell action potential	bp	bp,mf	7,5
+no_GO_iea	GO:0086016	AV node cell action potential	bp	bp,mf	7,4
+no_GO_iea	GO:0086017	Purkinje myocyte action potential	bp	bp,mf	3,1
+no_GO_iea	GO:0086018	SA node cell to atrial cardiac muscle cell signaling	bp	bp,mf	7,5
+no_GO_iea	GO:0086021	SA node cell to atrial cardiac muscle cell communication by electrical coupling	bp	bp,mf	2,2
+no_GO_iea	GO:0086026	atrial cardiac muscle cell to AV node cell signaling	bp	bp,mf	13,4
+no_GO_iea	GO:0086027	AV node cell to bundle of His cell signaling	bp	bp,mf	7,4
+no_GO_iea	GO:0086028	bundle of His cell to Purkinje myocyte signaling	bp	bp,mf	5,3
+no_GO_iea	GO:0086029	Purkinje myocyte to ventricular cardiac muscle cell signaling	bp	bp,mf	5,1
+no_GO_iea	GO:0086036	regulation of cardiac muscle cell membrane potential	bp	bp,mf	7,2
+no_GO_iea	GO:0086042	cardiac muscle cell-cardiac muscle cell adhesion	bp	bp,mf	7,6
+no_GO_iea	GO:0086043	bundle of His cell action potential	bp	bp,mf	5,3
+no_GO_iea	GO:0086044	atrial cardiac muscle cell to AV node cell communication by electrical coupling	bp	bp,mf	1,1
+no_GO_iea	GO:0086045	membrane depolarization during AV node cell action potential	bp	bp,mf	5,4
+no_GO_iea	GO:0086046	membrane depolarization during SA node cell action potential	bp	bp,mf	5,4
+no_GO_iea	GO:0086047	membrane depolarization during Purkinje myocyte cell action potential	bp	bp,mf	3,1
+no_GO_iea	GO:0086048	membrane depolarization during bundle of His cell action potential	bp	bp,mf	3,2
+no_GO_iea	GO:0086050	membrane repolarization during bundle of His cell action potential	bp	bp,mf	1,1
+no_GO_iea	GO:0086052	membrane repolarization during SA node cell action potential	bp	bp,mf	1,1
+no_GO_iea	GO:0086053	AV node cell to bundle of His cell communication by electrical coupling	bp	bp,mf	2,3
+no_GO_iea	GO:0086054	bundle of His cell to Purkinje myocyte communication by electrical coupling	bp	bp,mf	2,1
+no_GO_iea	GO:0086055	Purkinje myocyte to ventricular cardiac muscle cell communication by electrical coupling	bp	bp,mf	1,1
+no_GO_iea	GO:0086064	cell communication by electrical coupling involved in cardiac conduction	bp	bp,mf	14,4
+no_GO_iea	GO:0086065	cell communication involved in cardiac conduction	bp	bp,mf	40,21
+no_GO_iea	GO:0086066	atrial cardiac muscle cell to AV node cell communication	bp	bp,mf	14,5
+no_GO_iea	GO:0086067	AV node cell to bundle of His cell communication	bp	bp,mf	10,8
+no_GO_iea	GO:0086068	Purkinje myocyte to ventricular cardiac muscle cell communication	bp	bp,mf	6,2
+no_GO_iea	GO:0086069	bundle of His cell to Purkinje myocyte communication	bp	bp,mf	14,9
+no_GO_iea	GO:0086070	SA node cell to atrial cardiac muscle cell communication	bp	bp,mf	9,7
+no_GO_iea	GO:0086072	AV node cell-bundle of His cell adhesion involved in cell communication	bp	bp,mf	1,1
+no_GO_iea	GO:0086073	bundle of His cell-Purkinje myocyte adhesion involved in cell communication	bp	bp,mf	6,5
+no_GO_iea	GO:0086097	phospholipase C-activating angiotensin-activated signaling pathway	bp	bp,mf	3,1
+no_GO_iea	GO:0086100	endothelin receptor signaling pathway	bp	bp,mf	9,3
+no_GO_iea	GO:0089709	L-histidine transmembrane transport	bp	bp,mf	5,5
+no_GO_iea	GO:0090092	regulation of transmembrane receptor protein serine/threonine kinase signaling pathway	bp	bp,mf	292,2
+no_GO_iea	GO:0090101	negative regulation of transmembrane receptor protein serine/threonine kinase signaling pathway	bp	bp,mf	185,2
+no_GO_iea	GO:0090150	establishment of protein localization to membrane	bp	bp,mf	211,18
+no_GO_iea	GO:0090304	nucleic acid metabolic process	bp	bp,mf	2108,182
+no_GO_iea	GO:0090407	organophosphate biosynthetic process	bp	bp,mf	520,61
+no_GO_iea	GO:0090480	purine nucleotide-sugar transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:0090481	pyrimidine nucleotide-sugar transmembrane transport	bp	bp,mf	9,11
+no_GO_iea	GO:0090493	catecholamine uptake	bp	bp,mf	9,2
+no_GO_iea	GO:0090494	dopamine uptake	bp	bp,mf	9,2
+no_GO_iea	GO:0090520	sphingolipid mediated signaling pathway	bp	bp,mf	10,7
+no_GO_iea	GO:0095500	acetylcholine receptor signaling pathway	bp	bp,mf	45,5
+no_GO_iea	GO:0097035	regulation of membrane lipid distribution	bp	bp,mf	55,74
+no_GO_iea	GO:0097106	postsynaptic density organization	bp	bp,mf	12,5
+no_GO_iea	GO:0097190	apoptotic signaling pathway	bp	bp,mf	251,1
+no_GO_iea	GO:0097191	extrinsic apoptotic signaling pathway	bp	bp,mf	82,1
+no_GO_iea	GO:0097210	response to gonadotropin-releasing hormone	bp	bp,mf	3,3
+no_GO_iea	GO:0097211	cellular response to gonadotropin-releasing hormone	bp	bp,mf	2,3
+no_GO_iea	GO:0097237	cellular response to toxic substance	bp	bp,mf	66,77
+no_GO_iea	GO:0097238	cellular response to methylglyoxal	bp	bp,mf	2,2
+no_GO_iea	GO:0097485	neuron projection guidance	bp	bp,mf	162,8
+no_GO_iea	GO:0098542	defense response to other organism	bp	bp,mf	717,25
+no_GO_iea	GO:0098609	cell-cell adhesion	bp	bp,mf	451,66
+no_GO_iea	GO:0098655	monoatomic cation transmembrane transport	bp	bp,mf	501,733
+no_GO_iea	GO:0098656	monoatomic anion transmembrane transport	bp	bp,mf	84,160
+no_GO_iea	GO:0098657	import into cell	bp	bp,mf	614,3
+no_GO_iea	GO:0098664	G protein-coupled serotonin receptor signaling pathway	bp	bp,mf	16,13
+no_GO_iea	GO:0098732	macromolecule deacylation	bp	bp,mf	18,16
+no_GO_iea	GO:0098734	macromolecule depalmitoylation	bp	bp,mf	6,14
+no_GO_iea	GO:0098754	detoxification	bp	bp,mf	100,77
+no_GO_iea	GO:0098758	response to interleukin-8	bp	bp,mf	7,2
+no_GO_iea	GO:0098759	cellular response to interleukin-8	bp	bp,mf	7,2
+no_GO_iea	GO:0098760	response to interleukin-7	bp	bp,mf	9,4
+no_GO_iea	GO:0098761	cellular response to interleukin-7	bp	bp,mf	9,4
+no_GO_iea	GO:0098771	inorganic ion homeostasis	bp	bp,mf	386,4
+no_GO_iea	GO:0098810	neurotransmitter reuptake	bp	bp,mf	16,3
+no_GO_iea	GO:0098869	cellular oxidant detoxification	bp	bp,mf	24,75
+no_GO_iea	GO:0098915	membrane repolarization during ventricular cardiac muscle cell action potential	bp	bp,mf	6,11
+no_GO_iea	GO:0098916	anterograde trans-synaptic signaling	bp	bp,mf	327,63
+no_GO_iea	GO:0098926	postsynaptic signal transduction	bp	bp,mf	48,5
+no_GO_iea	GO:0098974	postsynaptic actin cytoskeleton organization	bp	bp,mf	3,9
+no_GO_iea	GO:0099039	sphingolipid translocation	bp	bp,mf	3,3
+no_GO_iea	GO:0099040	ceramide translocation	bp	bp,mf	2,2
+no_GO_iea	GO:0099084	postsynaptic specialization organization	bp	bp,mf	13,5
+no_GO_iea	GO:0099116	tRNA 5'-end processing	bp	bp,mf	18,1
+no_GO_iea	GO:0099173	postsynapse organization	bp	bp,mf	52,18
+no_GO_iea	GO:0099188	postsynaptic cytoskeleton organization	bp	bp,mf	3,12
+no_GO_iea	GO:0099509	regulation of presynaptic cytosolic calcium ion concentration	bp	bp,mf	2,2
+no_GO_iea	GO:0099536	synaptic signaling	bp	bp,mf	376,63
+no_GO_iea	GO:0099537	trans-synaptic signaling	bp	bp,mf	341,63
+no_GO_iea	GO:0099558	maintenance of synapse structure	bp	bp,mf	14,12
+no_GO_iea	GO:0099565	chemical synaptic transmission, postsynaptic	bp	bp,mf	27,63
+no_GO_iea	GO:0099566	regulation of postsynaptic cytosolic calcium ion concentration	bp	bp,mf	1,2
+no_GO_iea	GO:0099622	cardiac muscle cell membrane repolarization	bp	bp,mf	19,14
+no_GO_iea	GO:0099625	ventricular cardiac muscle cell membrane repolarization	bp	bp,mf	9,11
+no_GO_iea	GO:0104004	cellular response to environmental stimulus	bp	bp,mf	264,2
+no_GO_iea	GO:0106004	tRNA (guanine-N7)-methylation	bp	bp,mf	2,2
+no_GO_iea	GO:0106074	aminoacyl-tRNA metabolism involved in translational fidelity	bp	bp,mf	1,7
+no_GO_iea	GO:0110095	cellular detoxification of aldehyde	bp	bp,mf	11,2
+no_GO_iea	GO:0110096	cellular response to aldehyde	bp	bp,mf	18,2
+no_GO_iea	GO:0120009	intermembrane lipid transfer	bp	bp,mf	21,84
+no_GO_iea	GO:0120036	plasma membrane bounded cell projection organization	bp	bp,mf	954,8
+no_GO_iea	GO:0120039	plasma membrane bounded cell projection morphogenesis	bp	bp,mf	343,8
+no_GO_iea	GO:0120254	olefinic compound metabolic process	bp	bp,mf	114,27
+no_GO_iea	GO:0140041	cellular detoxification of methylglyoxal	bp	bp,mf	2,2
+no_GO_iea	GO:0140053	mitochondrial gene expression	bp	bp,mf	155,4
+no_GO_iea	GO:0140331	aminophospholipid translocation	bp	bp,mf	2,11
+no_GO_iea	GO:0140546	defense response to symbiont	bp	bp,mf	711,25
+no_GO_iea	GO:0140888	interferon-mediated signaling pathway	bp	bp,mf	85,25
+no_GO_iea	GO:0140924	L-kynurenine transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:0141091	transforming growth factor beta receptor superfamily signaling pathway	bp	bp,mf	141,13
+no_GO_iea	GO:0141124	intracellular signaling cassette	bp	bp,mf	646,94
+no_GO_iea	GO:0141187	nucleic acid biosynthetic process	bp	bp,mf	1356,173
+no_GO_iea	GO:0141193	nuclear receptor-mediated signaling pathway	bp	bp,mf	82,20
+no_GO_iea	GO:0160108	animal gross anatomical part developmental process	bp	bp,mf	3066,10
+no_GO_iea	GO:0160307	protein biosynthetic process	bp	bp,mf	386,88
+no_GO_iea	GO:0170038	proteinogenic amino acid biosynthetic process	bp	bp,mf	41,2
+no_GO_iea	GO:0170039	proteinogenic amino acid metabolic process	bp	bp,mf	134,2
+no_GO_iea	GO:0170041	non-proteinogenic amino acid metabolic process	bp	bp,mf	38,1
+no_GO_iea	GO:1900749	(R)-carnitine transport	bp	bp,mf	2,2
+no_GO_iea	GO:1901135	carbohydrate derivative metabolic process	bp	bp,mf	805,70
+no_GO_iea	GO:1901136	carbohydrate derivative catabolic process	bp	bp,mf	175,7
+no_GO_iea	GO:1901137	carbohydrate derivative biosynthetic process	bp	bp,mf	525,48
+no_GO_iea	GO:1901264	carbohydrate derivative transport	bp	bp,mf	78,63
+no_GO_iea	GO:1901292	nucleoside phosphate catabolic process	bp	bp,mf	111,7
+no_GO_iea	GO:1901293	nucleoside phosphate biosynthetic process	bp	bp,mf	266,39
+no_GO_iea	GO:1901337	thioester transport	bp	bp,mf	1,3
+no_GO_iea	GO:1901374	acetate ester transport	bp	bp,mf	4,4
+no_GO_iea	GO:1901475	pyruvate transmembrane transport	bp	bp,mf	6,7
+no_GO_iea	GO:1901523	icosanoid catabolic process	bp	bp,mf	8,4
+no_GO_iea	GO:1901568	fatty acid derivative metabolic process	bp	bp,mf	80,4
+no_GO_iea	GO:1901569	fatty acid derivative catabolic process	bp	bp,mf	17,4
+no_GO_iea	GO:1901642	nucleoside transmembrane transport	bp	bp,mf	6,10
+no_GO_iea	GO:1901652	response to peptide	bp	bp,mf	691,208
+no_GO_iea	GO:1901654	response to ketone	bp	bp,mf	78,2
+no_GO_iea	GO:1901655	cellular response to ketone	bp	bp,mf	57,2
+no_GO_iea	GO:1901656	glycoside transport	bp	bp,mf	3,4
+no_GO_iea	GO:1901661	quinone metabolic process	bp	bp,mf	22,5
+no_GO_iea	GO:1901663	quinone biosynthetic process	bp	bp,mf	18,5
+no_GO_iea	GO:1901678	iron coordination entity transport	bp	bp,mf	9,8
+no_GO_iea	GO:1901679	nucleotide transmembrane transport	bp	bp,mf	23,32
+no_GO_iea	GO:1901698	response to nitrogen compound	bp	bp,mf	586,42
+no_GO_iea	GO:1901699	cellular response to nitrogen compound	bp	bp,mf	465,42
+no_GO_iea	GO:1901700	response to oxygen-containing compound	bp	bp,mf	1001,56
+no_GO_iea	GO:1901701	cellular response to oxygen-containing compound	bp	bp,mf	795,56
+no_GO_iea	GO:1901755	vitamin D3 biosynthetic process	bp	bp,mf	3,5
+no_GO_iea	GO:1901873	regulation of post-translational protein modification	bp	bp,mf	209,11
+no_GO_iea	GO:1901875	positive regulation of post-translational protein modification	bp	bp,mf	116,11
+no_GO_iea	GO:1901962	S-adenosyl-L-methionine transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:1902022	L-lysine transport	bp	bp,mf	7,11
+no_GO_iea	GO:1902025	nitrate import	bp	bp,mf	2,1
+no_GO_iea	GO:1902047	polyamine transmembrane transport	bp	bp,mf	5,11
+no_GO_iea	GO:1902223	erythrose 4-phosphate/phosphoenolpyruvate family amino acid biosynthetic process	bp	bp,mf	1,1
+no_GO_iea	GO:1902270	(R)-carnitine transmembrane transport	bp	bp,mf	2,2
+no_GO_iea	GO:1902358	sulfate transmembrane transport	bp	bp,mf	15,15
+no_GO_iea	GO:1902389	ceramide 1-phosphate transport	bp	bp,mf	1,7
+no_GO_iea	GO:1902475	L-alpha-amino acid transmembrane transport	bp	bp,mf	45,66
+no_GO_iea	GO:1902476	chloride transmembrane transport	bp	bp,mf	77,137
+no_GO_iea	GO:1902600	proton transmembrane transport	bp	bp,mf	73,195
+no_GO_iea	GO:1902601	silver ion transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:1902603	carnitine transmembrane transport	bp	bp,mf	6,6
+no_GO_iea	GO:1902679	negative regulation of RNA biosynthetic process	bp	bp,mf	1268,466
+no_GO_iea	GO:1902680	positive regulation of RNA biosynthetic process	bp	bp,mf	1462,655
+no_GO_iea	GO:1903189	glyoxal metabolic process	bp	bp,mf	1,1
+no_GO_iea	GO:1903311	regulation of mRNA metabolic process	bp	bp,mf	462,2
+no_GO_iea	GO:1903313	positive regulation of mRNA metabolic process	bp	bp,mf	235,2
+no_GO_iea	GO:1903320	regulation of protein modification by small protein conjugation or removal	bp	bp,mf	205,11
+no_GO_iea	GO:1903322	positive regulation of protein modification by small protein conjugation or removal	bp	bp,mf	115,11
+no_GO_iea	GO:1903350	response to dopamine	bp	bp,mf	44,15
+no_GO_iea	GO:1903351	cellular response to dopamine	bp	bp,mf	44,15
+no_GO_iea	GO:1903352	L-ornithine transmembrane transport	bp	bp,mf	6,5
+no_GO_iea	GO:1903401	L-lysine transmembrane transport	bp	bp,mf	7,11
+no_GO_iea	GO:1903522	regulation of blood circulation	bp	bp,mf	216,21
+no_GO_iea	GO:1903710	spermine transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:1903711	spermidine transmembrane transport	bp	bp,mf	1,5
+no_GO_iea	GO:1903712	L-cysteine transmembrane transport	bp	bp,mf	1,2
+no_GO_iea	GO:1903716	guanine transmembrane transport	bp	bp,mf	3,4
+no_GO_iea	GO:1903785	L-valine transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:1903790	guanine nucleotide transmembrane transport	bp	bp,mf	8,7
+no_GO_iea	GO:1903791	uracil transmembrane transport	bp	bp,mf	3,3
+no_GO_iea	GO:1903826	L-arginine transmembrane transport	bp	bp,mf	15,15
+no_GO_iea	GO:1903830	magnesium ion transmembrane transport	bp	bp,mf	7,15
+no_GO_iea	GO:1903963	arachidonate transport	bp	bp,mf	8,1
+no_GO_iea	GO:1904082	pyrimidine nucleobase transmembrane transport	bp	bp,mf	3,3
+no_GO_iea	GO:1904385	cellular response to angiotensin	bp	bp,mf	18,3
+no_GO_iea	GO:1904666	regulation of ubiquitin protein ligase activity	bp	bp,mf	10,11
+no_GO_iea	GO:1904668	positive regulation of ubiquitin protein ligase activity	bp	bp,mf	5,11
+no_GO_iea	GO:1904823	purine nucleobase transmembrane transport	bp	bp,mf	6,10
+no_GO_iea	GO:1904892	regulation of receptor signaling pathway via STAT	bp	bp,mf	106,3
+no_GO_iea	GO:1905037	autophagosome organization	bp	bp,mf	77,2
+no_GO_iea	GO:1905039	carboxylic acid transmembrane transport	bp	bp,mf	105,217
+no_GO_iea	GO:1905144	response to acetylcholine	bp	bp,mf	48,5
+no_GO_iea	GO:1905145	cellular response to acetylcholine	bp	bp,mf	47,5
+no_GO_iea	GO:1990089	response to nerve growth factor	bp	bp,mf	23,1
+no_GO_iea	GO:1990090	cellular response to nerve growth factor stimulus	bp	bp,mf	23,1
+no_GO_iea	GO:1990262	anti-Mullerian hormone receptor signaling pathway	bp	bp,mf	5,1
+no_GO_iea	GO:1990569	UDP-N-acetylglucosamine transmembrane transport	bp	bp,mf	3,6
+no_GO_iea	GO:1990570	GDP-mannose transmembrane transport	bp	bp,mf	1,1
+no_GO_iea	GO:1990709	presynaptic active zone organization	bp	bp,mf	6,7
+no_GO_iea	GO:1990748	cellular detoxification	bp	bp,mf	61,77
+no_GO_iea	GO:1990776	response to angiotensin	bp	bp,mf	23,3
+no_GO_iea	GO:1990806	ligand-gated ion channel signaling pathway	bp	bp,mf	32,40
+no_GO_iea	GO:1990822	basic amino acid transmembrane transport	bp	bp,mf	15,21
+no_GO_iea	GO:1990868	response to chemokine	bp	bp,mf	73,36
+no_GO_iea	GO:1990869	cellular response to chemokine	bp	bp,mf	73,36
+no_GO_iea	GO:2001141	regulation of RNA biosynthetic process	bp	bp,mf	3415,2114
+no_GO_iea	GO:2001142	nicotinate transport	bp	bp,mf	2,1
+no_GO_iea	GO:7770058	mitochondrial protein import pathway	bp	bp,mf	48,2
+with_GO_iea	GO:0000017	alpha-glucoside transport	bp	bp,mf	2,2
+with_GO_iea	GO:0000041	transition metal ion transport	bp	bp,mf	103,69
+with_GO_iea	GO:0000045	autophagosome assembly	bp	bp,mf	78,4
+with_GO_iea	GO:0000096	sulfur amino acid metabolic process	bp	bp,mf	34,1
+with_GO_iea	GO:0000097	sulfur amino acid biosynthetic process	bp	bp,mf	11,1
+with_GO_iea	GO:0000101	sulfur amino acid transport	bp	bp,mf	14,9
+with_GO_iea	GO:0000122	negative regulation of transcription by RNA polymerase II	bp	bp,mf	1018,327
+with_GO_iea	GO:0000154	rRNA modification	bp	bp,mf	41,3
+with_GO_iea	GO:0000165	MAPK cascade	bp	bp,mf	167,69
+with_GO_iea	GO:0000226	microtubule cytoskeleton organization	bp	bp,mf	585,16
+with_GO_iea	GO:0000296	spermine transport	bp	bp,mf	4,1
+with_GO_iea	GO:0000302	response to reactive oxygen species	bp	bp,mf	156,5
+with_GO_iea	GO:0000303	response to superoxide	bp	bp,mf	18,5
+with_GO_iea	GO:0000305	response to oxygen radical	bp	bp,mf	19,5
+with_GO_iea	GO:0000375	RNA splicing, via transesterification reactions	bp	bp,mf	1169,1
+with_GO_iea	GO:0000451	rRNA 2'-O-methylation	bp	bp,mf	10,2
+with_GO_iea	GO:0000902	cell morphogenesis	bp	bp,mf	499,13
+with_GO_iea	GO:0000959	mitochondrial RNA metabolic process	bp	bp,mf	61,4
+with_GO_iea	GO:0000966	RNA 5'-end processing	bp	bp,mf	46,4
+with_GO_iea	GO:0001172	RNA-templated transcription	bp	bp,mf	5,5
+with_GO_iea	GO:0001188	RNA polymerase I preinitiation complex assembly	bp	bp,mf	11,10
+with_GO_iea	GO:0001408	guanine nucleotide transport	bp	bp,mf	11,7
+with_GO_iea	GO:0001504	neurotransmitter uptake	bp	bp,mf	26,3
+with_GO_iea	GO:0001508	action potential	bp	bp,mf	114,24
+with_GO_iea	GO:0001510	RNA methylation	bp	bp,mf	97,8
+with_GO_iea	GO:0001523	retinoid metabolic process	bp	bp,mf	91,28
+with_GO_iea	GO:0001541	ovarian follicle development	bp	bp,mf	37,2
+with_GO_iea	GO:0001580	detection of chemical stimulus involved in sensory perception of bitter taste	bp	bp,mf	39,23
+with_GO_iea	GO:0001581	detection of chemical stimulus involved in sensory perception of sour taste	bp	bp,mf	2,2
+with_GO_iea	GO:0001582	detection of chemical stimulus involved in sensory perception of sweet taste	bp	bp,mf	3,3
+with_GO_iea	GO:0001676	long-chain fatty acid metabolic process	bp	bp,mf	111,19
+with_GO_iea	GO:0001762	beta-alanine transport	bp	bp,mf	3,2
+with_GO_iea	GO:0001959	regulation of cytokine-mediated signaling pathway	bp	bp,mf	194,5
+with_GO_iea	GO:0001960	negative regulation of cytokine-mediated signaling pathway	bp	bp,mf	111,5
+with_GO_iea	GO:0001963	synaptic transmission, dopaminergic	bp	bp,mf	13,5
+with_GO_iea	GO:0001973	G protein-coupled adenosine receptor signaling pathway	bp	bp,mf	7,5
+with_GO_iea	GO:0002237	response to molecule of bacterial origin	bp	bp,mf	304,9
+with_GO_iea	GO:0002253	activation of immune response	bp	bp,mf	468,12
+with_GO_iea	GO:0002376	immune system process	bp	bp,mf	2123,37
+with_GO_iea	GO:0002429	immune response-activating cell surface receptor signaling pathway	bp	bp,mf	311,12
+with_GO_iea	GO:0002430	complement receptor mediated signaling pathway	bp	bp,mf	17,12
+with_GO_iea	GO:0002682	regulation of immune system process	bp	bp,mf	1725,26
+with_GO_iea	GO:0002684	positive regulation of immune system process	bp	bp,mf	1088,12
+with_GO_iea	GO:0002757	immune response-activating signaling pathway	bp	bp,mf	399,12
+with_GO_iea	GO:0002764	immune response-regulating signaling pathway	bp	bp,mf	469,26
+with_GO_iea	GO:0002768	immune response-regulating cell surface receptor signaling pathway	bp	bp,mf	380,26
+with_GO_iea	GO:0002943	tRNA dihydrouridine synthesis	bp	bp,mf	4,4
+with_GO_iea	GO:0003006	developmental process involved in reproduction	bp	bp,mf	745,2
+with_GO_iea	GO:0003008	system process	bp	bp,mf	1873,543
+with_GO_iea	GO:0003012	muscle system process	bp	bp,mf	304,13
+with_GO_iea	GO:0003013	circulatory system process	bp	bp,mf	475,13
+with_GO_iea	GO:0003015	heart process	bp	bp,mf	96,13
+with_GO_iea	GO:0003333	amino acid transmembrane transport	bp	bp,mf	105,131
+with_GO_iea	GO:0003376	sphingosine-1-phosphate receptor signaling pathway	bp	bp,mf	17,10
+with_GO_iea	GO:0005975	carbohydrate metabolic process	bp	bp,mf	367,7
+with_GO_iea	GO:0006011	UDP-alpha-D-glucose metabolic process	bp	bp,mf	5,2
+with_GO_iea	GO:0006066	alcohol metabolic process	bp	bp,mf	271,34
+with_GO_iea	GO:0006081	aldehyde metabolic process	bp	bp,mf	63,3
+with_GO_iea	GO:0006090	pyruvate metabolic process	bp	bp,mf	63,7
+with_GO_iea	GO:0006091	generation of precursor metabolites and energy	bp	bp,mf	323,9
+with_GO_iea	GO:0006096	glycolytic process	bp	bp,mf	43,7
+with_GO_iea	GO:0006139	nucleobase-containing compound metabolic process	bp	bp,mf	6041,266
+with_GO_iea	GO:0006163	purine nucleotide metabolic process	bp	bp,mf	355,48
+with_GO_iea	GO:0006164	purine nucleotide biosynthetic process	bp	bp,mf	175,33
+with_GO_iea	GO:0006167	AMP biosynthetic process	bp	bp,mf	13,1
+with_GO_iea	GO:0006170	dAMP biosynthetic process	bp	bp,mf	4,4
+with_GO_iea	GO:0006177	GMP biosynthetic process	bp	bp,mf	15,1
+with_GO_iea	GO:0006182	cGMP biosynthetic process	bp	bp,mf	14,10
+with_GO_iea	GO:0006195	purine nucleotide catabolic process	bp	bp,mf	83,7
+with_GO_iea	GO:0006220	pyrimidine nucleotide metabolic process	bp	bp,mf	59,5
+with_GO_iea	GO:0006221	pyrimidine nucleotide biosynthetic process	bp	bp,mf	37,5
+with_GO_iea	GO:0006222	UMP biosynthetic process	bp	bp,mf	11,4
+with_GO_iea	GO:0006259	DNA metabolic process	bp	bp,mf	748,56
+with_GO_iea	GO:0006278	RNA-templated DNA biosynthetic process	bp	bp,mf	45,26
+with_GO_iea	GO:0006310	DNA recombination	bp	bp,mf	241,2
+with_GO_iea	GO:0006325	chromatin organization	bp	bp,mf	1343,561
+with_GO_iea	GO:0006338	chromatin remodeling	bp	bp,mf	1188,433
+with_GO_iea	GO:0006351	DNA-templated transcription	bp	bp,mf	523,85
+with_GO_iea	GO:0006352	DNA-templated transcription initiation	bp	bp,mf	239,10
+with_GO_iea	GO:0006353	DNA-templated transcription termination	bp	bp,mf	45,2
+with_GO_iea	GO:0006355	regulation of DNA-templated transcription	bp	bp,mf	3732,2158
+with_GO_iea	GO:0006357	regulation of transcription by RNA polymerase II	bp	bp,mf	2882,1572
+with_GO_iea	GO:0006360	transcription by RNA polymerase I	bp	bp,mf	33,13
+with_GO_iea	GO:0006361	transcription initiation at RNA polymerase I promoter	bp	bp,mf	28,10
+with_GO_iea	GO:0006364	rRNA processing	bp	bp,mf	227,3
+with_GO_iea	GO:0006366	transcription by RNA polymerase II	bp	bp,mf	388,58
+with_GO_iea	GO:0006370	7-methylguanosine mRNA capping	bp	bp,mf	8,2
+with_GO_iea	GO:0006383	transcription by RNA polymerase III	bp	bp,mf	44,14
+with_GO_iea	GO:0006390	mitochondrial transcription	bp	bp,mf	12,4
+with_GO_iea	GO:0006396	RNA processing	bp	bp,mf	4142,20
+with_GO_iea	GO:0006397	mRNA processing	bp	bp,mf	1310,2
+with_GO_iea	GO:0006399	tRNA metabolic process	bp	bp,mf	227,26
+with_GO_iea	GO:0006400	tRNA modification	bp	bp,mf	104,9
+with_GO_iea	GO:0006403	RNA localization	bp	bp,mf	148,2
+with_GO_iea	GO:0006412	translation	bp	bp,mf	1616,1288
+with_GO_iea	GO:0006413	translational initiation	bp	bp,mf	78,59
+with_GO_iea	GO:0006414	translational elongation	bp	bp,mf	79,18
+with_GO_iea	GO:0006415	translational termination	bp	bp,mf	14,9
+with_GO_iea	GO:0006417	regulation of translation	bp	bp,mf	440,75
+with_GO_iea	GO:0006446	regulation of translational initiation	bp	bp,mf	94,4
+with_GO_iea	GO:0006450	regulation of translational fidelity	bp	bp,mf	17,13
+with_GO_iea	GO:0006457	protein folding	bp	bp,mf	235,101
+with_GO_iea	GO:0006468	protein phosphorylation	bp	bp,mf	304,8
+with_GO_iea	GO:0006487	protein N-linked glycosylation	bp	bp,mf	95,1
+with_GO_iea	GO:0006488	dolichol-linked oligosaccharide biosynthetic process	bp	bp,mf	23,1
+with_GO_iea	GO:0006493	protein O-linked glycosylation	bp	bp,mf	144,9
+with_GO_iea	GO:0006518	peptide metabolic process	bp	bp,mf	54,1
+with_GO_iea	GO:0006520	amino acid metabolic process	bp	bp,mf	256,4
+with_GO_iea	GO:0006555	L-methionine metabolic process	bp	bp,mf	17,1
+with_GO_iea	GO:0006571	L-tyrosine biosynthetic process	bp	bp,mf	2,2
+with_GO_iea	GO:0006575	modified amino acid metabolic process	bp	bp,mf	177,2
+with_GO_iea	GO:0006591	ornithine metabolic process	bp	bp,mf	3,1
+with_GO_iea	GO:0006629	lipid metabolic process	bp	bp,mf	1086,78
+with_GO_iea	GO:0006631	fatty acid metabolic process	bp	bp,mf	289,25
+with_GO_iea	GO:0006633	fatty acid biosynthetic process	bp	bp,mf	113,2
+with_GO_iea	GO:0006644	phospholipid metabolic process	bp	bp,mf	370,22
+with_GO_iea	GO:0006650	glycerophospholipid metabolic process	bp	bp,mf	296,22
+with_GO_iea	GO:0006690	icosanoid metabolic process	bp	bp,mf	112,8
+with_GO_iea	GO:0006691	leukotriene metabolic process	bp	bp,mf	34,4
+with_GO_iea	GO:0006692	prostanoid metabolic process	bp	bp,mf	37,4
+with_GO_iea	GO:0006693	prostaglandin metabolic process	bp	bp,mf	35,4
+with_GO_iea	GO:0006694	steroid biosynthetic process	bp	bp,mf	74,5
+with_GO_iea	GO:0006720	isoprenoid metabolic process	bp	bp,mf	121,28
+with_GO_iea	GO:0006721	terpenoid metabolic process	bp	bp,mf	111,28
+with_GO_iea	GO:0006743	ubiquinone metabolic process	bp	bp,mf	20,5
+with_GO_iea	GO:0006744	ubiquinone biosynthetic process	bp	bp,mf	18,5
+with_GO_iea	GO:0006749	glutathione metabolic process	bp	bp,mf	56,1
+with_GO_iea	GO:0006750	glutathione biosynthetic process	bp	bp,mf	9,1
+with_GO_iea	GO:0006753	nucleoside phosphate metabolic process	bp	bp,mf	569,56
+with_GO_iea	GO:0006754	ATP biosynthetic process	bp	bp,mf	83,18
+with_GO_iea	GO:0006760	folic acid-containing compound metabolic process	bp	bp,mf	26,1
+with_GO_iea	GO:0006766	vitamin metabolic process	bp	bp,mf	31,6
+with_GO_iea	GO:0006790	sulfur compound metabolic process	bp	bp,mf	270,6
+with_GO_iea	GO:0006793	phosphorus metabolic process	bp	bp,mf	979,84
+with_GO_iea	GO:0006796	phosphate-containing compound metabolic process	bp	bp,mf	477,8
+with_GO_iea	GO:0006801	superoxide metabolic process	bp	bp,mf	42,5
+with_GO_iea	GO:0006810	transport	bp	bp,mf	3687,1648
+with_GO_iea	GO:0006811	monoatomic ion transport	bp	bp,mf	1038,923
+with_GO_iea	GO:0006812	monoatomic cation transport	bp	bp,mf	876,786
+with_GO_iea	GO:0006813	potassium ion transport	bp	bp,mf	194,195
+with_GO_iea	GO:0006814	sodium ion transport	bp	bp,mf	204,206
+with_GO_iea	GO:0006816	calcium ion transport	bp	bp,mf	287,160
+with_GO_iea	GO:0006820	monoatomic anion transport	bp	bp,mf	175,168
+with_GO_iea	GO:0006821	chloride transport	bp	bp,mf	147,140
+with_GO_iea	GO:0006824	cobalt ion transport	bp	bp,mf	5,2
+with_GO_iea	GO:0006825	copper ion transport	bp	bp,mf	13,7
+with_GO_iea	GO:0006826	iron ion transport	bp	bp,mf	43,19
+with_GO_iea	GO:0006828	manganese ion transport	bp	bp,mf	13,10
+with_GO_iea	GO:0006829	zinc ion transport	bp	bp,mf	48,42
+with_GO_iea	GO:0006833	water transport	bp	bp,mf	26,18
+with_GO_iea	GO:0006835	dicarboxylic acid transport	bp	bp,mf	70,86
+with_GO_iea	GO:0006836	neurotransmitter transport	bp	bp,mf	125,22
+with_GO_iea	GO:0006839	mitochondrial transport	bp	bp,mf	84,2
+with_GO_iea	GO:0006842	tricarboxylic acid transport	bp	bp,mf	6,6
+with_GO_iea	GO:0006848	pyruvate transport	bp	bp,mf	9,7
+with_GO_iea	GO:0006857	oligopeptide transport	bp	bp,mf	16,13
+with_GO_iea	GO:0006862	nucleotide transport	bp	bp,mf	46,32
+with_GO_iea	GO:0006863	purine nucleobase transport	bp	bp,mf	12,10
+with_GO_iea	GO:0006864	pyrimidine nucleotide transport	bp	bp,mf	4,4
+with_GO_iea	GO:0006865	amino acid transport	bp	bp,mf	124,131
+with_GO_iea	GO:0006867	asparagine transport	bp	bp,mf	8,8
+with_GO_iea	GO:0006868	L-glutamine transport	bp	bp,mf	8,8
+with_GO_iea	GO:0006869	lipid transport	bp	bp,mf	354,201
+with_GO_iea	GO:0006873	intracellular monoatomic ion homeostasis	bp	bp,mf	456,12
+with_GO_iea	GO:0006874	intracellular calcium ion homeostasis	bp	bp,mf	187,12
+with_GO_iea	GO:0006913	nucleocytoplasmic transport	bp	bp,mf	232,60
+with_GO_iea	GO:0006914	autophagy	bp	bp,mf	268,4
+with_GO_iea	GO:0006915	apoptotic process	bp	bp,mf	571,17
+with_GO_iea	GO:0006935	chemotaxis	bp	bp,mf	310,117
+with_GO_iea	GO:0006936	muscle contraction	bp	bp,mf	251,13
+with_GO_iea	GO:0006941	striated muscle contraction	bp	bp,mf	157,13
+with_GO_iea	GO:0006950	response to stress	bp	bp,mf	3308,34
+with_GO_iea	GO:0006952	defense response	bp	bp,mf	1288,25
+with_GO_iea	GO:0006955	immune response	bp	bp,mf	1535,25
+with_GO_iea	GO:0006979	response to oxidative stress	bp	bp,mf	377,5
+with_GO_iea	GO:0006996	organelle organization	bp	bp,mf	3083,158
+with_GO_iea	GO:0007009	plasma membrane organization	bp	bp,mf	122,23
+with_GO_iea	GO:0007010	cytoskeleton organization	bp	bp,mf	1263,145
+with_GO_iea	GO:0007017	microtubule-based process	bp	bp,mf	941,16
+with_GO_iea	GO:0007033	vacuole organization	bp	bp,mf	172,4
+with_GO_iea	GO:0007154	cell communication	bp	bp,mf	5345,2051
+with_GO_iea	GO:0007155	cell adhesion	bp	bp,mf	848,111
+with_GO_iea	GO:0007160	cell-matrix adhesion	bp	bp,mf	150,16
+with_GO_iea	GO:0007165	signal transduction	bp	bp,mf	4984,2027
+with_GO_iea	GO:0007166	cell surface receptor signaling pathway	bp	bp,mf	2097,498
+with_GO_iea	GO:0007167	enzyme-linked receptor protein signaling pathway	bp	bp,mf	583,95
+with_GO_iea	GO:0007169	cell surface receptor protein tyrosine kinase signaling pathway	bp	bp,mf	395,72
+with_GO_iea	GO:0007173	epidermal growth factor receptor signaling pathway	bp	bp,mf	57,3
+with_GO_iea	GO:0007178	cell surface receptor protein serine/threonine kinase signaling pathway	bp	bp,mf	169,21
+with_GO_iea	GO:0007186	G protein-coupled receptor signaling pathway	bp	bp,mf	1276,883
+with_GO_iea	GO:0007188	adenylate cyclase-modulating G protein-coupled receptor signaling pathway	bp	bp,mf	282,12
+with_GO_iea	GO:0007189	adenylate cyclase-activating G protein-coupled receptor signaling pathway	bp	bp,mf	185,3
+with_GO_iea	GO:0007193	adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway	bp	bp,mf	98,9
+with_GO_iea	GO:0007196	adenylate cyclase-inhibiting G protein-coupled glutamate receptor signaling pathway	bp	bp,mf	9,9
+with_GO_iea	GO:0007200	phospholipase C-activating G protein-coupled receptor signaling pathway	bp	bp,mf	156,1
+with_GO_iea	GO:0007210	serotonin receptor signaling pathway	bp	bp,mf	20,10
+with_GO_iea	GO:0007212	G protein-coupled dopamine receptor signaling pathway	bp	bp,mf	20,5
+with_GO_iea	GO:0007213	G protein-coupled acetylcholine receptor signaling pathway	bp	bp,mf	20,5
+with_GO_iea	GO:0007215	glutamate receptor signaling pathway	bp	bp,mf	73,48
+with_GO_iea	GO:0007216	G protein-coupled glutamate receptor signaling pathway	bp	bp,mf	14,9
+with_GO_iea	GO:0007217	tachykinin receptor signaling pathway	bp	bp,mf	9,3
+with_GO_iea	GO:0007218	neuropeptide signaling pathway	bp	bp,mf	105,57
+with_GO_iea	GO:0007249	canonical NF-kappaB signal transduction	bp	bp,mf	49,4
+with_GO_iea	GO:0007252	I-kappaB phosphorylation	bp	bp,mf	2,4
+with_GO_iea	GO:0007254	JNK cascade	bp	bp,mf	45,5
+with_GO_iea	GO:0007267	cell-cell signaling	bp	bp,mf	777,65
+with_GO_iea	GO:0007268	chemical synaptic transmission	bp	bp,mf	390,64
+with_GO_iea	GO:0007271	synaptic transmission, cholinergic	bp	bp,mf	26,19
+with_GO_iea	GO:0007275	multicellular organism development	bp	bp,mf	3028,15
+with_GO_iea	GO:0007399	nervous system development	bp	bp,mf	1784,13
+with_GO_iea	GO:0007409	axonogenesis	bp	bp,mf	277,13
+with_GO_iea	GO:0007411	axon guidance	bp	bp,mf	177,13
+with_GO_iea	GO:0007548	sex differentiation	bp	bp,mf	162,2
+with_GO_iea	GO:0007584	response to nutrient	bp	bp,mf	146,3
+with_GO_iea	GO:0007600	sensory perception	bp	bp,mf	866,466
+with_GO_iea	GO:0007606	sensory perception of chemical stimulus	bp	bp,mf	540,466
+with_GO_iea	GO:0007608	sensory perception of smell	bp	bp,mf	457,436
+with_GO_iea	GO:0008015	blood circulation	bp	bp,mf	382,13
+with_GO_iea	GO:0008016	regulation of heart contraction	bp	bp,mf	210,21
+with_GO_iea	GO:0008033	tRNA processing	bp	bp,mf	157,13
+with_GO_iea	GO:0008104	intracellular protein localization	bp	bp,mf	1495,28
+with_GO_iea	GO:0008150	biological_process	bp	bp,mf	31601,8733
+with_GO_iea	GO:0008152	metabolic process	bp	bp,mf	12180,1813
+with_GO_iea	GO:0008202	steroid metabolic process	bp	bp,mf	210,5
+with_GO_iea	GO:0008219	cell death	bp	bp,mf	627,38
+with_GO_iea	GO:0008277	regulation of G protein-coupled receptor signaling pathway	bp	bp,mf	163,1
+with_GO_iea	GO:0008286	insulin receptor signaling pathway	bp	bp,mf	66,7
+with_GO_iea	GO:0008380	RNA splicing	bp	bp,mf	1214,1
+with_GO_iea	GO:0008406	gonad development	bp	bp,mf	126,2
+with_GO_iea	GO:0008543	fibroblast growth factor receptor signaling pathway	bp	bp,mf	43,5
+with_GO_iea	GO:0008585	female gonad development	bp	bp,mf	56,2
+with_GO_iea	GO:0008610	lipid biosynthetic process	bp	bp,mf	559,29
+with_GO_iea	GO:0008625	extrinsic apoptotic signaling pathway via death domain receptors	bp	bp,mf	42,1
+with_GO_iea	GO:0008643	carbohydrate transport	bp	bp,mf	58,41
+with_GO_iea	GO:0008645	hexose transmembrane transport	bp	bp,mf	40,26
+with_GO_iea	GO:0008652	amino acid biosynthetic process	bp	bp,mf	56,3
+with_GO_iea	GO:0008654	phospholipid biosynthetic process	bp	bp,mf	242,22
+with_GO_iea	GO:0009056	catabolic process	bp	bp,mf	2257,23
+with_GO_iea	GO:0009057	macromolecule catabolic process	bp	bp,mf	1326,6
+with_GO_iea	GO:0009058	biosynthetic process	bp	bp,mf	8394,1673
+with_GO_iea	GO:0009059	macromolecule biosynthetic process	bp	bp,mf	7351,1593
+with_GO_iea	GO:0009060	aerobic respiration	bp	bp,mf	201,7
+with_GO_iea	GO:0009062	fatty acid catabolic process	bp	bp,mf	84,4
+with_GO_iea	GO:0009067	aspartate family amino acid biosynthetic process	bp	bp,mf	13,1
+with_GO_iea	GO:0009072	aromatic amino acid metabolic process	bp	bp,mf	30,2
+with_GO_iea	GO:0009073	aromatic amino acid biosynthetic process	bp	bp,mf	2,2
+with_GO_iea	GO:0009100	glycoprotein metabolic process	bp	bp,mf	331,10
+with_GO_iea	GO:0009101	glycoprotein biosynthetic process	bp	bp,mf	274,10
+with_GO_iea	GO:0009106	lipoate metabolic process	bp	bp,mf	2,1
+with_GO_iea	GO:0009107	lipoate biosynthetic process	bp	bp,mf	2,1
+with_GO_iea	GO:0009110	vitamin biosynthetic process	bp	bp,mf	16,6
+with_GO_iea	GO:0009117	nucleotide metabolic process	bp	bp,mf	414,52
+with_GO_iea	GO:0009123	nucleoside monophosphate metabolic process	bp	bp,mf	76,18
+with_GO_iea	GO:0009124	nucleoside monophosphate biosynthetic process	bp	bp,mf	45,10
+with_GO_iea	GO:0009126	purine nucleoside monophosphate metabolic process	bp	bp,mf	47,13
+with_GO_iea	GO:0009127	purine nucleoside monophosphate biosynthetic process	bp	bp,mf	22,5
+with_GO_iea	GO:0009129	pyrimidine nucleoside monophosphate metabolic process	bp	bp,mf	27,5
+with_GO_iea	GO:0009130	pyrimidine nucleoside monophosphate biosynthetic process	bp	bp,mf	20,5
+with_GO_iea	GO:0009132	nucleoside diphosphate metabolic process	bp	bp,mf	83,15
+with_GO_iea	GO:0009134	nucleoside diphosphate catabolic process	bp	bp,mf	55,7
+with_GO_iea	GO:0009135	purine nucleoside diphosphate metabolic process	bp	bp,mf	63,15
+with_GO_iea	GO:0009137	purine nucleoside diphosphate catabolic process	bp	bp,mf	48,7
+with_GO_iea	GO:0009141	nucleoside triphosphate metabolic process	bp	bp,mf	194,25
+with_GO_iea	GO:0009142	nucleoside triphosphate biosynthetic process	bp	bp,mf	105,18
+with_GO_iea	GO:0009144	purine nucleoside triphosphate metabolic process	bp	bp,mf	187,25
+with_GO_iea	GO:0009145	purine nucleoside triphosphate biosynthetic process	bp	bp,mf	93,18
+with_GO_iea	GO:0009150	purine ribonucleotide metabolic process	bp	bp,mf	280,45
+with_GO_iea	GO:0009151	purine deoxyribonucleotide metabolic process	bp	bp,mf	20,4
+with_GO_iea	GO:0009152	purine ribonucleotide biosynthetic process	bp	bp,mf	145,30
+with_GO_iea	GO:0009153	purine deoxyribonucleotide biosynthetic process	bp	bp,mf	6,4
+with_GO_iea	GO:0009154	purine ribonucleotide catabolic process	bp	bp,mf	74,7
+with_GO_iea	GO:0009156	ribonucleoside monophosphate biosynthetic process	bp	bp,mf	35,7
+with_GO_iea	GO:0009157	deoxyribonucleoside monophosphate biosynthetic process	bp	bp,mf	12,5
+with_GO_iea	GO:0009165	nucleotide biosynthetic process	bp	bp,mf	208,37
+with_GO_iea	GO:0009166	nucleotide catabolic process	bp	bp,mf	114,7
+with_GO_iea	GO:0009167	purine ribonucleoside monophosphate metabolic process	bp	bp,mf	42,10
+with_GO_iea	GO:0009168	purine ribonucleoside monophosphate biosynthetic process	bp	bp,mf	19,2
+with_GO_iea	GO:0009170	purine deoxyribonucleoside monophosphate metabolic process	bp	bp,mf	15,4
+with_GO_iea	GO:0009171	purine deoxyribonucleoside monophosphate biosynthetic process	bp	bp,mf	4,4
+with_GO_iea	GO:0009173	pyrimidine ribonucleoside monophosphate metabolic process	bp	bp,mf	18,5
+with_GO_iea	GO:0009174	pyrimidine ribonucleoside monophosphate biosynthetic process	bp	bp,mf	12,5
+with_GO_iea	GO:0009179	purine ribonucleoside diphosphate metabolic process	bp	bp,mf	63,15
+with_GO_iea	GO:0009181	purine ribonucleoside diphosphate catabolic process	bp	bp,mf	48,7
+with_GO_iea	GO:0009185	ribonucleoside diphosphate metabolic process	bp	bp,mf	79,15
+with_GO_iea	GO:0009187	cyclic nucleotide metabolic process	bp	bp,mf	49,10
+with_GO_iea	GO:0009190	cyclic nucleotide biosynthetic process	bp	bp,mf	27,10
+with_GO_iea	GO:0009191	ribonucleoside diphosphate catabolic process	bp	bp,mf	54,7
+with_GO_iea	GO:0009201	ribonucleoside triphosphate biosynthetic process	bp	bp,mf	101,18
+with_GO_iea	GO:0009205	purine ribonucleoside triphosphate metabolic process	bp	bp,mf	182,25
+with_GO_iea	GO:0009206	purine ribonucleoside triphosphate biosynthetic process	bp	bp,mf	93,18
+with_GO_iea	GO:0009218	pyrimidine ribonucleotide metabolic process	bp	bp,mf	35,5
+with_GO_iea	GO:0009220	pyrimidine ribonucleotide biosynthetic process	bp	bp,mf	24,5
+with_GO_iea	GO:0009224	CMP biosynthetic process	bp	bp,mf	4,4
+with_GO_iea	GO:0009225	nucleotide-sugar metabolic process	bp	bp,mf	43,3
+with_GO_iea	GO:0009226	nucleotide-sugar biosynthetic process	bp	bp,mf	29,1
+with_GO_iea	GO:0009259	ribonucleotide metabolic process	bp	bp,mf	302,50
+with_GO_iea	GO:0009260	ribonucleotide biosynthetic process	bp	bp,mf	161,35
+with_GO_iea	GO:0009261	ribonucleotide catabolic process	bp	bp,mf	84,7
+with_GO_iea	GO:0009265	2'-deoxyribonucleotide biosynthetic process	bp	bp,mf	21,4
+with_GO_iea	GO:0009314	response to radiation	bp	bp,mf	362,17
+with_GO_iea	GO:0009394	2'-deoxyribonucleotide metabolic process	bp	bp,mf	53,4
+with_GO_iea	GO:0009396	folic acid-containing compound biosynthetic process	bp	bp,mf	17,1
+with_GO_iea	GO:0009416	response to light stimulus	bp	bp,mf	261,17
+with_GO_iea	GO:0009438	methylglyoxal metabolic process	bp	bp,mf	6,2
+with_GO_iea	GO:0009441	glycolate metabolic process	bp	bp,mf	3,1
+with_GO_iea	GO:0009451	RNA modification	bp	bp,mf	196,15
+with_GO_iea	GO:0009452	7-methylguanosine RNA capping	bp	bp,mf	8,2
+with_GO_iea	GO:0009581	detection of external stimulus	bp	bp,mf	117,15
+with_GO_iea	GO:0009582	detection of abiotic stimulus	bp	bp,mf	120,15
+with_GO_iea	GO:0009583	detection of light stimulus	bp	bp,mf	55,15
+with_GO_iea	GO:0009584	detection of visible light	bp	bp,mf	29,15
+with_GO_iea	GO:0009593	detection of chemical stimulus	bp	bp,mf	521,466
+with_GO_iea	GO:0009605	response to external stimulus	bp	bp,mf	1705,166
+with_GO_iea	GO:0009607	response to biotic stimulus	bp	bp,mf	1273,34
+with_GO_iea	GO:0009617	response to bacterium	bp	bp,mf	592,9
+with_GO_iea	GO:0009628	response to abiotic stimulus	bp	bp,mf	981,17
+with_GO_iea	GO:0009636	response to toxic substance	bp	bp,mf	241,80
+with_GO_iea	GO:0009637	response to blue light	bp	bp,mf	7,2
+with_GO_iea	GO:0009653	anatomical structure morphogenesis	bp	bp,mf	1568,13
+with_GO_iea	GO:0009719	response to endogenous stimulus	bp	bp,mf	1169,82
+with_GO_iea	GO:0009725	response to hormone	bp	bp,mf	772,55
+with_GO_iea	GO:0009755	hormone-mediated signaling pathway	bp	bp,mf	141,36
+with_GO_iea	GO:0009785	blue light signaling pathway	bp	bp,mf	2,2
+with_GO_iea	GO:0009889	regulation of biosynthetic process	bp	bp,mf	10777,2617
+with_GO_iea	GO:0009890	negative regulation of biosynthetic process	bp	bp,mf	6748,942
+with_GO_iea	GO:0009891	positive regulation of biosynthetic process	bp	bp,mf	3333,796
+with_GO_iea	GO:0009892	negative regulation of metabolic process	bp	bp,mf	7254,942
+with_GO_iea	GO:0009893	positive regulation of metabolic process	bp	bp,mf	4212,809
+with_GO_iea	GO:0009894	regulation of catabolic process	bp	bp,mf	1201,2
+with_GO_iea	GO:0009896	positive regulation of catabolic process	bp	bp,mf	663,2
+with_GO_iea	GO:0009914	hormone transport	bp	bp,mf	73,8
+with_GO_iea	GO:0009966	regulation of signal transduction	bp	bp,mf	3238,10
+with_GO_iea	GO:0009968	negative regulation of signal transduction	bp	bp,mf	1431,7
+with_GO_iea	GO:0009987	cellular process	bp	bp,mf	23615,6233
+with_GO_iea	GO:0010248	establishment or maintenance of transmembrane electrochemical gradient	bp	bp,mf	23,12
+with_GO_iea	GO:0010256	endomembrane system organization	bp	bp,mf	545,23
+with_GO_iea	GO:0010467	gene expression	bp	bp,mf	6935,1498
+with_GO_iea	GO:0010468	regulation of gene expression	bp	bp,mf	10464,2617
+with_GO_iea	GO:0010498	proteasomal protein catabolic process	bp	bp,mf	686,6
+with_GO_iea	GO:0010556	regulation of macromolecule biosynthetic process	bp	bp,mf	10586,2617
+with_GO_iea	GO:0010557	positive regulation of macromolecule biosynthetic process	bp	bp,mf	3201,796
+with_GO_iea	GO:0010558	negative regulation of macromolecule biosynthetic process	bp	bp,mf	6672,942
+with_GO_iea	GO:0010604	positive regulation of macromolecule metabolic process	bp	bp,mf	3928,809
+with_GO_iea	GO:0010605	negative regulation of macromolecule metabolic process	bp	bp,mf	7062,942
+with_GO_iea	GO:0010608	post-transcriptional regulation of gene expression	bp	bp,mf	4530,434
+with_GO_iea	GO:0010628	positive regulation of gene expression	bp	bp,mf	1697,14
+with_GO_iea	GO:0010629	negative regulation of gene expression	bp	bp,mf	5535,394
+with_GO_iea	GO:0010644	cell communication by electrical coupling	bp	bp,mf	19,7
+with_GO_iea	GO:0010646	regulation of cell communication	bp	bp,mf	3727,10
+with_GO_iea	GO:0010648	negative regulation of cell communication	bp	bp,mf	1521,7
+with_GO_iea	GO:0010817	regulation of hormone levels	bp	bp,mf	507,36
+with_GO_iea	GO:0010876	lipid localization	bp	bp,mf	355,201
+with_GO_iea	GO:0010998	regulation of translational initiation by eIF2 alpha phosphorylation	bp	bp,mf	1,4
+with_GO_iea	GO:0012501	programmed cell death	bp	bp,mf	621,38
+with_GO_iea	GO:0014072	response to isoquinoline alkaloid	bp	bp,mf	14,1
+with_GO_iea	GO:0015031	protein transport	bp	bp,mf	753,28
+with_GO_iea	GO:0015669	gas transport	bp	bp,mf	29,28
+with_GO_iea	GO:0015670	carbon dioxide transport	bp	bp,mf	23,5
+with_GO_iea	GO:0015671	oxygen transport	bp	bp,mf	23,23
+with_GO_iea	GO:0015673	silver ion transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015675	nickel cation transport	bp	bp,mf	2,1
+with_GO_iea	GO:0015676	vanadium ion transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015689	molybdate ion transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015691	cadmium ion transport	bp	bp,mf	6,2
+with_GO_iea	GO:0015692	lead ion transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015693	magnesium ion transport	bp	bp,mf	20,20
+with_GO_iea	GO:0015697	quaternary ammonium group transport	bp	bp,mf	17,14
+with_GO_iea	GO:0015698	inorganic anion transport	bp	bp,mf	177,148
+with_GO_iea	GO:0015701	bicarbonate transport	bp	bp,mf	33,32
+with_GO_iea	GO:0015705	iodide transport	bp	bp,mf	8,6
+with_GO_iea	GO:0015706	nitrate transmembrane transport	bp	bp,mf	3,1
+with_GO_iea	GO:0015709	thiosulfate transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015712	hexose phosphate transport	bp	bp,mf	4,3
+with_GO_iea	GO:0015714	phosphoenolpyruvate transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015718	monocarboxylic acid transport	bp	bp,mf	157,81
+with_GO_iea	GO:0015721	bile acid and bile salt transport	bp	bp,mf	37,19
+with_GO_iea	GO:0015722	canalicular bile acid transport	bp	bp,mf	2,1
+with_GO_iea	GO:0015723	bilirubin transport	bp	bp,mf	2,1
+with_GO_iea	GO:0015724	formate transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015727	lactate transport	bp	bp,mf	8,6
+with_GO_iea	GO:0015728	mevalonate transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015729	oxaloacetate transport	bp	bp,mf	3,2
+with_GO_iea	GO:0015730	propanoate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015732	prostaglandin transport	bp	bp,mf	14,12
+with_GO_iea	GO:0015734	taurine transmembrane transport	bp	bp,mf	8,5
+with_GO_iea	GO:0015735	uronic acid transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015736	hexuronate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015738	glucuronate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015739	sialic acid transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015740	C4-dicarboxylate transport	bp	bp,mf	26,16
+with_GO_iea	GO:0015741	fumarate transport	bp	bp,mf	2,1
+with_GO_iea	GO:0015742	alpha-ketoglutarate transport	bp	bp,mf	7,6
+with_GO_iea	GO:0015743	malate transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015744	succinate transport	bp	bp,mf	6,6
+with_GO_iea	GO:0015746	citrate transport	bp	bp,mf	6,6
+with_GO_iea	GO:0015747	urate transport	bp	bp,mf	13,11
+with_GO_iea	GO:0015748	organophosphate ester transport	bp	bp,mf	185,127
+with_GO_iea	GO:0015749	monosaccharide transmembrane transport	bp	bp,mf	42,28
+with_GO_iea	GO:0015750	pentose transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015755	fructose transmembrane transport	bp	bp,mf	9,8
+with_GO_iea	GO:0015756	fucose transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015757	galactose transmembrane transport	bp	bp,mf	5,4
+with_GO_iea	GO:0015760	glucose-6-phosphate transport	bp	bp,mf	4,3
+with_GO_iea	GO:0015761	mannose transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015766	disaccharide transport	bp	bp,mf	4,4
+with_GO_iea	GO:0015770	sucrose transport	bp	bp,mf	4,4
+with_GO_iea	GO:0015772	oligosaccharide transport	bp	bp,mf	4,4
+with_GO_iea	GO:0015779	glucuronoside transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015780	nucleotide-sugar transmembrane transport	bp	bp,mf	14,13
+with_GO_iea	GO:0015782	CMP-N-acetylneuraminate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015783	GDP-fucose transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015786	UDP-glucose transmembrane transport	bp	bp,mf	3,2
+with_GO_iea	GO:0015787	UDP-glucuronate transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015789	UDP-N-acetylgalactosamine transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015790	UDP-xylose transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015791	polyol transmembrane transport	bp	bp,mf	12,12
+with_GO_iea	GO:0015793	glycerol transmembrane transport	bp	bp,mf	8,8
+with_GO_iea	GO:0015798	myo-inositol transport	bp	bp,mf	5,4
+with_GO_iea	GO:0015800	acidic amino acid transport	bp	bp,mf	45,19
+with_GO_iea	GO:0015801	aromatic amino acid transport	bp	bp,mf	14,11
+with_GO_iea	GO:0015802	basic amino acid transport	bp	bp,mf	24,22
+with_GO_iea	GO:0015803	branched-chain amino acid transport	bp	bp,mf	15,11
+with_GO_iea	GO:0015804	neutral amino acid transport	bp	bp,mf	58,52
+with_GO_iea	GO:0015805	S-adenosyl-L-methionine transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015807	L-amino acid transport	bp	bp,mf	79,66
+with_GO_iea	GO:0015808	L-alanine transport	bp	bp,mf	11,9
+with_GO_iea	GO:0015810	aspartate transmembrane transport	bp	bp,mf	19,9
+with_GO_iea	GO:0015811	L-cystine transport	bp	bp,mf	7,5
+with_GO_iea	GO:0015812	gamma-aminobutyric acid transport	bp	bp,mf	13,11
+with_GO_iea	GO:0015813	L-glutamate transmembrane transport	bp	bp,mf	25,17
+with_GO_iea	GO:0015816	glycine transport	bp	bp,mf	18,15
+with_GO_iea	GO:0015821	methionine transport	bp	bp,mf	3,1
+with_GO_iea	GO:0015822	ornithine transport	bp	bp,mf	7,5
+with_GO_iea	GO:0015823	phenylalanine transport	bp	bp,mf	5,2
+with_GO_iea	GO:0015825	L-serine transport	bp	bp,mf	7,7
+with_GO_iea	GO:0015826	threonine transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015827	tryptophan transport	bp	bp,mf	7,3
+with_GO_iea	GO:0015828	tyrosine transport	bp	bp,mf	4,1
+with_GO_iea	GO:0015829	valine transport	bp	bp,mf	4,1
+with_GO_iea	GO:0015833	peptide transport	bp	bp,mf	69,16
+with_GO_iea	GO:0015835	peptidoglycan transport	bp	bp,mf	3,2
+with_GO_iea	GO:0015837	amine transport	bp	bp,mf	22,8
+with_GO_iea	GO:0015838	amino-acid betaine transport	bp	bp,mf	13,10
+with_GO_iea	GO:0015840	urea transport	bp	bp,mf	9,8
+with_GO_iea	GO:0015843	methylammonium transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015846	polyamine transport	bp	bp,mf	12,11
+with_GO_iea	GO:0015847	putrescine transport	bp	bp,mf	6,6
+with_GO_iea	GO:0015848	spermidine transport	bp	bp,mf	6,5
+with_GO_iea	GO:0015849	organic acid transport	bp	bp,mf	296,230
+with_GO_iea	GO:0015850	organic hydroxy compound transport	bp	bp,mf	165,83
+with_GO_iea	GO:0015851	nucleobase transport	bp	bp,mf	13,11
+with_GO_iea	GO:0015853	adenine transport	bp	bp,mf	6,5
+with_GO_iea	GO:0015854	guanine transport	bp	bp,mf	4,4
+with_GO_iea	GO:0015855	pyrimidine nucleobase transport	bp	bp,mf	7,7
+with_GO_iea	GO:0015857	uracil transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015858	nucleoside transport	bp	bp,mf	8,10
+with_GO_iea	GO:0015860	purine nucleoside transmembrane transport	bp	bp,mf	5,4
+with_GO_iea	GO:0015861	cytidine transport	bp	bp,mf	4,4
+with_GO_iea	GO:0015862	uridine transmembrane transport	bp	bp,mf	6,6
+with_GO_iea	GO:0015864	pyrimidine nucleoside transport	bp	bp,mf	6,6
+with_GO_iea	GO:0015865	purine nucleotide transport	bp	bp,mf	38,26
+with_GO_iea	GO:0015866	ADP transport	bp	bp,mf	12,11
+with_GO_iea	GO:0015867	ATP transport	bp	bp,mf	22,14
+with_GO_iea	GO:0015868	purine ribonucleotide transport	bp	bp,mf	33,16
+with_GO_iea	GO:0015871	choline transport	bp	bp,mf	18,17
+with_GO_iea	GO:0015876	acetyl-CoA transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015878	biotin transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015879	carnitine transport	bp	bp,mf	8,7
+with_GO_iea	GO:0015880	coenzyme A transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015881	creatine transmembrane transport	bp	bp,mf	5,5
+with_GO_iea	GO:0015882	L-ascorbic acid transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015883	FAD transport	bp	bp,mf	2,2
+with_GO_iea	GO:0015884	folic acid transport	bp	bp,mf	9,7
+with_GO_iea	GO:0015886	heme transport	bp	bp,mf	9,9
+with_GO_iea	GO:0015887	pantothenate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015888	thiamine transport	bp	bp,mf	9,7
+with_GO_iea	GO:0015889	cobalamin transport	bp	bp,mf	11,3
+with_GO_iea	GO:0015904	tetracycline transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0015908	fatty acid transport	bp	bp,mf	87,34
+with_GO_iea	GO:0015909	long-chain fatty acid transport	bp	bp,mf	53,19
+with_GO_iea	GO:0015912	short-chain fatty acid transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015913	short-chain fatty acid transmembrane transport	bp	bp,mf	2,1
+with_GO_iea	GO:0015914	phospholipid transport	bp	bp,mf	118,75
+with_GO_iea	GO:0015916	fatty-acyl-CoA transport	bp	bp,mf	3,3
+with_GO_iea	GO:0015917	aminophospholipid transport	bp	bp,mf	13,11
+with_GO_iea	GO:0015918	sterol transport	bp	bp,mf	77,32
+with_GO_iea	GO:0015931	nucleobase-containing compound transport	bp	bp,mf	193,59
+with_GO_iea	GO:0015980	energy derivation by oxidation of organic compounds	bp	bp,mf	273,9
+with_GO_iea	GO:0015986	proton motive force-driven ATP synthesis	bp	bp,mf	76,18
+with_GO_iea	GO:0016032	viral process	bp	bp,mf	214,37
+with_GO_iea	GO:0016042	lipid catabolic process	bp	bp,mf	277,4
+with_GO_iea	GO:0016043	cellular component organization	bp	bp,mf	8975,947
+with_GO_iea	GO:0016052	carbohydrate catabolic process	bp	bp,mf	117,7
+with_GO_iea	GO:0016055	Wnt signaling pathway	bp	bp,mf	133,15
+with_GO_iea	GO:0016070	RNA metabolic process	bp	bp,mf	4832,156
+with_GO_iea	GO:0016071	mRNA metabolic process	bp	bp,mf	1517,2
+with_GO_iea	GO:0016072	rRNA metabolic process	bp	bp,mf	272,3
+with_GO_iea	GO:0016101	diterpenoid metabolic process	bp	bp,mf	94,28
+with_GO_iea	GO:0016192	vesicle-mediated transport	bp	bp,mf	1166,130
+with_GO_iea	GO:0016236	macroautophagy	bp	bp,mf	229,4
+with_GO_iea	GO:0016310	phosphorylation	bp	bp,mf	334,8
+with_GO_iea	GO:0016441	post-transcriptional gene silencing	bp	bp,mf	4047,359
+with_GO_iea	GO:0016477	cell migration	bp	bp,mf	751,51
+with_GO_iea	GO:0016567	protein ubiquitination	bp	bp,mf	595,3
+with_GO_iea	GO:0017121	plasma membrane phospholipid scrambling	bp	bp,mf	29,23
+with_GO_iea	GO:0017148	negative regulation of translation	bp	bp,mf	228,35
+with_GO_iea	GO:0018175	protein nucleotidylation	bp	bp,mf	2,2
+with_GO_iea	GO:0018205	peptidyl-lysine modification	bp	bp,mf	107,2
+with_GO_iea	GO:0018969	thiocyanate metabolic process	bp	bp,mf	3,3
+with_GO_iea	GO:0019058	viral life cycle	bp	bp,mf	139,37
+with_GO_iea	GO:0019184	nonribosomal peptide biosynthetic process	bp	bp,mf	11,1
+with_GO_iea	GO:0019219	regulation of nucleobase-containing compound metabolic process	bp	bp,mf	4523,2160
+with_GO_iea	GO:0019221	cytokine-mediated signaling pathway	bp	bp,mf	506,210
+with_GO_iea	GO:0019222	regulation of metabolic process	bp	bp,mf	11843,2627
+with_GO_iea	GO:0019364	pyridine nucleotide catabolic process	bp	bp,mf	48,7
+with_GO_iea	GO:0019430	removal of superoxide radicals	bp	bp,mf	15,5
+with_GO_iea	GO:0019532	oxalate transport	bp	bp,mf	11,10
+with_GO_iea	GO:0019538	protein metabolic process	bp	bp,mf	4685,1422
+with_GO_iea	GO:0019637	organophosphate metabolic process	bp	bp,mf	976,84
+with_GO_iea	GO:0019693	ribose phosphate metabolic process	bp	bp,mf	309,50
+with_GO_iea	GO:0019722	calcium-mediated signaling	bp	bp,mf	157,28
+with_GO_iea	GO:0019725	cellular homeostasis	bp	bp,mf	719,12
+with_GO_iea	GO:0019751	polyol metabolic process	bp	bp,mf	89,5
+with_GO_iea	GO:0019752	carboxylic acid metabolic process	bp	bp,mf	713,37
+with_GO_iea	GO:0019755	one-carbon compound transport	bp	bp,mf	32,13
+with_GO_iea	GO:0019988	charged-tRNA amino acid modification	bp	bp,mf	2,1
+with_GO_iea	GO:0022008	neurogenesis	bp	bp,mf	1072,13
+with_GO_iea	GO:0022411	cellular component disassembly	bp	bp,mf	306,9
+with_GO_iea	GO:0022414	reproductive process	bp	bp,mf	1209,2
+with_GO_iea	GO:0022602	ovulation cycle process	bp	bp,mf	31,2
+with_GO_iea	GO:0022607	cellular component assembly	bp	bp,mf	5907,14
+with_GO_iea	GO:0022613	ribonucleoprotein complex biogenesis	bp	bp,mf	1340,3
+with_GO_iea	GO:0022900	electron transport chain	bp	bp,mf	108,2
+with_GO_iea	GO:0022904	respiratory electron transport chain	bp	bp,mf	99,2
+with_GO_iea	GO:0023051	regulation of signaling	bp	bp,mf	3716,10
+with_GO_iea	GO:0023052	signaling	bp	bp,mf	5304,2028
+with_GO_iea	GO:0023057	negative regulation of signaling	bp	bp,mf	1522,7
+with_GO_iea	GO:0030001	metal ion transport	bp	bp,mf	685,537
+with_GO_iea	GO:0030003	intracellular monoatomic cation homeostasis	bp	bp,mf	448,12
+with_GO_iea	GO:0030029	actin filament-based process	bp	bp,mf	608,27
+with_GO_iea	GO:0030030	cell projection organization	bp	bp,mf	1023,13
+with_GO_iea	GO:0030036	actin cytoskeleton organization	bp	bp,mf	536,14
+with_GO_iea	GO:0030048	actin filament-based movement	bp	bp,mf	102,13
+with_GO_iea	GO:0030154	cell differentiation	bp	bp,mf	2851,13
+with_GO_iea	GO:0030163	protein catabolic process	bp	bp,mf	1008,6
+with_GO_iea	GO:0030182	neuron differentiation	bp	bp,mf	865,13
+with_GO_iea	GO:0030185	nitric oxide transport	bp	bp,mf	5,1
+with_GO_iea	GO:0030302	deoxynucleotide transport	bp	bp,mf	1,1
+with_GO_iea	GO:0030488	tRNA methylation	bp	bp,mf	43,2
+with_GO_iea	GO:0030509	BMP signaling pathway	bp	bp,mf	65,8
+with_GO_iea	GO:0030518	nuclear receptor-mediated steroid hormone signaling pathway	bp	bp,mf	75,27
+with_GO_iea	GO:0030522	intracellular receptor signaling pathway	bp	bp,mf	197,65
+with_GO_iea	GO:0030974	thiamine pyrophosphate transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0031047	regulatory ncRNA-mediated gene silencing	bp	bp,mf	4113,359
+with_GO_iea	GO:0031123	RNA 3'-end processing	bp	bp,mf	149,3
+with_GO_iea	GO:0031167	rRNA methylation	bp	bp,mf	29,3
+with_GO_iea	GO:0031175	neuron projection development	bp	bp,mf	552,13
+with_GO_iea	GO:0031396	regulation of protein ubiquitination	bp	bp,mf	171,12
+with_GO_iea	GO:0031398	positive regulation of protein ubiquitination	bp	bp,mf	95,12
+with_GO_iea	GO:0031399	regulation of protein modification process	bp	bp,mf	616,12
+with_GO_iea	GO:0031401	positive regulation of protein modification process	bp	bp,mf	354,12
+with_GO_iea	GO:0031460	glycine betaine transport	bp	bp,mf	3,1
+with_GO_iea	GO:0031547	brain-derived neurotrophic factor receptor signaling pathway	bp	bp,mf	4,1
+with_GO_iea	GO:0031589	cell-substrate adhesion	bp	bp,mf	188,16
+with_GO_iea	GO:0031663	lipopolysaccharide-mediated signaling pathway	bp	bp,mf	34,9
+with_GO_iea	GO:0031667	response to nutrient levels	bp	bp,mf	474,3
+with_GO_iea	GO:0031669	cellular response to nutrient levels	bp	bp,mf	247,3
+with_GO_iea	GO:0031670	cellular response to nutrient	bp	bp,mf	39,3
+with_GO_iea	GO:0031958	nuclear receptor-mediated corticosteroid signaling pathway	bp	bp,mf	5,1
+with_GO_iea	GO:0031989	bombesin receptor signaling pathway	bp	bp,mf	2,2
+with_GO_iea	GO:0032218	riboflavin transport	bp	bp,mf	7,6
+with_GO_iea	GO:0032259	methylation	bp	bp,mf	133,8
+with_GO_iea	GO:0032328	alanine transport	bp	bp,mf	20,19
+with_GO_iea	GO:0032329	serine transport	bp	bp,mf	8,7
+with_GO_iea	GO:0032446	protein modification by small protein conjugation	bp	bp,mf	671,3
+with_GO_iea	GO:0032496	response to lipopolysaccharide	bp	bp,mf	286,9
+with_GO_iea	GO:0032501	multicellular organismal process	bp	bp,mf	5409,558
+with_GO_iea	GO:0032502	developmental process	bp	bp,mf	4781,15
+with_GO_iea	GO:0032774	RNA biosynthetic process	bp	bp,mf	4617,143
+with_GO_iea	GO:0032787	monocarboxylic acid metabolic process	bp	bp,mf	457,33
+with_GO_iea	GO:0032868	response to insulin	bp	bp,mf	198,7
+with_GO_iea	GO:0032869	cellular response to insulin stimulus	bp	bp,mf	150,7
+with_GO_iea	GO:0032870	cellular response to hormone stimulus	bp	bp,mf	533,55
+with_GO_iea	GO:0032924	activin receptor signaling pathway	bp	bp,mf	31,9
+with_GO_iea	GO:0032925	regulation of activin receptor signaling pathway	bp	bp,mf	23,2
+with_GO_iea	GO:0032926	negative regulation of activin receptor signaling pathway	bp	bp,mf	18,2
+with_GO_iea	GO:0032984	protein-containing complex disassembly	bp	bp,mf	149,9
+with_GO_iea	GO:0033036	macromolecule localization	bp	bp,mf	1939,230
+with_GO_iea	GO:0033209	tumor necrosis factor-mediated signaling pathway	bp	bp,mf	68,19
+with_GO_iea	GO:0033210	leptin-mediated signaling pathway	bp	bp,mf	10,2
+with_GO_iea	GO:0033273	response to vitamin	bp	bp,mf	81,3
+with_GO_iea	GO:0033554	cellular response to stress	bp	bp,mf	1661,9
+with_GO_iea	GO:0033559	unsaturated fatty acid metabolic process	bp	bp,mf	100,4
+with_GO_iea	GO:0033762	response to glucagon	bp	bp,mf	29,3
+with_GO_iea	GO:0033993	response to lipid	bp	bp,mf	827,36
+with_GO_iea	GO:0034097	response to cytokine	bp	bp,mf	849,210
+with_GO_iea	GO:0034109	homotypic cell-cell adhesion	bp	bp,mf	56,6
+with_GO_iea	GO:0034113	heterotypic cell-cell adhesion	bp	bp,mf	39,12
+with_GO_iea	GO:0034203	glycolipid translocation	bp	bp,mf	1,1
+with_GO_iea	GO:0034204	lipid translocation	bp	bp,mf	84,75
+with_GO_iea	GO:0034219	carbohydrate transmembrane transport	bp	bp,mf	54,41
+with_GO_iea	GO:0034220	monoatomic ion transmembrane transport	bp	bp,mf	959,916
+with_GO_iea	GO:0034229	ethanolamine transport	bp	bp,mf	4,4
+with_GO_iea	GO:0034308	primary alcohol metabolic process	bp	bp,mf	98,29
+with_GO_iea	GO:0034309	primary alcohol biosynthetic process	bp	bp,mf	7,1
+with_GO_iea	GO:0034330	cell junction organization	bp	bp,mf	513,33
+with_GO_iea	GO:0034331	cell junction maintenance	bp	bp,mf	61,16
+with_GO_iea	GO:0034337	RNA folding	bp	bp,mf	6,6
+with_GO_iea	GO:0034340	response to type I interferon	bp	bp,mf	114,18
+with_GO_iea	GO:0034341	response to type II interferon	bp	bp,mf	100,3
+with_GO_iea	GO:0034342	response to type III interferon	bp	bp,mf	14,4
+with_GO_iea	GO:0034589	hydroxyproline transport	bp	bp,mf	1,1
+with_GO_iea	GO:0034599	cellular response to oxidative stress	bp	bp,mf	215,5
+with_GO_iea	GO:0034612	response to tumor necrosis factor	bp	bp,mf	172,19
+with_GO_iea	GO:0034614	cellular response to reactive oxygen species	bp	bp,mf	118,5
+with_GO_iea	GO:0034633	retinol transport	bp	bp,mf	3,3
+with_GO_iea	GO:0034635	glutathione transport	bp	bp,mf	9,7
+with_GO_iea	GO:0034654	nucleobase-containing compound biosynthetic process	bp	bp,mf	5012,234
+with_GO_iea	GO:0034655	nucleobase-containing compound catabolic process	bp	bp,mf	408,7
+with_GO_iea	GO:0034755	iron ion transmembrane transport	bp	bp,mf	16,11
+with_GO_iea	GO:0034775	glutathione transmembrane transport	bp	bp,mf	7,7
+with_GO_iea	GO:0035194	regulatory ncRNA-mediated post-transcriptional gene silencing	bp	bp,mf	4039,359
+with_GO_iea	GO:0035195	miRNA-mediated post-transcriptional gene silencing	bp	bp,mf	4008,2
+with_GO_iea	GO:0035235	ionotropic glutamate receptor signaling pathway	bp	bp,mf	54,40
+with_GO_iea	GO:0035269	protein O-linked glycosylation via mannose	bp	bp,mf	19,8
+with_GO_iea	GO:0035279	miRNA-mediated gene silencing by mRNA destabilization	bp	bp,mf	109,2
+with_GO_iea	GO:0035349	coenzyme A transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:0035350	FAD transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0035351	heme transmembrane transport	bp	bp,mf	2,1
+with_GO_iea	GO:0035352	NAD transmembrane transport	bp	bp,mf	5,5
+with_GO_iea	GO:0035378	carbon dioxide transmembrane transport	bp	bp,mf	5,5
+with_GO_iea	GO:0035434	copper ion transmembrane transport	bp	bp,mf	8,7
+with_GO_iea	GO:0035442	dipeptide transmembrane transport	bp	bp,mf	5,5
+with_GO_iea	GO:0035443	tripeptide transmembrane transport	bp	bp,mf	9,7
+with_GO_iea	GO:0035444	nickel cation transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0035445	borate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0035461	vitamin transmembrane transport	bp	bp,mf	19,35
+with_GO_iea	GO:0035524	proline transmembrane transport	bp	bp,mf	9,7
+with_GO_iea	GO:0035556	intracellular signal transduction	bp	bp,mf	1690,166
+with_GO_iea	GO:0035588	G protein-coupled purinergic receptor signaling pathway	bp	bp,mf	7,5
+with_GO_iea	GO:0035589	G protein-coupled purinergic nucleotide receptor signaling pathway	bp	bp,mf	14,13
+with_GO_iea	GO:0035590	purinergic nucleotide receptor signaling pathway	bp	bp,mf	27,24
+with_GO_iea	GO:0035600	tRNA methylthiolation	bp	bp,mf	2,2
+with_GO_iea	GO:0035601	protein deacylation	bp	bp,mf	18,2
+with_GO_iea	GO:0035627	ceramide transport	bp	bp,mf	18,9
+with_GO_iea	GO:0035655	interleukin-18-mediated signaling pathway	bp	bp,mf	7,3
+with_GO_iea	GO:0035672	oligopeptide transmembrane transport	bp	bp,mf	14,13
+with_GO_iea	GO:0035674	tricarboxylic acid transmembrane transport	bp	bp,mf	2,6
+with_GO_iea	GO:0035722	interleukin-12-mediated signaling pathway	bp	bp,mf	10,3
+with_GO_iea	GO:0035723	interleukin-15-mediated signaling pathway	bp	bp,mf	11,4
+with_GO_iea	GO:0035725	sodium ion transmembrane transport	bp	bp,mf	182,206
+with_GO_iea	GO:0035771	interleukin-4-mediated signaling pathway	bp	bp,mf	10,4
+with_GO_iea	GO:0035772	interleukin-13-mediated signaling pathway	bp	bp,mf	8,3
+with_GO_iea	GO:0035790	platelet-derived growth factor receptor-alpha signaling pathway	bp	bp,mf	4,2
+with_GO_iea	GO:0035791	platelet-derived growth factor receptor-beta signaling pathway	bp	bp,mf	8,2
+with_GO_iea	GO:0035860	glial cell-derived neurotrophic factor receptor signaling pathway	bp	bp,mf	13,5
+with_GO_iea	GO:0035873	lactate transmembrane transport	bp	bp,mf	8,6
+with_GO_iea	GO:0035924	cellular response to vascular endothelial growth factor stimulus	bp	bp,mf	53,7
+with_GO_iea	GO:0035962	response to interleukin-13	bp	bp,mf	11,3
+with_GO_iea	GO:0035963	cellular response to interleukin-13	bp	bp,mf	10,3
+with_GO_iea	GO:0036005	response to macrophage colony-stimulating factor	bp	bp,mf	13,3
+with_GO_iea	GO:0036006	cellular response to macrophage colony-stimulating factor stimulus	bp	bp,mf	9,3
+with_GO_iea	GO:0036015	response to interleukin-3	bp	bp,mf	7,3
+with_GO_iea	GO:0036016	cellular response to interleukin-3	bp	bp,mf	7,3
+with_GO_iea	GO:0036017	response to erythropoietin	bp	bp,mf	10,2
+with_GO_iea	GO:0036018	cellular response to erythropoietin	bp	bp,mf	9,2
+with_GO_iea	GO:0036048	protein desuccinylation	bp	bp,mf	1,2
+with_GO_iea	GO:0036049	peptidyl-lysine desuccinylation	bp	bp,mf	1,2
+with_GO_iea	GO:0036066	protein O-linked glycosylation via fucose	bp	bp,mf	7,1
+with_GO_iea	GO:0036092	phosphatidylinositol-3-phosphate biosynthetic process	bp	bp,mf	26,22
+with_GO_iea	GO:0036100	leukotriene catabolic process	bp	bp,mf	7,4
+with_GO_iea	GO:0036101	leukotriene B4 catabolic process	bp	bp,mf	4,4
+with_GO_iea	GO:0036102	leukotriene B4 metabolic process	bp	bp,mf	5,4
+with_GO_iea	GO:0036119	response to platelet-derived growth factor	bp	bp,mf	28,4
+with_GO_iea	GO:0036120	cellular response to platelet-derived growth factor stimulus	bp	bp,mf	25,4
+with_GO_iea	GO:0036211	protein modification process	bp	bp,mf	1425,17
+with_GO_iea	GO:0036215	response to stem cell factor	bp	bp,mf	2,1
+with_GO_iea	GO:0036216	cellular response to stem cell factor stimulus	bp	bp,mf	2,1
+with_GO_iea	GO:0036260	RNA capping	bp	bp,mf	20,3
+with_GO_iea	GO:0036261	7-methylguanosine cap hypermethylation	bp	bp,mf	12,1
+with_GO_iea	GO:0036265	RNA (guanine-N7)-methylation	bp	bp,mf	10,5
+with_GO_iea	GO:0036323	vascular endothelial growth factor receptor-1 signaling pathway	bp	bp,mf	1,1
+with_GO_iea	GO:0036462	TRAIL-activated apoptotic signaling pathway	bp	bp,mf	9,1
+with_GO_iea	GO:0038003	G protein-coupled opioid receptor signaling pathway	bp	bp,mf	10,8
+with_GO_iea	GO:0038007	netrin-activated signaling pathway	bp	bp,mf	9,7
+with_GO_iea	GO:0038026	reelin-mediated signaling pathway	bp	bp,mf	10,2
+with_GO_iea	GO:0038027	apolipoprotein A-I-mediated signaling pathway	bp	bp,mf	6,2
+with_GO_iea	GO:0038043	interleukin-5-mediated signaling pathway	bp	bp,mf	10,3
+with_GO_iea	GO:0038063	collagen-activated tyrosine kinase receptor signaling pathway	bp	bp,mf	6,2
+with_GO_iea	GO:0038065	collagen-activated signaling pathway	bp	bp,mf	10,6
+with_GO_iea	GO:0038084	vascular endothelial growth factor signaling pathway	bp	bp,mf	25,7
+with_GO_iea	GO:0038093	Fc receptor signaling pathway	bp	bp,mf	57,14
+with_GO_iea	GO:0038094	Fc-gamma receptor signaling pathway	bp	bp,mf	34,7
+with_GO_iea	GO:0038095	Fc-epsilon receptor signaling pathway	bp	bp,mf	25,3
+with_GO_iea	GO:0038109	Kit signaling pathway	bp	bp,mf	2,1
+with_GO_iea	GO:0038110	interleukin-2-mediated signaling pathway	bp	bp,mf	9,4
+with_GO_iea	GO:0038111	interleukin-7-mediated signaling pathway	bp	bp,mf	10,4
+with_GO_iea	GO:0038112	interleukin-8-mediated signaling pathway	bp	bp,mf	6,2
+with_GO_iea	GO:0038113	interleukin-9-mediated signaling pathway	bp	bp,mf	8,1
+with_GO_iea	GO:0038114	interleukin-21-mediated signaling pathway	bp	bp,mf	2,2
+with_GO_iea	GO:0038115	chemokine (C-C motif) ligand 19 signaling pathway	bp	bp,mf	2,1
+with_GO_iea	GO:0038116	chemokine (C-C motif) ligand 21 signaling pathway	bp	bp,mf	4,1
+with_GO_iea	GO:0038127	ERBB signaling pathway	bp	bp,mf	72,3
+with_GO_iea	GO:0038145	macrophage colony-stimulating factor signaling pathway	bp	bp,mf	5,3
+with_GO_iea	GO:0038146	chemokine (C-X-C motif) ligand 12 signaling pathway	bp	bp,mf	7,1
+with_GO_iea	GO:0038154	interleukin-11-mediated signaling pathway	bp	bp,mf	8,5
+with_GO_iea	GO:0038155	interleukin-23-mediated signaling pathway	bp	bp,mf	10,3
+with_GO_iea	GO:0038156	interleukin-3-mediated signaling pathway	bp	bp,mf	8,3
+with_GO_iea	GO:0038157	granulocyte-macrophage colony-stimulating factor signaling pathway	bp	bp,mf	5,1
+with_GO_iea	GO:0038161	prolactin signaling pathway	bp	bp,mf	4,2
+with_GO_iea	GO:0038162	erythropoietin-mediated signaling pathway	bp	bp,mf	7,2
+with_GO_iea	GO:0038163	thrombopoietin-mediated signaling pathway	bp	bp,mf	8,2
+with_GO_iea	GO:0038165	oncostatin-M-mediated signaling pathway	bp	bp,mf	8,3
+with_GO_iea	GO:0038166	angiotensin-activated signaling pathway	bp	bp,mf	16,4
+with_GO_iea	GO:0038169	somatostatin receptor signaling pathway	bp	bp,mf	6,5
+with_GO_iea	GO:0038170	somatostatin signaling pathway	bp	bp,mf	6,5
+with_GO_iea	GO:0038171	cannabinoid signaling pathway	bp	bp,mf	4,3
+with_GO_iea	GO:0038172	interleukin-33-mediated signaling pathway	bp	bp,mf	9,3
+with_GO_iea	GO:0038178	complement component C5a signaling pathway	bp	bp,mf	3,3
+with_GO_iea	GO:0038179	neurotrophin signaling pathway	bp	bp,mf	22,4
+with_GO_iea	GO:0038180	nerve growth factor signaling pathway	bp	bp,mf	11,1
+with_GO_iea	GO:0038183	bile acid signaling pathway	bp	bp,mf	6,3
+with_GO_iea	GO:0038184	adenylate cyclase-activating G protein-coupled bile acid receptor signaling pathway	bp	bp,mf	4,3
+with_GO_iea	GO:0038188	cholecystokinin signaling pathway	bp	bp,mf	3,2
+with_GO_iea	GO:0038192	gastric inhibitory peptide signaling pathway	bp	bp,mf	2,1
+with_GO_iea	GO:0038193	thromboxane A2 signaling pathway	bp	bp,mf	1,1
+with_GO_iea	GO:0038194	thyroid-stimulating hormone signaling pathway	bp	bp,mf	2,2
+with_GO_iea	GO:0038195	urokinase plasminogen activator signaling pathway	bp	bp,mf	4,1
+with_GO_iea	GO:0038196	type III interferon-mediated signaling pathway	bp	bp,mf	13,4
+with_GO_iea	GO:0040011	locomotion	bp	bp,mf	318,117
+with_GO_iea	GO:0042044	fluid transport	bp	bp,mf	33,18
+with_GO_iea	GO:0042180	ketone metabolic process	bp	bp,mf	73,7
+with_GO_iea	GO:0042181	ketone biosynthetic process	bp	bp,mf	34,5
+with_GO_iea	GO:0042182	ketone catabolic process	bp	bp,mf	12,2
+with_GO_iea	GO:0042221	response to chemical	bp	bp,mf	3672,955
+with_GO_iea	GO:0042254	ribosome biogenesis	bp	bp,mf	316,3
+with_GO_iea	GO:0042330	taxis	bp	bp,mf	310,117
+with_GO_iea	GO:0042350	GDP-L-fucose biosynthetic process	bp	bp,mf	6,1
+with_GO_iea	GO:0042359	vitamin D metabolic process	bp	bp,mf	16,5
+with_GO_iea	GO:0042362	fat-soluble vitamin biosynthetic process	bp	bp,mf	7,5
+with_GO_iea	GO:0042364	water-soluble vitamin biosynthetic process	bp	bp,mf	9,1
+with_GO_iea	GO:0042368	vitamin D biosynthetic process	bp	bp,mf	5,5
+with_GO_iea	GO:0042391	regulation of membrane potential	bp	bp,mf	463,127
+with_GO_iea	GO:0042398	modified amino acid biosynthetic process	bp	bp,mf	44,2
+with_GO_iea	GO:0042445	hormone metabolic process	bp	bp,mf	196,28
+with_GO_iea	GO:0042558	pteridine-containing compound metabolic process	bp	bp,mf	33,1
+with_GO_iea	GO:0042559	pteridine-containing compound biosynthetic process	bp	bp,mf	22,1
+with_GO_iea	GO:0042572	retinol metabolic process	bp	bp,mf	56,28
+with_GO_iea	GO:0042592	homeostatic process	bp	bp,mf	1377,12
+with_GO_iea	GO:0042698	ovulation cycle	bp	bp,mf	46,2
+with_GO_iea	GO:0042699	follicle-stimulating hormone signaling pathway	bp	bp,mf	5,2
+with_GO_iea	GO:0042700	luteinizing hormone signaling pathway	bp	bp,mf	3,1
+with_GO_iea	GO:0042758	long-chain fatty acid catabolic process	bp	bp,mf	8,4
+with_GO_iea	GO:0042780	tRNA 3'-end processing	bp	bp,mf	9,3
+with_GO_iea	GO:0042816	vitamin B6 metabolic process	bp	bp,mf	6,1
+with_GO_iea	GO:0042819	vitamin B6 biosynthetic process	bp	bp,mf	3,1
+with_GO_iea	GO:0042822	pyridoxal 5'-phosphate metabolic process	bp	bp,mf	4,1
+with_GO_iea	GO:0042823	pyridoxal 5'-phosphate biosynthetic process	bp	bp,mf	2,1
+with_GO_iea	GO:0042874	D-glucuronate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0042883	L-cysteine transport	bp	bp,mf	3,3
+with_GO_iea	GO:0042908	xenobiotic transport	bp	bp,mf	45,29
+with_GO_iea	GO:0042918	alkanesulfonate transmembrane transport	bp	bp,mf	8,5
+with_GO_iea	GO:0042921	nuclear receptor-mediated glucocorticoid signaling pathway	bp	bp,mf	4,1
+with_GO_iea	GO:0042938	dipeptide transport	bp	bp,mf	5,5
+with_GO_iea	GO:0042939	tripeptide transport	bp	bp,mf	11,9
+with_GO_iea	GO:0042940	D-amino acid transport	bp	bp,mf	5,1
+with_GO_iea	GO:0042946	glucoside transport	bp	bp,mf	3,3
+with_GO_iea	GO:0043043	peptide biosynthetic process	bp	bp,mf	18,1
+with_GO_iea	GO:0043085	positive regulation of catalytic activity	bp	bp,mf	287,12
+with_GO_iea	GO:0043094	metabolic compound salvage	bp	bp,mf	45,1
+with_GO_iea	GO:0043102	amino acid salvage	bp	bp,mf	5,1
+with_GO_iea	GO:0043132	NAD transport	bp	bp,mf	5,5
+with_GO_iea	GO:0043170	macromolecule metabolic process	bp	bp,mf	10042,1646
+with_GO_iea	GO:0043207	response to external biotic stimulus	bp	bp,mf	1236,34
+with_GO_iea	GO:0043278	response to morphine	bp	bp,mf	14,1
+with_GO_iea	GO:0043279	response to alkaloid	bp	bp,mf	79,1
+with_GO_iea	GO:0043401	steroid hormone receptor signaling pathway	bp	bp,mf	75,27
+with_GO_iea	GO:0043412	macromolecule modification	bp	bp,mf	1643,47
+with_GO_iea	GO:0043414	macromolecule methylation	bp	bp,mf	122,8
+with_GO_iea	GO:0043434	response to peptide hormone	bp	bp,mf	380,19
+with_GO_iea	GO:0043435	response to corticotropin-releasing hormone	bp	bp,mf	6,2
+with_GO_iea	GO:0043436	oxoacid metabolic process	bp	bp,mf	732,37
+with_GO_iea	GO:0043487	regulation of RNA stability	bp	bp,mf	325,2
+with_GO_iea	GO:0043488	regulation of mRNA stability	bp	bp,mf	312,2
+with_GO_iea	GO:0043555	regulation of translation in response to stress	bp	bp,mf	21,4
+with_GO_iea	GO:0043558	regulation of translational initiation in response to stress	bp	bp,mf	9,4
+with_GO_iea	GO:0043687	post-translational protein modification	bp	bp,mf	833,5
+with_GO_iea	GO:0043933	protein-containing complex organization	bp	bp,mf	4301,19
+with_GO_iea	GO:0043954	cellular component maintenance	bp	bp,mf	72,16
+with_GO_iea	GO:0044057	regulation of system process	bp	bp,mf	602,21
+with_GO_iea	GO:0044085	cellular component biogenesis	bp	bp,mf	6152,17
+with_GO_iea	GO:0044093	positive regulation of molecular function	bp	bp,mf	367,12
+with_GO_iea	GO:0044238	primary metabolic process	bp	bp,mf	11413,1769
+with_GO_iea	GO:0044272	sulfur compound biosynthetic process	bp	bp,mf	117,3
+with_GO_iea	GO:0044281	small molecule metabolic process	bp	bp,mf	1429,124
+with_GO_iea	GO:0044282	small molecule catabolic process	bp	bp,mf	356,6
+with_GO_iea	GO:0044283	small molecule biosynthetic process	bp	bp,mf	431,17
+with_GO_iea	GO:0044320	cellular response to leptin stimulus	bp	bp,mf	18,2
+with_GO_iea	GO:0044321	response to leptin	bp	bp,mf	23,2
+with_GO_iea	GO:0044344	cellular response to fibroblast growth factor stimulus	bp	bp,mf	74,5
+with_GO_iea	GO:0044403	biological process involved in symbiotic interaction	bp	bp,mf	113,38
+with_GO_iea	GO:0044406	adhesion of symbiont to host	bp	bp,mf	12,1
+with_GO_iea	GO:0044409	symbiont entry into host	bp	bp,mf	70,37
+with_GO_iea	GO:0044419	biological process involved in interspecies interaction between organisms	bp	bp,mf	1387,72
+with_GO_iea	GO:0044650	adhesion of symbiont to host cell	bp	bp,mf	11,1
+with_GO_iea	GO:0045017	glycerolipid biosynthetic process	bp	bp,mf	217,22
+with_GO_iea	GO:0045087	innate immune response	bp	bp,mf	630,25
+with_GO_iea	GO:0045103	intermediate filament-based process	bp	bp,mf	91,3
+with_GO_iea	GO:0045104	intermediate filament cytoskeleton organization	bp	bp,mf	90,3
+with_GO_iea	GO:0045117	azole transmembrane transport	bp	bp,mf	15,14
+with_GO_iea	GO:0045137	development of primary sexual characteristics	bp	bp,mf	129,2
+with_GO_iea	GO:0045184	establishment of protein localization	bp	bp,mf	2921,45
+with_GO_iea	GO:0045332	phospholipid translocation	bp	bp,mf	58,34
+with_GO_iea	GO:0045333	cellular respiration	bp	bp,mf	219,9
+with_GO_iea	GO:0045727	positive regulation of translation	bp	bp,mf	142,14
+with_GO_iea	GO:0045744	negative regulation of G protein-coupled receptor signaling pathway	bp	bp,mf	74,1
+with_GO_iea	GO:0045892	negative regulation of DNA-templated transcription	bp	bp,mf	1474,551
+with_GO_iea	GO:0045893	positive regulation of DNA-templated transcription	bp	bp,mf	1760,782
+with_GO_iea	GO:0045934	negative regulation of nucleobase-containing compound metabolic process	bp	bp,mf	1746,551
+with_GO_iea	GO:0045944	positive regulation of transcription by RNA polymerase II	bp	bp,mf	1231,471
+with_GO_iea	GO:0046031	ADP metabolic process	bp	bp,mf	53,7
+with_GO_iea	GO:0046032	ADP catabolic process	bp	bp,mf	46,7
+with_GO_iea	GO:0046033	AMP metabolic process	bp	bp,mf	25,1
+with_GO_iea	GO:0046034	ATP metabolic process	bp	bp,mf	160,25
+with_GO_iea	GO:0046035	CMP metabolic process	bp	bp,mf	11,4
+with_GO_iea	GO:0046037	GMP metabolic process	bp	bp,mf	29,9
+with_GO_iea	GO:0046049	UMP metabolic process	bp	bp,mf	17,4
+with_GO_iea	GO:0046053	dAMP metabolic process	bp	bp,mf	9,4
+with_GO_iea	GO:0046068	cGMP metabolic process	bp	bp,mf	23,10
+with_GO_iea	GO:0046165	alcohol biosynthetic process	bp	bp,mf	89,6
+with_GO_iea	GO:0046173	polyol biosynthetic process	bp	bp,mf	50,5
+with_GO_iea	GO:0046184	aldehyde biosynthetic process	bp	bp,mf	10,1
+with_GO_iea	GO:0046185	aldehyde catabolic process	bp	bp,mf	18,2
+with_GO_iea	GO:0046295	glycolate biosynthetic process	bp	bp,mf	1,1
+with_GO_iea	GO:0046368	GDP-L-fucose metabolic process	bp	bp,mf	7,1
+with_GO_iea	GO:0046385	deoxyribose phosphate biosynthetic process	bp	bp,mf	21,4
+with_GO_iea	GO:0046390	ribose phosphate biosynthetic process	bp	bp,mf	167,35
+with_GO_iea	GO:0046394	carboxylic acid biosynthetic process	bp	bp,mf	249,6
+with_GO_iea	GO:0046395	carboxylic acid catabolic process	bp	bp,mf	232,4
+with_GO_iea	GO:0046425	regulation of receptor signaling pathway via JAK-STAT	bp	bp,mf	91,3
+with_GO_iea	GO:0046434	organophosphate catabolic process	bp	bp,mf	193,7
+with_GO_iea	GO:0046474	glycerophospholipid biosynthetic process	bp	bp,mf	199,22
+with_GO_iea	GO:0046486	glycerolipid metabolic process	bp	bp,mf	357,22
+with_GO_iea	GO:0046496	nicotinamide nucleotide metabolic process	bp	bp,mf	110,7
+with_GO_iea	GO:0046545	development of primary female sexual characteristics	bp	bp,mf	58,2
+with_GO_iea	GO:0046660	female sex differentiation	bp	bp,mf	67,2
+with_GO_iea	GO:0046710	GDP metabolic process	bp	bp,mf	10,8
+with_GO_iea	GO:0046713	borate transport	bp	bp,mf	1,1
+with_GO_iea	GO:0046718	symbiont entry into host cell	bp	bp,mf	70,37
+with_GO_iea	GO:0046836	glycolipid transport	bp	bp,mf	8,5
+with_GO_iea	GO:0046854	phosphatidylinositol phosphate biosynthetic process	bp	bp,mf	58,22
+with_GO_iea	GO:0046864	isoprenoid transport	bp	bp,mf	4,3
+with_GO_iea	GO:0046865	terpenoid transport	bp	bp,mf	4,3
+with_GO_iea	GO:0046900	tetrahydrofolylpolyglutamate metabolic process	bp	bp,mf	2,1
+with_GO_iea	GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	bp	bp,mf	1,1
+with_GO_iea	GO:0046903	secretion	bp	bp,mf	420,1
+with_GO_iea	GO:0046907	intracellular transport	bp	bp,mf	1295,62
+with_GO_iea	GO:0046942	carboxylic acid transport	bp	bp,mf	296,230
+with_GO_iea	GO:0046963	3'-phosphoadenosine 5'-phosphosulfate transport	bp	bp,mf	2,2
+with_GO_iea	GO:0048008	platelet-derived growth factor receptor signaling pathway	bp	bp,mf	28,4
+with_GO_iea	GO:0048009	insulin-like growth factor receptor signaling pathway	bp	bp,mf	25,2
+with_GO_iea	GO:0048010	vascular endothelial growth factor receptor signaling pathway	bp	bp,mf	31,1
+with_GO_iea	GO:0048012	hepatocyte growth factor receptor signaling pathway	bp	bp,mf	8,1
+with_GO_iea	GO:0048013	ephrin receptor signaling pathway	bp	bp,mf	48,18
+with_GO_iea	GO:0048468	cell development	bp	bp,mf	1731,13
+with_GO_iea	GO:0048511	rhythmic process	bp	bp,mf	178,2
+with_GO_iea	GO:0048513	animal organ development	bp	bp,mf	2066,2
+with_GO_iea	GO:0048518	positive regulation of biological process	bp	bp,mf	7257,821
+with_GO_iea	GO:0048519	negative regulation of biological process	bp	bp,mf	9808,949
+with_GO_iea	GO:0048522	positive regulation of cellular process	bp	bp,mf	6750,809
+with_GO_iea	GO:0048523	negative regulation of cellular process	bp	bp,mf	9513,949
+with_GO_iea	GO:0048545	response to steroid hormone	bp	bp,mf	262,27
+with_GO_iea	GO:0048583	regulation of response to stimulus	bp	bp,mf	4418,36
+with_GO_iea	GO:0048584	positive regulation of response to stimulus	bp	bp,mf	2497,12
+with_GO_iea	GO:0048585	negative regulation of response to stimulus	bp	bp,mf	1802,7
+with_GO_iea	GO:0048608	reproductive structure development	bp	bp,mf	156,2
+with_GO_iea	GO:0048609	multicellular organismal reproductive process	bp	bp,mf	737,2
+with_GO_iea	GO:0048666	neuron development	bp	bp,mf	672,13
+with_GO_iea	GO:0048667	cell morphogenesis involved in neuron differentiation	bp	bp,mf	325,13
+with_GO_iea	GO:0048699	generation of neurons	bp	bp,mf	921,13
+with_GO_iea	GO:0048731	system development	bp	bp,mf	2774,15
+with_GO_iea	GO:0048790	maintenance of presynaptic active zone structure	bp	bp,mf	7,7
+with_GO_iea	GO:0048812	neuron projection morphogenesis	bp	bp,mf	379,13
+with_GO_iea	GO:0048856	anatomical structure development	bp	bp,mf	4229,15
+with_GO_iea	GO:0048858	cell projection morphogenesis	bp	bp,mf	387,13
+with_GO_iea	GO:0048861	leukemia inhibitory factor signaling pathway	bp	bp,mf	6,2
+with_GO_iea	GO:0048869	cellular developmental process	bp	bp,mf	2856,13
+with_GO_iea	GO:0048870	cell motility	bp	bp,mf	1004,51
+with_GO_iea	GO:0048878	chemical homeostasis	bp	bp,mf	945,12
+with_GO_iea	GO:0050657	nucleic acid transport	bp	bp,mf	123,2
+with_GO_iea	GO:0050658	RNA transport	bp	bp,mf	123,2
+with_GO_iea	GO:0050776	regulation of immune response	bp	bp,mf	1130,26
+with_GO_iea	GO:0050778	positive regulation of immune response	bp	bp,mf	756,12
+with_GO_iea	GO:0050779	RNA destabilization	bp	bp,mf	211,2
+with_GO_iea	GO:0050789	regulation of biological process	bp	bp,mf	18304,4651
+with_GO_iea	GO:0050790	regulation of catalytic activity	bp	bp,mf	513,12
+with_GO_iea	GO:0050794	regulation of cellular process	bp	bp,mf	17764,4631
+with_GO_iea	GO:0050801	monoatomic ion homeostasis	bp	bp,mf	511,12
+with_GO_iea	GO:0050808	synapse organization	bp	bp,mf	348,33
+with_GO_iea	GO:0050877	nervous system process	bp	bp,mf	1207,530
+with_GO_iea	GO:0050896	response to stimulus	bp	bp,mf	8234,2121
+with_GO_iea	GO:0050906	detection of stimulus involved in sensory perception	bp	bp,mf	544,466
+with_GO_iea	GO:0050907	detection of chemical stimulus involved in sensory perception	bp	bp,mf	487,466
+with_GO_iea	GO:0050909	sensory perception of taste	bp	bp,mf	68,30
+with_GO_iea	GO:0050911	detection of chemical stimulus involved in sensory perception of smell	bp	bp,mf	438,436
+with_GO_iea	GO:0050912	detection of chemical stimulus involved in sensory perception of taste	bp	bp,mf	46,30
+with_GO_iea	GO:0050913	sensory perception of bitter taste	bp	bp,mf	42,23
+with_GO_iea	GO:0050915	sensory perception of sour taste	bp	bp,mf	12,2
+with_GO_iea	GO:0050916	sensory perception of sweet taste	bp	bp,mf	6,3
+with_GO_iea	GO:0050918	positive chemotaxis	bp	bp,mf	55,44
+with_GO_iea	GO:0050919	negative chemotaxis	bp	bp,mf	43,30
+with_GO_iea	GO:0051156	glucose 6-phosphate metabolic process	bp	bp,mf	23,5
+with_GO_iea	GO:0051168	nuclear export	bp	bp,mf	149,14
+with_GO_iea	GO:0051169	nuclear transport	bp	bp,mf	233,60
+with_GO_iea	GO:0051170	import into nucleus	bp	bp,mf	102,25
+with_GO_iea	GO:0051179	localization	bp	bp,mf	6448,1668
+with_GO_iea	GO:0051180	vitamin transport	bp	bp,mf	58,38
+with_GO_iea	GO:0051234	establishment of localization	bp	bp,mf	5874,1668
+with_GO_iea	GO:0051236	establishment of RNA localization	bp	bp,mf	125,2
+with_GO_iea	GO:0051239	regulation of multicellular organismal process	bp	bp,mf	3033,21
+with_GO_iea	GO:0051246	regulation of protein metabolic process	bp	bp,mf	1575,87
+with_GO_iea	GO:0051247	positive regulation of protein metabolic process	bp	bp,mf	780,26
+with_GO_iea	GO:0051248	negative regulation of protein metabolic process	bp	bp,mf	632,35
+with_GO_iea	GO:0051252	regulation of RNA metabolic process	bp	bp,mf	4188,2160
+with_GO_iea	GO:0051253	negative regulation of RNA metabolic process	bp	bp,mf	1616,551
+with_GO_iea	GO:0051254	positive regulation of RNA metabolic process	bp	bp,mf	2014,784
+with_GO_iea	GO:0051338	regulation of transferase activity	bp	bp,mf	288,12
+with_GO_iea	GO:0051438	regulation of ubiquitin-protein transferase activity	bp	bp,mf	18,12
+with_GO_iea	GO:0051443	positive regulation of ubiquitin-protein transferase activity	bp	bp,mf	11,12
+with_GO_iea	GO:0051480	regulation of cytosolic calcium ion concentration	bp	bp,mf	64,12
+with_GO_iea	GO:0051503	adenine nucleotide transport	bp	bp,mf	37,23
+with_GO_iea	GO:0051593	response to folic acid	bp	bp,mf	10,3
+with_GO_iea	GO:0051595	response to methylglyoxal	bp	bp,mf	4,2
+with_GO_iea	GO:0051596	methylglyoxal catabolic process	bp	bp,mf	4,2
+with_GO_iea	GO:0051604	protein maturation	bp	bp,mf	604,101
+with_GO_iea	GO:0051606	detection of stimulus	bp	bp,mf	661,481
+with_GO_iea	GO:0051610	serotonin uptake	bp	bp,mf	9,3
+with_GO_iea	GO:0051620	norepinephrine uptake	bp	bp,mf	7,3
+with_GO_iea	GO:0051641	cellular localization	bp	bp,mf	3877,87
+with_GO_iea	GO:0051649	establishment of localization in cell	bp	bp,mf	1567,69
+with_GO_iea	GO:0051668	localization within membrane	bp	bp,mf	2527,18
+with_GO_iea	GO:0051701	biological process involved in interaction with host	bp	bp,mf	105,38
+with_GO_iea	GO:0051707	response to other organism	bp	bp,mf	1233,34
+with_GO_iea	GO:0051716	cellular response to stimulus	bp	bp,mf	6651,2113
+with_GO_iea	GO:0051726	regulation of cell cycle	bp	bp,mf	1184,63
+with_GO_iea	GO:0051899	membrane depolarization	bp	bp,mf	74,10
+with_GO_iea	GO:0051938	L-glutamate import	bp	bp,mf	26,17
+with_GO_iea	GO:0051958	methotrexate transport	bp	bp,mf	2,2
+with_GO_iea	GO:0051977	lysophospholipid transport	bp	bp,mf	3,2
+with_GO_iea	GO:0052652	cyclic purine nucleotide metabolic process	bp	bp,mf	48,10
+with_GO_iea	GO:0055074	calcium ion homeostasis	bp	bp,mf	210,12
+with_GO_iea	GO:0055080	monoatomic cation homeostasis	bp	bp,mf	499,12
+with_GO_iea	GO:0055082	intracellular chemical homeostasis	bp	bp,mf	622,12
+with_GO_iea	GO:0055085	transmembrane transport	bp	bp,mf	1420,1315
+with_GO_iea	GO:0055086	nucleobase-containing small molecule metabolic process	bp	bp,mf	601,56
+with_GO_iea	GO:0060047	heart contraction	bp	bp,mf	86,13
+with_GO_iea	GO:0060048	cardiac muscle contraction	bp	bp,mf	74,13
+with_GO_iea	GO:0060078	regulation of postsynaptic membrane potential	bp	bp,mf	119,89
+with_GO_iea	GO:0060079	excitatory postsynaptic potential	bp	bp,mf	76,53
+with_GO_iea	GO:0060183	apelin receptor signaling pathway	bp	bp,mf	3,1
+with_GO_iea	GO:0060255	regulation of macromolecule metabolic process	bp	bp,mf	11347,2627
+with_GO_iea	GO:0060326	cell chemotaxis	bp	bp,mf	205,51
+with_GO_iea	GO:0060333	type II interferon-mediated signaling pathway	bp	bp,mf	15,3
+with_GO_iea	GO:0060337	type I interferon-mediated signaling pathway	bp	bp,mf	67,18
+with_GO_iea	GO:0060759	regulation of response to cytokine stimulus	bp	bp,mf	206,5
+with_GO_iea	GO:0060761	negative regulation of response to cytokine stimulus	bp	bp,mf	116,5
+with_GO_iea	GO:0061013	regulation of mRNA catabolic process	bp	bp,mf	346,2
+with_GO_iea	GO:0061014	positive regulation of mRNA catabolic process	bp	bp,mf	224,2
+with_GO_iea	GO:0061024	membrane organization	bp	bp,mf	763,192
+with_GO_iea	GO:0061025	membrane fusion	bp	bp,mf	144,43
+with_GO_iea	GO:0061157	mRNA destabilization	bp	bp,mf	208,2
+with_GO_iea	GO:0061337	cardiac conduction	bp	bp,mf	68,21
+with_GO_iea	GO:0061458	reproductive system development	bp	bp,mf	157,2
+with_GO_iea	GO:0061564	axon development	bp	bp,mf	324,13
+with_GO_iea	GO:0061615	glycolytic process through fructose-6-phosphate	bp	bp,mf	27,4
+with_GO_iea	GO:0061642	chemoattraction of axon	bp	bp,mf	3,2
+with_GO_iea	GO:0061737	leukotriene signaling pathway	bp	bp,mf	5,4
+with_GO_iea	GO:0061753	substrate localization to autophagosome	bp	bp,mf	8,4
+with_GO_iea	GO:0061919	process utilizing autophagic mechanism	bp	bp,mf	268,4
+with_GO_iea	GO:0062197	cellular response to chemical stress	bp	bp,mf	273,5
+with_GO_iea	GO:0065003	protein-containing complex assembly	bp	bp,mf	4143,10
+with_GO_iea	GO:0065004	protein-DNA complex assembly	bp	bp,mf	184,10
+with_GO_iea	GO:0065007	biological regulation	bp	bp,mf	18792,4812
+with_GO_iea	GO:0065008	regulation of biological quality	bp	bp,mf	3070,253
+with_GO_iea	GO:0065009	regulation of molecular function	bp	bp,mf	691,12
+with_GO_iea	GO:0070050	neuron cellular homeostasis	bp	bp,mf	53,8
+with_GO_iea	GO:0070098	chemokine-mediated signaling pathway	bp	bp,mf	88,36
+with_GO_iea	GO:0070099	regulation of chemokine-mediated signaling pathway	bp	bp,mf	14,1
+with_GO_iea	GO:0070100	negative regulation of chemokine-mediated signaling pathway	bp	bp,mf	10,1
+with_GO_iea	GO:0070102	interleukin-6-mediated signaling pathway	bp	bp,mf	19,6
+with_GO_iea	GO:0070106	interleukin-27-mediated signaling pathway	bp	bp,mf	11,3
+with_GO_iea	GO:0070120	ciliary neurotrophic factor-mediated signaling pathway	bp	bp,mf	8,4
+with_GO_iea	GO:0070252	actin-mediated cell contraction	bp	bp,mf	79,13
+with_GO_iea	GO:0070327	thyroid hormone transport	bp	bp,mf	12,8
+with_GO_iea	GO:0070475	rRNA base methylation	bp	bp,mf	11,1
+with_GO_iea	GO:0070476	rRNA (guanine-N7)-methylation	bp	bp,mf	3,1
+with_GO_iea	GO:0070493	thrombin-activated receptor signaling pathway	bp	bp,mf	11,5
+with_GO_iea	GO:0070498	interleukin-1-mediated signaling pathway	bp	bp,mf	32,8
+with_GO_iea	GO:0070555	response to interleukin-1	bp	bp,mf	110,8
+with_GO_iea	GO:0070574	cadmium ion transmembrane transport	bp	bp,mf	6,2
+with_GO_iea	GO:0070588	calcium ion transmembrane transport	bp	bp,mf	232,160
+with_GO_iea	GO:0070647	protein modification by small protein conjugation or removal	bp	bp,mf	784,3
+with_GO_iea	GO:0070669	response to interleukin-2	bp	bp,mf	10,4
+with_GO_iea	GO:0070670	response to interleukin-4	bp	bp,mf	27,4
+with_GO_iea	GO:0070671	response to interleukin-12	bp	bp,mf	13,3
+with_GO_iea	GO:0070672	response to interleukin-15	bp	bp,mf	11,4
+with_GO_iea	GO:0070673	response to interleukin-18	bp	bp,mf	9,3
+with_GO_iea	GO:0070741	response to interleukin-6	bp	bp,mf	41,6
+with_GO_iea	GO:0070777	D-aspartate transmembrane transport	bp	bp,mf	4,1
+with_GO_iea	GO:0070778	L-aspartate transmembrane transport	bp	bp,mf	11,9
+with_GO_iea	GO:0070837	dehydroascorbic acid transport	bp	bp,mf	13,8
+with_GO_iea	GO:0070848	response to growth factor	bp	bp,mf	472,27
+with_GO_iea	GO:0070887	cellular response to chemical stimulus	bp	bp,mf	1979,221
+with_GO_iea	GO:0070897	transcription preinitiation complex assembly	bp	bp,mf	83,10
+with_GO_iea	GO:0070925	organelle assembly	bp	bp,mf	908,4
+with_GO_iea	GO:0071104	response to interleukin-9	bp	bp,mf	9,1
+with_GO_iea	GO:0071214	cellular response to abiotic stimulus	bp	bp,mf	312,2
+with_GO_iea	GO:0071216	cellular response to biotic stimulus	bp	bp,mf	226,9
+with_GO_iea	GO:0071219	cellular response to molecule of bacterial origin	bp	bp,mf	205,9
+with_GO_iea	GO:0071222	cellular response to lipopolysaccharide	bp	bp,mf	191,9
+with_GO_iea	GO:0071231	cellular response to folic acid	bp	bp,mf	3,3
+with_GO_iea	GO:0071265	L-methionine biosynthetic process	bp	bp,mf	8,1
+with_GO_iea	GO:0071267	L-methionine salvage	bp	bp,mf	5,1
+with_GO_iea	GO:0071295	cellular response to vitamin	bp	bp,mf	23,3
+with_GO_iea	GO:0071312	cellular response to alkaloid	bp	bp,mf	31,1
+with_GO_iea	GO:0071315	cellular response to morphine	bp	bp,mf	3,1
+with_GO_iea	GO:0071317	cellular response to isoquinoline alkaloid	bp	bp,mf	3,1
+with_GO_iea	GO:0071345	cellular response to cytokine stimulus	bp	bp,mf	754,210
+with_GO_iea	GO:0071346	cellular response to type II interferon	bp	bp,mf	60,3
+with_GO_iea	GO:0071347	cellular response to interleukin-1	bp	bp,mf	83,8
+with_GO_iea	GO:0071349	cellular response to interleukin-12	bp	bp,mf	12,3
+with_GO_iea	GO:0071350	cellular response to interleukin-15	bp	bp,mf	11,4
+with_GO_iea	GO:0071351	cellular response to interleukin-18	bp	bp,mf	7,3
+with_GO_iea	GO:0071352	cellular response to interleukin-2	bp	bp,mf	9,4
+with_GO_iea	GO:0071353	cellular response to interleukin-4	bp	bp,mf	25,4
+with_GO_iea	GO:0071354	cellular response to interleukin-6	bp	bp,mf	37,6
+with_GO_iea	GO:0071355	cellular response to interleukin-9	bp	bp,mf	8,1
+with_GO_iea	GO:0071356	cellular response to tumor necrosis factor	bp	bp,mf	150,19
+with_GO_iea	GO:0071357	cellular response to type I interferon	bp	bp,mf	106,18
+with_GO_iea	GO:0071358	cellular response to type III interferon	bp	bp,mf	13,4
+with_GO_iea	GO:0071363	cellular response to growth factor stimulus	bp	bp,mf	441,27
+with_GO_iea	GO:0071375	cellular response to peptide hormone stimulus	bp	bp,mf	273,19
+with_GO_iea	GO:0071376	cellular response to corticotropin-releasing hormone stimulus	bp	bp,mf	5,2
+with_GO_iea	GO:0071377	cellular response to glucagon stimulus	bp	bp,mf	22,3
+with_GO_iea	GO:0071383	cellular response to steroid hormone stimulus	bp	bp,mf	148,27
+with_GO_iea	GO:0071396	cellular response to lipid	bp	bp,mf	546,36
+with_GO_iea	GO:0071421	manganese ion transmembrane transport	bp	bp,mf	12,10
+with_GO_iea	GO:0071422	succinate transmembrane transport	bp	bp,mf	6,6
+with_GO_iea	GO:0071423	malate transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:0071450	cellular response to oxygen radical	bp	bp,mf	16,5
+with_GO_iea	GO:0071451	cellular response to superoxide	bp	bp,mf	16,5
+with_GO_iea	GO:0071478	cellular response to radiation	bp	bp,mf	157,2
+with_GO_iea	GO:0071482	cellular response to light stimulus	bp	bp,mf	105,2
+with_GO_iea	GO:0071483	cellular response to blue light	bp	bp,mf	2,2
+with_GO_iea	GO:0071495	cellular response to endogenous stimulus	bp	bp,mf	906,82
+with_GO_iea	GO:0071526	semaphorin-plexin signaling pathway	bp	bp,mf	46,13
+with_GO_iea	GO:0071577	zinc ion transmembrane transport	bp	bp,mf	47,42
+with_GO_iea	GO:0071705	nitrogen compound transport	bp	bp,mf	508,254
+with_GO_iea	GO:0071715	icosanoid transport	bp	bp,mf	43,14
+with_GO_iea	GO:0071772	response to BMP	bp	bp,mf	75,8
+with_GO_iea	GO:0071773	cellular response to BMP stimulus	bp	bp,mf	75,8
+with_GO_iea	GO:0071774	response to fibroblast growth factor	bp	bp,mf	81,5
+with_GO_iea	GO:0071805	potassium ion transmembrane transport	bp	bp,mf	188,195
+with_GO_iea	GO:0071806	protein transmembrane transport	bp	bp,mf	77,28
+with_GO_iea	GO:0071824	protein-DNA complex organization	bp	bp,mf	202,10
+with_GO_iea	GO:0071840	cellular component organization or biogenesis	bp	bp,mf	9197,950
+with_GO_iea	GO:0071867	response to monoamine	bp	bp,mf	56,15
+with_GO_iea	GO:0071868	cellular response to monoamine stimulus	bp	bp,mf	55,15
+with_GO_iea	GO:0071869	response to catecholamine	bp	bp,mf	54,15
+with_GO_iea	GO:0071870	cellular response to catecholamine stimulus	bp	bp,mf	53,15
+with_GO_iea	GO:0071875	adrenergic receptor signaling pathway	bp	bp,mf	23,11
+with_GO_iea	GO:0071897	DNA biosynthetic process	bp	bp,mf	104,54
+with_GO_iea	GO:0071918	urea transmembrane transport	bp	bp,mf	8,8
+with_GO_iea	GO:0071934	thiamine transmembrane transport	bp	bp,mf	7,7
+with_GO_iea	GO:0071951	conversion of methionyl-tRNA to N-formyl-methionyl-tRNA	bp	bp,mf	1,1
+with_GO_iea	GO:0072329	monocarboxylic acid catabolic process	bp	bp,mf	106,4
+with_GO_iea	GO:0072330	monocarboxylic acid biosynthetic process	bp	bp,mf	160,3
+with_GO_iea	GO:0072334	UDP-galactose transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:0072337	modified amino acid transport	bp	bp,mf	42,39
+with_GO_iea	GO:0072348	sulfur compound transport	bp	bp,mf	68,55
+with_GO_iea	GO:0072488	ammonium transmembrane transport	bp	bp,mf	11,10
+with_GO_iea	GO:0072489	methylammonium transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0072521	purine-containing compound metabolic process	bp	bp,mf	502,48
+with_GO_iea	GO:0072522	purine-containing compound biosynthetic process	bp	bp,mf	245,33
+with_GO_iea	GO:0072523	purine-containing compound catabolic process	bp	bp,mf	104,7
+with_GO_iea	GO:0072524	pyridine-containing compound metabolic process	bp	bp,mf	123,8
+with_GO_iea	GO:0072525	pyridine-containing compound biosynthetic process	bp	bp,mf	24,1
+with_GO_iea	GO:0072526	pyridine-containing compound catabolic process	bp	bp,mf	51,7
+with_GO_iea	GO:0072527	pyrimidine-containing compound metabolic process	bp	bp,mf	73,5
+with_GO_iea	GO:0072528	pyrimidine-containing compound biosynthetic process	bp	bp,mf	47,5
+with_GO_iea	GO:0072530	purine-containing compound transmembrane transport	bp	bp,mf	41,27
+with_GO_iea	GO:0072531	pyrimidine-containing compound transmembrane transport	bp	bp,mf	16,14
+with_GO_iea	GO:0072593	reactive oxygen species metabolic process	bp	bp,mf	78,5
+with_GO_iea	GO:0080090	regulation of primary metabolic process	bp	bp,mf	5837,2240
+with_GO_iea	GO:0080121	AMP transport	bp	bp,mf	2,2
+with_GO_iea	GO:0080170	hydrogen peroxide transmembrane transport	bp	bp,mf	4,3
+with_GO_iea	GO:0086001	cardiac muscle cell action potential	bp	bp,mf	61,24
+with_GO_iea	GO:0086002	cardiac muscle cell action potential involved in contraction	bp	bp,mf	45,13
+with_GO_iea	GO:0086003	cardiac muscle cell contraction	bp	bp,mf	51,13
+with_GO_iea	GO:0086005	ventricular cardiac muscle cell action potential	bp	bp,mf	22,12
+with_GO_iea	GO:0086009	membrane repolarization	bp	bp,mf	33,15
+with_GO_iea	GO:0086010	membrane depolarization during action potential	bp	bp,mf	31,10
+with_GO_iea	GO:0086011	membrane repolarization during action potential	bp	bp,mf	25,15
+with_GO_iea	GO:0086012	membrane depolarization during cardiac muscle cell action potential	bp	bp,mf	20,10
+with_GO_iea	GO:0086013	membrane repolarization during cardiac muscle cell action potential	bp	bp,mf	23,15
+with_GO_iea	GO:0086014	atrial cardiac muscle cell action potential	bp	bp,mf	13,4
+with_GO_iea	GO:0086015	SA node cell action potential	bp	bp,mf	7,5
+with_GO_iea	GO:0086016	AV node cell action potential	bp	bp,mf	7,4
+with_GO_iea	GO:0086017	Purkinje myocyte action potential	bp	bp,mf	3,1
+with_GO_iea	GO:0086018	SA node cell to atrial cardiac muscle cell signaling	bp	bp,mf	7,5
+with_GO_iea	GO:0086021	SA node cell to atrial cardiac muscle cell communication by electrical coupling	bp	bp,mf	2,2
+with_GO_iea	GO:0086026	atrial cardiac muscle cell to AV node cell signaling	bp	bp,mf	13,4
+with_GO_iea	GO:0086027	AV node cell to bundle of His cell signaling	bp	bp,mf	7,4
+with_GO_iea	GO:0086028	bundle of His cell to Purkinje myocyte signaling	bp	bp,mf	5,3
+with_GO_iea	GO:0086029	Purkinje myocyte to ventricular cardiac muscle cell signaling	bp	bp,mf	5,1
+with_GO_iea	GO:0086036	regulation of cardiac muscle cell membrane potential	bp	bp,mf	7,2
+with_GO_iea	GO:0086042	cardiac muscle cell-cardiac muscle cell adhesion	bp	bp,mf	7,6
+with_GO_iea	GO:0086043	bundle of His cell action potential	bp	bp,mf	5,3
+with_GO_iea	GO:0086044	atrial cardiac muscle cell to AV node cell communication by electrical coupling	bp	bp,mf	1,1
+with_GO_iea	GO:0086045	membrane depolarization during AV node cell action potential	bp	bp,mf	5,4
+with_GO_iea	GO:0086046	membrane depolarization during SA node cell action potential	bp	bp,mf	5,4
+with_GO_iea	GO:0086047	membrane depolarization during Purkinje myocyte cell action potential	bp	bp,mf	3,1
+with_GO_iea	GO:0086048	membrane depolarization during bundle of His cell action potential	bp	bp,mf	3,2
+with_GO_iea	GO:0086050	membrane repolarization during bundle of His cell action potential	bp	bp,mf	1,1
+with_GO_iea	GO:0086052	membrane repolarization during SA node cell action potential	bp	bp,mf	1,1
+with_GO_iea	GO:0086053	AV node cell to bundle of His cell communication by electrical coupling	bp	bp,mf	3,3
+with_GO_iea	GO:0086054	bundle of His cell to Purkinje myocyte communication by electrical coupling	bp	bp,mf	2,1
+with_GO_iea	GO:0086055	Purkinje myocyte to ventricular cardiac muscle cell communication by electrical coupling	bp	bp,mf	1,1
+with_GO_iea	GO:0086064	cell communication by electrical coupling involved in cardiac conduction	bp	bp,mf	15,4
+with_GO_iea	GO:0086065	cell communication involved in cardiac conduction	bp	bp,mf	41,21
+with_GO_iea	GO:0086066	atrial cardiac muscle cell to AV node cell communication	bp	bp,mf	14,5
+with_GO_iea	GO:0086067	AV node cell to bundle of His cell communication	bp	bp,mf	11,8
+with_GO_iea	GO:0086068	Purkinje myocyte to ventricular cardiac muscle cell communication	bp	bp,mf	6,2
+with_GO_iea	GO:0086069	bundle of His cell to Purkinje myocyte communication	bp	bp,mf	14,9
+with_GO_iea	GO:0086070	SA node cell to atrial cardiac muscle cell communication	bp	bp,mf	9,7
+with_GO_iea	GO:0086072	AV node cell-bundle of His cell adhesion involved in cell communication	bp	bp,mf	1,1
+with_GO_iea	GO:0086073	bundle of His cell-Purkinje myocyte adhesion involved in cell communication	bp	bp,mf	6,5
+with_GO_iea	GO:0086097	phospholipase C-activating angiotensin-activated signaling pathway	bp	bp,mf	3,1
+with_GO_iea	GO:0086100	endothelin receptor signaling pathway	bp	bp,mf	12,3
+with_GO_iea	GO:0089709	L-histidine transmembrane transport	bp	bp,mf	6,5
+with_GO_iea	GO:0089722	phosphoenolpyruvate transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0090092	regulation of transmembrane receptor protein serine/threonine kinase signaling pathway	bp	bp,mf	302,2
+with_GO_iea	GO:0090101	negative regulation of transmembrane receptor protein serine/threonine kinase signaling pathway	bp	bp,mf	186,2
+with_GO_iea	GO:0090150	establishment of protein localization to membrane	bp	bp,mf	2187,18
+with_GO_iea	GO:0090304	nucleic acid metabolic process	bp	bp,mf	5478,210
+with_GO_iea	GO:0090407	organophosphate biosynthetic process	bp	bp,mf	578,62
+with_GO_iea	GO:0090480	purine nucleotide-sugar transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:0090481	pyrimidine nucleotide-sugar transmembrane transport	bp	bp,mf	13,12
+with_GO_iea	GO:0090493	catecholamine uptake	bp	bp,mf	9,3
+with_GO_iea	GO:0090494	dopamine uptake	bp	bp,mf	9,3
+with_GO_iea	GO:0090520	sphingolipid mediated signaling pathway	bp	bp,mf	17,10
+with_GO_iea	GO:0095500	acetylcholine receptor signaling pathway	bp	bp,mf	47,5
+with_GO_iea	GO:0097035	regulation of membrane lipid distribution	bp	bp,mf	91,75
+with_GO_iea	GO:0097106	postsynaptic density organization	bp	bp,mf	32,9
+with_GO_iea	GO:0097190	apoptotic signaling pathway	bp	bp,mf	258,1
+with_GO_iea	GO:0097191	extrinsic apoptotic signaling pathway	bp	bp,mf	84,1
+with_GO_iea	GO:0097210	response to gonadotropin-releasing hormone	bp	bp,mf	7,3
+with_GO_iea	GO:0097211	cellular response to gonadotropin-releasing hormone	bp	bp,mf	5,3
+with_GO_iea	GO:0097237	cellular response to toxic substance	bp	bp,mf	131,80
+with_GO_iea	GO:0097238	cellular response to methylglyoxal	bp	bp,mf	4,2
+with_GO_iea	GO:0097359	UDP-glucosylation	bp	bp,mf	2,2
+with_GO_iea	GO:0097485	neuron projection guidance	bp	bp,mf	178,13
+with_GO_iea	GO:0098542	defense response to other organism	bp	bp,mf	749,25
+with_GO_iea	GO:0098609	cell-cell adhesion	bp	bp,mf	541,67
+with_GO_iea	GO:0098655	monoatomic cation transmembrane transport	bp	bp,mf	783,779
+with_GO_iea	GO:0098656	monoatomic anion transmembrane transport	bp	bp,mf	165,167
+with_GO_iea	GO:0098657	import into cell	bp	bp,mf	653,4
+with_GO_iea	GO:0098659	inorganic cation import across plasma membrane	bp	bp,mf	124,1
+with_GO_iea	GO:0098664	G protein-coupled serotonin receptor signaling pathway	bp	bp,mf	19,13
+with_GO_iea	GO:0098719	sodium ion import across plasma membrane	bp	bp,mf	33,1
+with_GO_iea	GO:0098732	macromolecule deacylation	bp	bp,mf	27,17
+with_GO_iea	GO:0098734	macromolecule depalmitoylation	bp	bp,mf	15,15
+with_GO_iea	GO:0098739	import across plasma membrane	bp	bp,mf	211,1
+with_GO_iea	GO:0098754	detoxification	bp	bp,mf	161,80
+with_GO_iea	GO:0098756	response to interleukin-21	bp	bp,mf	2,2
+with_GO_iea	GO:0098757	cellular response to interleukin-21	bp	bp,mf	2,2
+with_GO_iea	GO:0098758	response to interleukin-8	bp	bp,mf	7,2
+with_GO_iea	GO:0098759	cellular response to interleukin-8	bp	bp,mf	7,2
+with_GO_iea	GO:0098760	response to interleukin-7	bp	bp,mf	10,4
+with_GO_iea	GO:0098761	cellular response to interleukin-7	bp	bp,mf	10,4
+with_GO_iea	GO:0098771	inorganic ion homeostasis	bp	bp,mf	433,12
+with_GO_iea	GO:0098810	neurotransmitter reuptake	bp	bp,mf	17,3
+with_GO_iea	GO:0098869	cellular oxidant detoxification	bp	bp,mf	84,79
+with_GO_iea	GO:0098880	maintenance of postsynaptic specialization structure	bp	bp,mf	16,9
+with_GO_iea	GO:0098915	membrane repolarization during ventricular cardiac muscle cell action potential	bp	bp,mf	13,12
+with_GO_iea	GO:0098916	anterograde trans-synaptic signaling	bp	bp,mf	390,64
+with_GO_iea	GO:0098926	postsynaptic signal transduction	bp	bp,mf	53,5
+with_GO_iea	GO:0098974	postsynaptic actin cytoskeleton organization	bp	bp,mf	19,11
+with_GO_iea	GO:0099039	sphingolipid translocation	bp	bp,mf	4,3
+with_GO_iea	GO:0099040	ceramide translocation	bp	bp,mf	2,2
+with_GO_iea	GO:0099084	postsynaptic specialization organization	bp	bp,mf	38,9
+with_GO_iea	GO:0099116	tRNA 5'-end processing	bp	bp,mf	18,1
+with_GO_iea	GO:0099140	presynaptic actin cytoskeleton organization	bp	bp,mf	6,1
+with_GO_iea	GO:0099172	presynapse organization	bp	bp,mf	30,2
+with_GO_iea	GO:0099173	postsynapse organization	bp	bp,mf	106,25
+with_GO_iea	GO:0099185	postsynaptic intermediate filament cytoskeleton organization	bp	bp,mf	3,3
+with_GO_iea	GO:0099187	presynaptic cytoskeleton organization	bp	bp,mf	7,1
+with_GO_iea	GO:0099188	postsynaptic cytoskeleton organization	bp	bp,mf	23,14
+with_GO_iea	GO:0099505	regulation of presynaptic membrane potential	bp	bp,mf	31,29
+with_GO_iea	GO:0099509	regulation of presynaptic cytosolic calcium ion concentration	bp	bp,mf	16,8
+with_GO_iea	GO:0099536	synaptic signaling	bp	bp,mf	459,64
+with_GO_iea	GO:0099537	trans-synaptic signaling	bp	bp,mf	420,64
+with_GO_iea	GO:0099558	maintenance of synapse structure	bp	bp,mf	38,16
+with_GO_iea	GO:0099562	maintenance of postsynaptic density structure	bp	bp,mf	10,7
+with_GO_iea	GO:0099565	chemical synaptic transmission, postsynaptic	bp	bp,mf	84,64
+with_GO_iea	GO:0099566	regulation of postsynaptic cytosolic calcium ion concentration	bp	bp,mf	8,5
+with_GO_iea	GO:0099587	inorganic ion import across plasma membrane	bp	bp,mf	124,1
+with_GO_iea	GO:0099622	cardiac muscle cell membrane repolarization	bp	bp,mf	23,15
+with_GO_iea	GO:0099625	ventricular cardiac muscle cell membrane repolarization	bp	bp,mf	13,12
+with_GO_iea	GO:0104004	cellular response to environmental stimulus	bp	bp,mf	312,2
+with_GO_iea	GO:0106004	tRNA (guanine-N7)-methylation	bp	bp,mf	3,2
+with_GO_iea	GO:0106005	RNA 5'-cap (guanine-N7)-methylation	bp	bp,mf	4,2
+with_GO_iea	GO:0106074	aminoacyl-tRNA metabolism involved in translational fidelity	bp	bp,mf	13,13
+with_GO_iea	GO:0110095	cellular detoxification of aldehyde	bp	bp,mf	14,2
+with_GO_iea	GO:0110096	cellular response to aldehyde	bp	bp,mf	27,2
+with_GO_iea	GO:0120009	intermembrane lipid transfer	bp	bp,mf	52,85
+with_GO_iea	GO:0120036	plasma membrane bounded cell projection organization	bp	bp,mf	1017,13
+with_GO_iea	GO:0120039	plasma membrane bounded cell projection morphogenesis	bp	bp,mf	383,13
+with_GO_iea	GO:0120254	olefinic compound metabolic process	bp	bp,mf	150,28
+with_GO_iea	GO:0140041	cellular detoxification of methylglyoxal	bp	bp,mf	4,2
+with_GO_iea	GO:0140053	mitochondrial gene expression	bp	bp,mf	156,4
+with_GO_iea	GO:0140331	aminophospholipid translocation	bp	bp,mf	11,11
+with_GO_iea	GO:0140546	defense response to symbiont	bp	bp,mf	741,25
+with_GO_iea	GO:0140865	interleukin-22-mediated signaling pathway	bp	bp,mf	3,3
+with_GO_iea	GO:0140888	interferon-mediated signaling pathway	bp	bp,mf	88,25
+with_GO_iea	GO:0140924	L-kynurenine transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:0141091	transforming growth factor beta receptor superfamily signaling pathway	bp	bp,mf	150,13
+with_GO_iea	GO:0141124	intracellular signaling cassette	bp	bp,mf	751,101
+with_GO_iea	GO:0141187	nucleic acid biosynthetic process	bp	bp,mf	4713,195
+with_GO_iea	GO:0141193	nuclear receptor-mediated signaling pathway	bp	bp,mf	100,27
+with_GO_iea	GO:0160108	animal gross anatomical part developmental process	bp	bp,mf	3534,15
+with_GO_iea	GO:0160307	protein biosynthetic process	bp	bp,mf	1616,1288
+with_GO_iea	GO:0170038	proteinogenic amino acid biosynthetic process	bp	bp,mf	47,3
+with_GO_iea	GO:0170039	proteinogenic amino acid metabolic process	bp	bp,mf	155,3
+with_GO_iea	GO:0170041	non-proteinogenic amino acid metabolic process	bp	bp,mf	43,1
+with_GO_iea	GO:1900749	(R)-carnitine transport	bp	bp,mf	3,3
+with_GO_iea	GO:1901135	carbohydrate derivative metabolic process	bp	bp,mf	891,70
+with_GO_iea	GO:1901136	carbohydrate derivative catabolic process	bp	bp,mf	206,7
+with_GO_iea	GO:1901137	carbohydrate derivative biosynthetic process	bp	bp,mf	566,48
+with_GO_iea	GO:1901264	carbohydrate derivative transport	bp	bp,mf	90,64
+with_GO_iea	GO:1901292	nucleoside phosphate catabolic process	bp	bp,mf	134,7
+with_GO_iea	GO:1901293	nucleoside phosphate biosynthetic process	bp	bp,mf	300,39
+with_GO_iea	GO:1901337	thioester transport	bp	bp,mf	3,3
+with_GO_iea	GO:1901374	acetate ester transport	bp	bp,mf	5,4
+with_GO_iea	GO:1901475	pyruvate transmembrane transport	bp	bp,mf	8,7
+with_GO_iea	GO:1901523	icosanoid catabolic process	bp	bp,mf	11,4
+with_GO_iea	GO:1901568	fatty acid derivative metabolic process	bp	bp,mf	85,4
+with_GO_iea	GO:1901569	fatty acid derivative catabolic process	bp	bp,mf	21,4
+with_GO_iea	GO:1901642	nucleoside transmembrane transport	bp	bp,mf	8,10
+with_GO_iea	GO:1901652	response to peptide	bp	bp,mf	862,210
+with_GO_iea	GO:1901654	response to ketone	bp	bp,mf	200,2
+with_GO_iea	GO:1901655	cellular response to ketone	bp	bp,mf	97,2
+with_GO_iea	GO:1901656	glycoside transport	bp	bp,mf	5,4
+with_GO_iea	GO:1901661	quinone metabolic process	bp	bp,mf	22,5
+with_GO_iea	GO:1901663	quinone biosynthetic process	bp	bp,mf	18,5
+with_GO_iea	GO:1901678	iron coordination entity transport	bp	bp,mf	11,9
+with_GO_iea	GO:1901679	nucleotide transmembrane transport	bp	bp,mf	29,32
+with_GO_iea	GO:1901698	response to nitrogen compound	bp	bp,mf	862,43
+with_GO_iea	GO:1901699	cellular response to nitrogen compound	bp	bp,mf	601,43
+with_GO_iea	GO:1901700	response to oxygen-containing compound	bp	bp,mf	1498,58
+with_GO_iea	GO:1901701	cellular response to oxygen-containing compound	bp	bp,mf	1071,58
+with_GO_iea	GO:1901755	vitamin D3 biosynthetic process	bp	bp,mf	5,5
+with_GO_iea	GO:1901873	regulation of post-translational protein modification	bp	bp,mf	220,12
+with_GO_iea	GO:1901875	positive regulation of post-translational protein modification	bp	bp,mf	120,12
+with_GO_iea	GO:1901962	S-adenosyl-L-methionine transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:1902001	fatty acid transmembrane transport	bp	bp,mf	14,1
+with_GO_iea	GO:1902022	L-lysine transport	bp	bp,mf	11,11
+with_GO_iea	GO:1902025	nitrate import	bp	bp,mf	3,1
+with_GO_iea	GO:1902047	polyamine transmembrane transport	bp	bp,mf	10,11
+with_GO_iea	GO:1902223	erythrose 4-phosphate/phosphoenolpyruvate family amino acid biosynthetic process	bp	bp,mf	2,2
+with_GO_iea	GO:1902270	(R)-carnitine transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:1902356	oxaloacetate(2-) transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:1902358	sulfate transmembrane transport	bp	bp,mf	16,15
+with_GO_iea	GO:1902389	ceramide 1-phosphate transport	bp	bp,mf	7,7
+with_GO_iea	GO:1902475	L-alpha-amino acid transmembrane transport	bp	bp,mf	64,66
+with_GO_iea	GO:1902476	chloride transmembrane transport	bp	bp,mf	138,139
+with_GO_iea	GO:1902559	3'-phospho-5'-adenylyl sulfate transmembrane transport	bp	bp,mf	2,2
+with_GO_iea	GO:1902600	proton transmembrane transport	bp	bp,mf	200,208
+with_GO_iea	GO:1902601	silver ion transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:1902603	carnitine transmembrane transport	bp	bp,mf	8,7
+with_GO_iea	GO:1902616	O-acyl-L-carnitine transmembrane transport	bp	bp,mf	2,1
+with_GO_iea	GO:1902679	negative regulation of RNA biosynthetic process	bp	bp,mf	1483,551
+with_GO_iea	GO:1902680	positive regulation of RNA biosynthetic process	bp	bp,mf	1763,782
+with_GO_iea	GO:1903189	glyoxal metabolic process	bp	bp,mf	1,1
+with_GO_iea	GO:1903190	glyoxal catabolic process	bp	bp,mf	1,1
+with_GO_iea	GO:1903311	regulation of mRNA metabolic process	bp	bp,mf	477,2
+with_GO_iea	GO:1903313	positive regulation of mRNA metabolic process	bp	bp,mf	243,2
+with_GO_iea	GO:1903320	regulation of protein modification by small protein conjugation or removal	bp	bp,mf	215,12
+with_GO_iea	GO:1903322	positive regulation of protein modification by small protein conjugation or removal	bp	bp,mf	119,12
+with_GO_iea	GO:1903350	response to dopamine	bp	bp,mf	48,15
+with_GO_iea	GO:1903351	cellular response to dopamine	bp	bp,mf	48,15
+with_GO_iea	GO:1903352	L-ornithine transmembrane transport	bp	bp,mf	6,5
+with_GO_iea	GO:1903401	L-lysine transmembrane transport	bp	bp,mf	11,11
+with_GO_iea	GO:1903424	fluoride transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:1903522	regulation of blood circulation	bp	bp,mf	261,21
+with_GO_iea	GO:1903710	spermine transmembrane transport	bp	bp,mf	2,1
+with_GO_iea	GO:1903711	spermidine transmembrane transport	bp	bp,mf	5,5
+with_GO_iea	GO:1903712	L-cysteine transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:1903716	guanine transmembrane transport	bp	bp,mf	4,4
+with_GO_iea	GO:1903785	L-valine transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:1903790	guanine nucleotide transmembrane transport	bp	bp,mf	11,7
+with_GO_iea	GO:1903791	uracil transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:1903826	L-arginine transmembrane transport	bp	bp,mf	17,16
+with_GO_iea	GO:1903830	magnesium ion transmembrane transport	bp	bp,mf	20,20
+with_GO_iea	GO:1903963	arachidonate transport	bp	bp,mf	23,1
+with_GO_iea	GO:1904082	pyrimidine nucleobase transmembrane transport	bp	bp,mf	3,3
+with_GO_iea	GO:1904385	cellular response to angiotensin	bp	bp,mf	31,4
+with_GO_iea	GO:1904666	regulation of ubiquitin protein ligase activity	bp	bp,mf	10,12
+with_GO_iea	GO:1904668	positive regulation of ubiquitin protein ligase activity	bp	bp,mf	5,12
+with_GO_iea	GO:1904823	purine nucleobase transmembrane transport	bp	bp,mf	8,10
+with_GO_iea	GO:1904892	regulation of receptor signaling pathway via STAT	bp	bp,mf	111,3
+with_GO_iea	GO:1905037	autophagosome organization	bp	bp,mf	85,4
+with_GO_iea	GO:1905039	carboxylic acid transmembrane transport	bp	bp,mf	138,220
+with_GO_iea	GO:1905144	response to acetylcholine	bp	bp,mf	53,5
+with_GO_iea	GO:1905145	cellular response to acetylcholine	bp	bp,mf	49,5
+with_GO_iea	GO:1990089	response to nerve growth factor	bp	bp,mf	50,1
+with_GO_iea	GO:1990090	cellular response to nerve growth factor stimulus	bp	bp,mf	47,1
+with_GO_iea	GO:1990262	anti-Mullerian hormone receptor signaling pathway	bp	bp,mf	5,1
+with_GO_iea	GO:1990569	UDP-N-acetylglucosamine transmembrane transport	bp	bp,mf	6,6
+with_GO_iea	GO:1990570	GDP-mannose transmembrane transport	bp	bp,mf	1,1
+with_GO_iea	GO:1990709	presynaptic active zone organization	bp	bp,mf	9,7
+with_GO_iea	GO:1990748	cellular detoxification	bp	bp,mf	120,80
+with_GO_iea	GO:1990776	response to angiotensin	bp	bp,mf	40,4
+with_GO_iea	GO:1990806	ligand-gated ion channel signaling pathway	bp	bp,mf	59,40
+with_GO_iea	GO:1990822	basic amino acid transmembrane transport	bp	bp,mf	21,22
+with_GO_iea	GO:1990868	response to chemokine	bp	bp,mf	96,36
+with_GO_iea	GO:1990869	cellular response to chemokine	bp	bp,mf	96,36
+with_GO_iea	GO:2001141	regulation of RNA biosynthetic process	bp	bp,mf	3745,2158
+with_GO_iea	GO:2001142	nicotinate transport	bp	bp,mf	2,2
+with_GO_iea	GO:7770058	mitochondrial protein import pathway	bp	bp,mf	48,2

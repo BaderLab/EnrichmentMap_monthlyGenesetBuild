@@ -1,0 +1,3 @@
+https://release.geneontology.org/2026-08-05/annotations/gaf/HUMAN-uniprot.gaf.gz
+https://release.geneontology.org/2026-08-05/ontology/go.obo
+https://release.geneontology.org/2026-08-05/ontology/go-basic.obo

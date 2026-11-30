@@ -1,0 +1,7 @@
+iea	branch_file	terms_go_obo	terms_go_basic	only_go_obo	only_go_basic	only_go_obo_own_branch	shared_terms	shared_identical_membership	shared_changed_membership
+no_GO_iea	bp	12877	12877	0	0	0	12877	12877	0
+no_GO_iea	mf	6309	4998	1311	0	0	4998	4998	0
+no_GO_iea	cc	1996	1996	0	0	0	1996	1996	0
+with_GO_iea	bp	13626	13626	0	0	0	13626	13626	0
+with_GO_iea	mf	6500	5177	1323	0	0	5177	5177	0
+with_GO_iea	cc	2098	2098	0	0	0	2098	2098	0

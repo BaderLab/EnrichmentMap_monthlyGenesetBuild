@@ -1,0 +1,6 @@
+BEFORE	6651 genes	cellular response to stimulus%GObp%GO:0051716	cellular response to stimulus	P28566	P28562	Q9H4M3	A6NDB9	Q8WXC6	P15248 ... (+6645 more)
+BEFORE	2113 genes	cellular response to stimulus%GOmf%GO:0051716	cellular response to stimulus	P04114	Q06141	P28566	Q9BPV8	P15248	P49019 ... (+2107 more)
+AFTER	6651 genes	cellular response to stimulus%GObp%GO:0051716	cellular response to stimulus	P28566	P28562	Q9H4M3	A6NDB9	Q8WXC6	P15248 ... (+6645 more)
+BEFORE	2 genes	lipoate metabolic process%GObp%GO:0009106	lipoate metabolic process	O43766	A6NK58
+BEFORE	1 genes	lipoate metabolic process%GOmf%GO:0009106	lipoate metabolic process	O43766
+AFTER	2 genes	lipoate metabolic process%GObp%GO:0009106	lipoate metabolic process	O43766	A6NK58
