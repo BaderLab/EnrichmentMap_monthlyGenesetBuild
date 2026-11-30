@@ -63,8 +63,14 @@ if [ -n "${GO_CACHED_GAF:-}" ]; then MODE=cached; fi
 	echo "functions_sha256=$(sha256sum "${FUNCS}" | cut -d' ' -f1)"
 	echo "go_block_sha256=$(sha256sum "${GOBLOCK}" | cut -d' ' -f1)"
 	echo "jar_sha256=$(sha256sum "${TOOLDIR}/GenesetTools.jar" | cut -d' ' -f1)"
-	echo "git_commit=$(git -c safe.directory="*" -C "${TOOLDIR}" rev-parse HEAD 2>/dev/null || echo unknown)"
-	echo "git_dirty=$(git -c safe.directory="*" -C "${TOOLDIR}" status --porcelain 2>/dev/null | grep -v '^??' | wc -l)"
+	# the image's git (Ubuntu 20.04) rejects a repo owned by another user, so read .git directly
+	head_ref=$(cat "${TOOLDIR}/../.git/HEAD" 2>/dev/null)
+	case "$head_ref" in
+		ref:*) ref=${head_ref#ref: }
+		       commit=$(cat "${TOOLDIR}/../.git/${ref}" 2>/dev/null || grep " ${ref}\$" "${TOOLDIR}/../.git/packed-refs" | cut -d' ' -f1) ;;
+		*) commit=$head_ref ;;
+	esac
+	echo "git_commit=${commit:-unknown}"
 	java -version 2>&1 | head -1 | sed 's/^/java=/'
 } > "${OUT}/run_info.txt"
 

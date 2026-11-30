@@ -110,6 +110,24 @@ def ensembl_files(uniprot_tsv, entrez_tsv):
     return acc
 
 
+def uniprot_file(dat, ns):
+    """UniProt's own per-organism idmapping.dat (cached real data, same release as the REST service).
+    uniprot input: accession -> GeneID rows. symbol input: primary Gene_Name -> accessions -> GeneID,
+    i.e. the REST route the legacy tool takes (Gene_Name -> UniProtKB, taxId 9606 -> GeneID)."""
+    acc_gene, name_acc = defaultdict(set), defaultdict(set)
+    with gzip.open(dat, "rt") as fh:
+        for line in fh:
+            acc, kind, val = line.rstrip("\n").split("\t")
+            acc = acc.split("-")[0]
+            if kind == "GeneID":
+                acc_gene[acc].add(val)
+            elif kind == "Gene_Name" and ns == "symbol":
+                name_acc[val].add(acc)
+    if ns == "uniprot":
+        return acc_gene
+    return {n: set().union(*(acc_gene.get(a, set()) for a in accs)) for n, accs in name_acc.items()}
+
+
 # ------------------------------------------------------------------ HGNC classification + truth
 def split(v):
     return [x for x in v.split("|") if x]
@@ -200,6 +218,9 @@ def evaluate(a):
         man = json.loads(Path(a.translate.replace(".mapping.tsv", ".manifest.json")).read_text())
         versions["branch_translate"] = (f"translate.py {a.branch_commit}, UniProt {man.get('uniprot_release')}, "
                                         f"HGNC {a.hgnc_date}")
+    if a.uniprot_dat:
+        methods["uniprot_file"] = uniprot_file(a.uniprot_dat, ns)
+        versions["uniprot_file"] = f"UniProt {a.uniprot_dat_release} HUMAN_9606_idmapping.dat (cached file)"
     code = {"uniprot": "S", "symbol": "H"}[ns]
     m, err = bridgedb(ids, code, Path(a.cache) / f"bridgedb_{a.source}.json")
     methods["bridgedb"] = m
@@ -212,7 +233,8 @@ def evaluate(a):
         unsupported.add("ensembl116")
     versions["ensembl116"] = "Ensembl 116 uniprot.tsv + entrez.tsv files"
 
-    uniprot_based = [k for k in ("legacy_master", "legacy_branch", "branch_translate") if k in methods]
+    uniprot_based = [k for k in ("legacy_master", "legacy_branch", "branch_translate", "uniprot_file")
+                     if k in methods]
     rows = []
     for i in ids:
         cls, truth, refsym = classify(i, ns, ref)
@@ -370,6 +392,8 @@ def main():
     e.add_argument("--master-commit", default="")
     e.add_argument("--branch-commit", default="")
     e.add_argument("--uniprot-release", default="")
+    e.add_argument("--uniprot-dat", help="UniProt HUMAN_9606_idmapping.dat.gz (cached-data comparator)")
+    e.add_argument("--uniprot-dat-release", default="")
     e.add_argument("--hgnc", required=True)
     e.add_argument("--hgnc-date", default="")
     e.add_argument("--withdrawn", required=True)

@@ -23,7 +23,7 @@ BRANCH_SHA=$(git -C "$BRANCH_REPO" rev-parse --short HEAD)
 MASTER_SHA=$(git -C "$MASTER_REPO" rev-parse --short HEAD)
 GO_SRC=$(ls -d "$GO_RUN"/*/SRC/GO)
 
-pipe() { docker run --rm -v "$BRANCH_REPO":/code -v "$OUT":/out -v "$GO_SRC":/gosrc:ro \
+pipe() { docker run --rm --user "$(id -u):$(id -g)" -v "$BRANCH_REPO":/code -v "$OUT":/out -v "$GO_SRC":/gosrc:ro \
              -w /code/pipeline/scripts "$PIPE_IMAGE" "$@"; }
 java_translate() {  # repo dir, probe file, oldID
 	local repo=$1 probe=$2 old=$3 dir
@@ -73,6 +73,7 @@ HGNC_DATE=$(python3 -c "import json;print(json.load(open('$BRANCH_REPO/pipeline/
 common=(--hgnc ../raw/reference/hgnc_complete_set.txt --withdrawn ../raw/reference/withdrawn.txt
 	--hgnc-date "$HGNC_DATE" --ens-uniprot ../raw/reference/ensembl_human_uniprot.tsv.gz
 	--ens-entrez ../raw/reference/ensembl_human_entrez.tsv.gz --cache /out/cache --outdir /out/results
+	--uniprot-dat ../raw/reference/uniprot_2026_04_HUMAN_9606_idmapping.dat.gz --uniprot-dat-release 2026_04
 	--master-commit "$MASTER_SHA" --branch-commit "$BRANCH_SHA" --uniprot-release "$UNIPROT_RELEASE")
 echo "== evaluate"
 pipe python mapping_eval.py evaluate --source GO_2026-11-30 --input-ns uniprot \

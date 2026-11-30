@@ -9,6 +9,7 @@ Writes:
   issue22_duplicates.tsv   every duplicated GO ID: branches it appears in, gene counts per copy
   issue22_membership.tsv   terms built with BOTH ontologies in the same branch file: identical or not
   gaf_obo_mismatch.tsv     GO IDs annotated in the GAF but absent from / obsolete in the ontology
+  terms_lost_with_go_basic.tsv  terms that are only in another branch's file (they leave GOALL with go-basic)
 """
 import argparse
 import csv
@@ -40,7 +41,7 @@ def main():
     terms = parse_obo(a.obo)
     ns_of = {t: NS_BRANCH.get(v["namespace"], "other") for t, v in terms.items()}
 
-    summary, dups, memb = [], [], []
+    summary, dups, memb, lost = [], [], [], []
     for iea in ("no_GO_iea", "with_GO_iea"):
         built = {}
         for label, d in (("go.obo", a.obo_dir), ("go-basic.obo", a.basic_dir)):
@@ -68,6 +69,15 @@ def main():
                     dups.append({"iea": iea, "go_id": t, "name": terms.get(t, {}).get("name", ""),
                                  "namespace": ns_of.get(t, "not_in_obo"), "in_files": ",".join(bs),
                                  "genes_per_copy": ",".join(str(len(built[label][b][t])) for b in bs)})
+        # terms that leave GOALL entirely with go-basic: foreign-branch terms in a file whose own
+        # branch file does not have them (their genes only arrive through a cross-branch link)
+        ob = built["go.obo"]
+        for b in BRANCHES:
+            for t in sorted(ob[b]):
+                own = ns_of.get(t)
+                if own in BRANCHES and own != b and t not in ob[own]:
+                    lost.append({"iea": iea, "go_id": t, "name": terms[t]["name"], "namespace": own,
+                                 "only_in_file": b, "genes": len(ob[b][t])})
         for b in BRANCHES:
             o, s = built["go.obo"][b], built["go-basic.obo"][b]
             shared = set(o) & set(s)
@@ -102,10 +112,12 @@ def main():
     write("issue22_duplicates.tsv", dups)
     write("issue22_membership.tsv", memb)
     write("gaf_obo_mismatch.tsv", mism)
+    write("terms_lost_with_go_basic.tsv", lost)
     for r in summary:
         print(r)
     for r in memb:
         print(r)
+    print("terms lost with go-basic:", {i: sum(1 for x in lost if x["iea"] == i) for i in ("no_GO_iea", "with_GO_iea")})
     print(f"GAF GO IDs absent/obsolete in ontology: {len(mism)} "
           f"({sum(m['annotations'] for m in mism)} annotation lines)")
 
