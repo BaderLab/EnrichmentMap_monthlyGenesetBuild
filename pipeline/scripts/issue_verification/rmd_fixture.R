@@ -21,8 +21,9 @@ note <- function(k, v) res[[k]] <<- paste(v, collapse = " | ")
 # ---- the fake site, built by the harness test's own code ----
 work <- file.path(out, "sitework"); dir.create(work, showWarnings = FALSE)
 h <- readLines(harness)
-a <- grep('^site <- file.path(work, "site")', h, fixed = FALSE)[1]
-b <- grep("^free_port <- function", h)[1] - 1
+a <- which(startsWith(h, 'site <- file.path(work, "site")'))[1]
+b <- which(startsWith(h, "free_port <- function"))[1] - 1
+if (is.na(a) || is.na(b)) stop("could not find the fake-site block in ", harness)
 eval(parse(text = h[a:b]))
 srv <- file.path(out, "srv"); dir.create(srv, showWarnings = FALSE)
 file.symlink(site, file.path(srv, "EM_Genesets"))
