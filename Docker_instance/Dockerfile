@@ -84,6 +84,8 @@ RUN cpanm CPAN::Meta \
  
 #set up to run the docker entry script on start up - compile the jar 
 COPY docker-entrypoint.sh /usr/local/bin/
+# git checkouts do not always keep the executable bit; without it the container cannot start
+RUN chmod 755 /usr/local/bin/docker-entrypoint.sh
 RUN ln -s usr/local/bin/docker-entrypoint.sh / # backwards compat
 ENTRYPOINT ["docker-entrypoint.sh"]
 
