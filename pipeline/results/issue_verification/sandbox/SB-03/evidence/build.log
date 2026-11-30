@@ -1,0 +1,31 @@
+humancyc/biopax-level3.owl
+[Downloading current Path Bank data]
+[Downloading current WikiPathways data]
+[Downloading current Pathways Figures DB data]
+[Downloading current Panther Pathway data]
+[Downloading current Reactome data]
+Archive:  biopax.zip
+ extracting: Homo_sapiens.owl        
+[Downloading current Human Phenotype data]
+[Downloading current Phenotype OBO file]
+Archive:  drugbank.xml.zip
+ extracting: full database.xml       
+[Downloading current Go Human EBI data]
+[Downloading current GO OBO file]
+cat: '*UniProt_summary.log': No such file or directory
+[Downloading current WikiPathways data]
+[Downloading current Pathways Figures DB data]
+[Downloading current Go Mouse MGI  data]
+cat: temp.log: No such file or directory
+Archive:  biopax.zip
+ extracting: Rattus_norvegicus.owl   
+[Downloading current WikiPathways data]
+[Downloading current Go Rat  data]
+[Downloading current GO OBO file]
+cat: temp.log: No such file or directory
+[Processing Woodchuck   data]
+[Converting Woodchuck data]
+cat: temp.log: No such file or directory
+cat: temp.log: No such file or directory
+[Finished Woodchuck  data]
+[data build complete]

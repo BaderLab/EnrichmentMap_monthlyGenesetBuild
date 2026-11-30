@@ -1,0 +1,5 @@
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	I 	https://brg-files.ai.sri.com/subscription/dist/flatfiles-52983746/tier1-tier2-biopax.tar.gz	-	FAKEUSER:FAKEPASS
+GET	LSfs 	https://brg-files.ai.sri.com/subscription/dist/flatfiles-52983746/tier1-tier2-biopax.tar.gz	/tmp/out/human.tar.gz	FAKEUSER:FAKEPASS
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://go.drugbank.com/releases/latest/downloads/all-full-database	drugbank.xml.zip	FAKEUSER:FAKEPASS

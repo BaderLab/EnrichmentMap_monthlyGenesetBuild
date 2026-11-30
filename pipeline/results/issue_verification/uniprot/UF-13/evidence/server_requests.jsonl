@@ -1,0 +1,8 @@
+{"req": "run", "from": "Gene_Name", "to": "UniProtKB", "taxId": null, "n_ids": 3, "ids": ["BRCA1", "TP53", "EGFR"], "t": 1796051898.5331292}
+{"req": "status", "job": "job1", "check": 1, "t": 1796051898.6715467}
+{"req": "status", "job": "job1", "check": 2, "t": 1796051903.6804624}
+{"req": "results", "job": "job1", "cursor": 0, "known_job": true, "t": 1796051903.684217}
+{"req": "run", "from": "UniProtKB_AC-ID", "to": "UniProtKB", "taxId": null, "n_ids": 3, "ids": ["MAPPED_BRCA1", "MAPPED_EGFR", "MAPPED_TP53"], "t": 1796051903.7294323}
+{"req": "status", "job": "job2", "check": 1, "t": 1796051903.7715514}
+{"req": "status", "job": "job2", "check": 2, "t": 1796051908.8142948}
+{"req": "results", "job": "job2", "cursor": 0, "known_job": true, "t": 1796051908.8178098}

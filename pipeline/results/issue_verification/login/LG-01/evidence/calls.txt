@@ -1,0 +1,2 @@
+download_biocyc_data exit=0
+download_drugbank_data exit=22

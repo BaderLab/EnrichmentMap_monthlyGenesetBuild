@@ -1,0 +1,1 @@
+java -Djavax.net.ssl.trustStore=/tmp/ts.jks -Djavax.net.ssl.trustStorePassword=changeit -Xmx2G -cp /tmp/classes:/code/GeneSetTools/lib/* GenesetTools translate --gmt does_not_exist.gmt --organism 9606 --oldID UniProt --newID symbol 

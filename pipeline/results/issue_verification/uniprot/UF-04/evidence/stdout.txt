@@ -1,0 +1,13 @@
+Loading GMT File...
+cytoscape.CytoscapeInit[INFO]: CytoscapeInit static initialization
+cytoscape.CytoscapeInit[INFO]: Parent_Dir: /root/.cytoscape created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/cytoscape.props created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/vizmap.props created.
+converting 2000 ids in total
+200
+{"jobId": "job1"}
+job1
+200
+{"jobId": "job2"}
+job2
+ There are 0 that are still not found

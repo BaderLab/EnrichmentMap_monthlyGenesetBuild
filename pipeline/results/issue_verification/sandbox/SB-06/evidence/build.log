@@ -1,0 +1,55 @@
+humancyc/biopax-level3.owl
+[Downloading current Path Bank data]
+[Downloading current WikiPathways data]
+ERROR: could not find a WikiPathways file for Homo_sapiens on the download page - WikiPathways not downloaded
+cat: '*.gmt': No such file or directory
+cp: 'temp.gmt' and 'temp.gmt' are the same file
+[Downloading current Pathways Figures DB data]
+ERROR: no gmt made from NCI-Nature_Curated.bp3.owl (see biopax_process.err)
+ERROR: translating *.gmt from UniProt to symbol failed (see translate_process.err)
+ERROR: translating *.gmt from UniProt to entrezgene failed (see translate_process.err)
+ERROR: translating *.gmt from UniProt to ensembl failed (see translate_process.err)
+[Downloading current Panther Pathway data]
+curl: (22) The requested URL returned error: 404
+ERROR: Panther download failed (https://data.pantherdb.org/ftp/pathway/current_release//BioPAX.tar.gz)
+tar (child): BioPAX.tar.gz: Cannot open: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+ERROR: no gmt made from *.owl (see biopax_process.err)
+grep: *.gmt: No such file or directory
+mv: 'temp_file.gmt' and 'temp_file.gmt' are the same file
+[Downloading current Reactome data]
+Archive:  biopax.zip
+ extracting: Homo_sapiens.owl        
+[Downloading current Human Phenotype data]
+[Downloading current Phenotype OBO file]
+Archive:  drugbank.xml.zip
+ extracting: full database.xml       
+ERROR: translating July2011_Human_KEGG_symbol.gmt from symbol to UniProt failed (see translate_process.err)
+ERROR: translating July2011_Human_KEGG_symbol.gmt from symbol to entrezgene failed (see translate_process.err)
+ERROR: translating July2011_Human_KEGG_symbol.gmt from symbol to ensembl failed (see translate_process.err)
+[Downloading current Go Human EBI data]
+[Downloading current GO OBO file]
+cat: '*UniProt_summary.log': No such file or directory
+[Downloading current WikiPathways data]
+[Downloading current Pathways Figures DB data]
+[Downloading current Go Mouse MGI  data]
+cp: cannot stat '/sb/tool/November_30_2026/Human/entrezgene/Pathways/*NCI*.gmt': No such file or directory
+cat: temp.log: No such file or directory
+Archive:  biopax.zip
+ extracting: Rattus_norvegicus.owl   
+[Downloading current WikiPathways data]
+[Downloading current Go Rat  data]
+[Downloading current GO OBO file]
+cp: cannot stat '/sb/tool/November_30_2026/Human/entrezgene/Pathways/*NCI*.gmt': No such file or directory
+cat: temp.log: No such file or directory
+[Processing Woodchuck   data]
+cp: cannot stat '/sb/tool/November_30_2026/Human/entrezgene/Pathways/*NCI*.gmt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/Human/entrezgene/Pathways/*Wiki*.gmt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/WikiPathways.txt': No such file or directory
+[Converting Woodchuck data]
+cat: temp.log: No such file or directory
+cat: temp.log: No such file or directory
+[Finished Woodchuck  data]
+[data build complete]

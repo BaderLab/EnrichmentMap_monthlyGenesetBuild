@@ -1,0 +1,1 @@
+java -Djavax.net.ssl.trustStore=/tmp/ts.jks -Djavax.net.ssl.trustStorePassword=changeit -Xmx2G -cp /tmp/classes:/code/GeneSetTools/lib/* GenesetTools convertGeneSets --gmt does_not_exist.gmt --homology /dev/null --newtaxid 10090 --outfile out.gmt 

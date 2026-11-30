@@ -1,0 +1,13 @@
+Available operations:
+translate : fileIn fileOut species currentID newID		takes gmt file and translates all of it ids to new id
+translate_synergizer : fileIn fileOut species currentID newID		takes gmt file and translates all of it ids to new id
+compare : GMTfile GCTfile2 outputFile Diretory			compares gmt file to given gct (expression file) to generate stats relating to how many genesets each gene is found in
+createGo : Species Branch File
+createHPO : Annot OBO outFile
+toGSEA : owl_filename outfile id speciescheck			 convert biopax file to gmt file
+bulk : owldir outdir id speciescheck			 converts all biopax files in a directory to gmt files
+compare2gmt : gmt1 gmt2 outfile dir cmd 			 compares the contents or counts of two gmt files
+ecoliinteraction : gmt1 outfile dir  			 creates ecoli interaction gmt
+convertGeneSets : gmt homolog newtaxid outputfile 			 converts gmt file from one species to antoher
+calculateOverlaps : gmt directory outputfile 			 computes all overlaps for the entire gmt file
+help : 						prints this screen and exits

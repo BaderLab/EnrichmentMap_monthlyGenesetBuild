@@ -1,0 +1,15 @@
+case	partial
+r_version	R version 4.4.2 (2024-10-31)
+site_block_lines	60-148 of test_geneset_tracking.R
+render_seconds	7
+render_error	none
+warnings	none
+blank_png_bytes	444
+figures	GO_geneset_stats.png=19243 | Other_geneset_stats.png=20816 | Overall_geneset_stats.png=26466 | Pathway_geneset_stats.png=19388 | Disease_identifier_stats.png=26337 | Drugbank_identifier_stats.png=29248 | GO_identifier_stats.png=17702 | Mir_identifier_stats.png=26071 | Pathway_identifier_stats.png=21014 | Pathway_nopanther_identifier_stats.png=21014
+in_report:Overall_geneset_stats.png	TRUE
+in_report:Pathway_identifier_stats.png	TRUE
+in_report:Drugbank_identifier_stats.png	TRUE
+in_report:Mir_identifier_stats.png	TRUE
+in_report:Disease_identifier_stats.png	TRUE
+downloaded_logs	Build_summary_stats_symbol.log=702 | Human_DiseasePhenotypes_symbol_translation_summary.log=433 | Human_DrugBank_symbol_translation_summary.log=424 | Human_IOB_symbol_translation_summary.log=819 | Human_miRs_MSigdb_symbol_translation_summary.log=424 | Human_Reactome_symbol_translation_summary.log=427 | Human_WikiPathways_symbol_translation_summary.log=436
+ssl_verify_off_in_rmd	FALSE

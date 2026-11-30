@@ -1,0 +1,19 @@
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current PathBank data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current WikiPathways data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Pathways figures DB data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Panther Pathway data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Reactome data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Human Phenotypes data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Phenotypes OBO data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Go Human EBI data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Go OBO data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current WikiPathways data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Pathways figures DB data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Go Mouse MGI data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current WikiPathways data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Go Rat data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current Go Rat OBO"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Processing Woodchuck data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Converting Woodchuck data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Finished woodchuck data"}
+HEADERS=Content-type: plication/json	DATA={"text":"[data build complete"}

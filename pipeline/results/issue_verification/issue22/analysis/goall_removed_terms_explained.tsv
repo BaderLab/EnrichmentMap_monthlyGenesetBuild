@@ -1,0 +1,38 @@
+iea	go_id	name	namespace	genes_in_mf_file	bp_annotations_to_term_or_bp_descendants_nonIEA	bp_annotations_incl_IEA	incoming_cross_namespace_links
+no_GO_iea	GO:0009224	CMP biosynthetic process	biological_process	4	0	4	GO:0043771 cytidine kinase activity --part_of--> 
+no_GO_iea	GO:0015714	phosphoenolpyruvate transport	biological_process	1	0	1	
+no_GO_iea	GO:0015735	uronic acid transmembrane transport	biological_process	1	0	2	GO:0015133 uronic acid transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015736	hexuronate transmembrane transport	biological_process	1	0	2	GO:0015134 hexuronate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015738	glucuronate transmembrane transport	biological_process	1	0	2	GO:0015135 glucuronate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015761	mannose transmembrane transport	biological_process	1	0	2	GO:0015578 mannose transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015779	glucuronoside transport	biological_process	1	0	1	GO:0015164 glucuronoside transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015787	UDP-glucuronate transmembrane transport	biological_process	2	0	2	GO:0005461 UDP-glucuronate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015789	UDP-N-acetylgalactosamine transmembrane transport	biological_process	2	0	2	GO:0005463 UDP-N-acetylgalactosamine transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0015904	tetracycline transmembrane transport	biological_process	1	0	1	GO:0008493 tetracycline transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0018260	protein guanylylation	biological_process	2	0	0	GO:0044600 protein guanylyltransferase activity --part_of--> 
+no_GO_iea	GO:0018969	thiocyanate metabolic process	biological_process	1	0	3	GO:0036393 thiocyanate peroxidase activity --part_of--> 
+no_GO_iea	GO:0031989	bombesin receptor signaling pathway	biological_process	2	0	2	GO:0004946 bombesin receptor activity --part_of--> 
+no_GO_iea	GO:0035444	nickel cation transmembrane transport	biological_process	1	0	3	GO:0015099 nickel cation transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0035445	borate transmembrane transport	biological_process	1	0	1	GO:0080139 borate efflux transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0035600	tRNA methylthiolation	biological_process	2	0	2	GO:0035597 tRNA-2-methylthio-N(6)-dimethylallyladenosine(37) synthase activity --part_of--> ; GO:0035598 tRNA (N(6)-L-threonylcarbamoyladenosine(37)-C(2))-methylthiotransferase activity --part_of--> 
+no_GO_iea	GO:0038114	interleukin-21-mediated signaling pathway	biological_process	2	0	2	GO:0001532 interleukin-21 receptor activity --part_of--> 
+no_GO_iea	GO:0038169	somatostatin receptor signaling pathway	biological_process	5	0	6	
+no_GO_iea	GO:0038170	somatostatin signaling pathway	biological_process	5	0	6	GO:0004994 somatostatin receptor activity --part_of--> 
+no_GO_iea	GO:0038193	thromboxane A2 signaling pathway	biological_process	1	0	1	GO:0004961 thromboxane A2 receptor activity --part_of--> 
+no_GO_iea	GO:0042874	D-glucuronate transmembrane transport	biological_process	1	0	1	GO:0042880 D-glucuronate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0089722	phosphoenolpyruvate transmembrane transport	biological_process	1	0	1	GO:0089721 phosphoenolpyruvate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:0097359	UDP-glucosylation	biological_process	2	0	2	GO:0003980 UDP-glucose:glycoprotein glucosyltransferase activity --part_of--> 
+no_GO_iea	GO:0098756	response to interleukin-21	biological_process	2	0	2	
+no_GO_iea	GO:0098757	cellular response to interleukin-21	biological_process	2	0	2	
+no_GO_iea	GO:0098880	maintenance of postsynaptic specialization structure	biological_process	5	0	16	GO:0098879 structural constituent of postsynaptic specialization --part_of--> 
+no_GO_iea	GO:0099185	postsynaptic intermediate filament cytoskeleton organization	biological_process	3	0	3	GO:0099184 structural constituent of postsynaptic intermediate filament cytoskeleton --part_of--> 
+no_GO_iea	GO:0099505	regulation of presynaptic membrane potential	biological_process	17	0	31	GO:0099507 ligand-gated monoatomic ion channel activity involved in regulation of presynaptic membrane potential --part_of--> ; GO:0099508 voltage-gated monoatomic ion channel activity involved in regulation of presynaptic membrane potential --part_of--> 
+no_GO_iea	GO:0099562	maintenance of postsynaptic density structure	biological_process	5	0	10	GO:0098919 structural constituent of postsynaptic density --part_of--> 
+no_GO_iea	GO:0106005	RNA 5'-cap (guanine-N7)-methylation	biological_process	2	0	4	GO:0004482 mRNA 5'-cap (guanine-N7-)-methyltransferase activity --part_of--> 
+no_GO_iea	GO:0140865	interleukin-22-mediated signaling pathway	biological_process	3	0	3	GO:0042018 interleukin-22 receptor activity --part_of--> 
+no_GO_iea	GO:1902356	oxaloacetate(2-) transmembrane transport	biological_process	2	0	2	GO:0015131 oxaloacetate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:1902559	3'-phospho-5'-adenylyl sulfate transmembrane transport	biological_process	2	0	2	GO:0046964 3'-phosphoadenosine 5'-phosphosulfate transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:1902616	O-acyl-L-carnitine transmembrane transport	biological_process	1	0	3	GO:0015227 O-acyl-L-carnitine transmembrane transporter activity --part_of--> 
+no_GO_iea	GO:1903190	glyoxal catabolic process	biological_process	1	0	1	GO:1990422 glyoxalase (glycolic acid-forming) activity --part_of--> 
+no_GO_iea	GO:1903424	fluoride transmembrane transport	biological_process	1	0	1	GO:1903425 fluoride transmembrane transporter activity --part_of--> 
+with_GO_iea	GO:0018260	protein guanylylation	biological_process	2	0	0	GO:0044600 protein guanylyltransferase activity --part_of--> 
