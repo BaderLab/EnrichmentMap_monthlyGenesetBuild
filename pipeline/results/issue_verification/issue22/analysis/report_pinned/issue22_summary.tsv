@@ -1,0 +1,5 @@
+iea	ontology	goall_lines	goall_unique_ids	goall_duplicate_ids	duplicates_with_different_genes	bp_own_branch	bp_other_branch	bp_not_in_obo	mf_own_branch	mf_other_branch	mf_not_in_obo	cc_own_branch	cc_other_branch	cc_not_in_obo
+no_GO_iea	go.obo	21466	20184	1282	1210	13099	0	0	5040	1318	0	2009	0	0
+no_GO_iea	go-basic.obo	20148	20148	0	0	13099	0	0	5040	0	0	2009	0	0
+with_GO_iea	go.obo	22433	21103	1330	1171	13799	0	0	5193	1331	0	2110	0	0
+with_GO_iea	go-basic.obo	21102	21102	0	0	13799	0	0	5193	0	0	2110	0	0

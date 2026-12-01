@@ -1,0 +1,17 @@
+{
+  "probe": "GOprobe_UniProt.gmt",
+  "probe_sha256": "fc3d5aa6b7db315b8b9d1ae10551321e1b9458e14f24da925582add30f043a0f",
+  "unique_ids": 19682,
+  "gmts": {
+    "Human_GO_bp_no_GO_iea_UniProt.gmt": "cb7cc2e388e2441f042e5cfcd8762433fd234f35af29c3e9caee728cdeb2f086",
+    "Human_GO_mf_no_GO_iea_UniProt.gmt": "92faca1c5332965af13a9f8af004cffb4955d5131b9faf4cd9ca577a7bc40a87",
+    "Human_GO_cc_no_GO_iea_UniProt.gmt": "e63b3b60020b80c166e0c0c6aa86b46bca54cc74ac182e5fda8cdefe03661571"
+  },
+  "hgnc_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651",
+  "hgnc_date": "",
+  "versions": {
+    "uniprot_file": "UniProt 2026_04 HUMAN_9606_idmapping.dat (cached file)",
+    "bridgedb": "BridgeDb webservice, Ensembl 111 (build 2024-10-22)",
+    "ensembl116": "Ensembl 116 uniprot.tsv + entrez.tsv files"
+  }
+}

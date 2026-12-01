@@ -1,0 +1,2 @@
+HEADERS=Content-type: application/json	DATA={"text":"[Downloading current BioCyc data - for species human"}
+HEADERS=Content-type: application/json	DATA={"text":"[Downloading current DrugBank data"}

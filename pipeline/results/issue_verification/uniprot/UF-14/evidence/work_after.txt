@@ -1,0 +1,7 @@
+total 24
+drwxrwxr-x 2 1001 1001 4096 Nov 30 15:18 .
+drwxr-xr-x 1 root root 4096 Nov 30 15:18 ..
+-rw-r--r-- 1 root root   46 Nov 30 15:18 Human_test_symbol.gmt
+-rw-r--r-- 1 root root   99 Nov 30 15:18 Human_test_UniProt_detailed.log
+-rw-r--r-- 1 root root   89 Nov 30 15:18 Human_test_UniProt.gmt
+-rw-r--r-- 1 root root  398 Nov 30 15:18 Human_test_UniProt_summary.log

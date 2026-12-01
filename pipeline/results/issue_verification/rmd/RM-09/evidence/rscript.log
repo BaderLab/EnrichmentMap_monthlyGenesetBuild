@@ -1,0 +1,36 @@
+[1] TRUE
+[1] TRUE
+trying URL 'https://download.baderlab.org/EM_Genesets/October_01_2026/Human/Summary_GeneSet_Counts_entrezgene.txt'
+Content type 'text/plain' length 703 bytes
+==================================================
+downloaded 703 bytes
+
+trying URL 'https://download.baderlab.org/EM_Genesets/September_14_2026/Human/Summary_GeneSet_Counts_entrezgene.txt'
+Content type 'text/plain' length 715 bytes
+==================================================
+downloaded 715 bytes
+
+trying URL 'https://download.baderlab.org/EM_Genesets/March_02_2026/Human/Summary_GeneSet_Counts_entrezgene.txt'
+Content type 'text/plain' length 691 bytes
+==================================================
+downloaded 691 bytes
+
+
+Quitting from lines 557-584 [unnamed-chunk-11] (Geneset_tracking.Rmd)
+null device 
+          1 
+case	complete
+r_version	R version 4.4.2 (2024-10-31)
+site_block_lines	60-148 of test_geneset_tracking.R
+render_seconds	2.7
+render_error	'length = 3' in coercion to 'logical(1)'
+warnings	none
+blank_png_bytes	444
+figures	GO_geneset_stats.png=19243 | Other_geneset_stats.png=20816 | Overall_geneset_stats.png=26466 | Pathway_geneset_stats.png=19388
+in_report:Overall_geneset_stats.png	FALSE
+in_report:Pathway_identifier_stats.png	FALSE
+in_report:Drugbank_identifier_stats.png	FALSE
+in_report:Mir_identifier_stats.png	FALSE
+in_report:Disease_identifier_stats.png	FALSE
+downloaded_logs	none
+ssl_verify_off_in_rmd	TRUE

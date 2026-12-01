@@ -1,0 +1,1 @@
+Something is wrong with the uniprot web service: java.net.http.HttpTimeoutException: request timed out

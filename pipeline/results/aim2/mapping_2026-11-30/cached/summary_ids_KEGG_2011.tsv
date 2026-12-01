@@ -1,0 +1,4 @@
+source	method	method_version	unique_input_ids	supported	mapped	coverage_pct	mapped_multi	refused_ambiguous	ids_with_ground_truth	correct_pct_of_truth	wrong_or_guessed	reason_absent_from_method_reference	reason_renamed_symbol_not_resolved	reason_ambiguous_alias	reason_unsupported_namespace
+KEGG_2011	uniprot_file	UniProt 2026_04 HUMAN_9606_idmapping.dat (cached file)	5963	yes	5693	95.47	45	0	5941	95.09	6	41.0	222.0	7.0	
+KEGG_2011	bridgedb	BridgeDb webservice, Ensembl 111 (build 2024-10-22)	5963	yes	5639	94.57	48	0	5941	94.31	1	62.0	249.0	13.0	
+KEGG_2011	ensembl116	Ensembl 116 uniprot.tsv + entrez.tsv files	5963	no	0	0.0	0	0	0		0				5963.0

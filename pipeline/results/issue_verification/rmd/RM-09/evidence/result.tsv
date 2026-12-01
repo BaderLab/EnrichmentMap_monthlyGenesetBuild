@@ -1,0 +1,15 @@
+case	complete
+r_version	R version 4.4.2 (2024-10-31)
+site_block_lines	60-148 of test_geneset_tracking.R
+render_seconds	2.7
+render_error	'length = 3' in coercion to 'logical(1)'
+warnings	none
+blank_png_bytes	444
+figures	GO_geneset_stats.png=19243 | Other_geneset_stats.png=20816 | Overall_geneset_stats.png=26466 | Pathway_geneset_stats.png=19388
+in_report:Overall_geneset_stats.png	FALSE
+in_report:Pathway_identifier_stats.png	FALSE
+in_report:Drugbank_identifier_stats.png	FALSE
+in_report:Mir_identifier_stats.png	FALSE
+in_report:Disease_identifier_stats.png	FALSE
+downloaded_logs	none
+ssl_verify_off_in_rmd	TRUE

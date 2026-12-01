@@ -1,0 +1,94 @@
+humancyc/biopax-level3.owl
+[Downloading current Path Bank data]
+[Downloading current WikiPathways data]
+[Downloading current Pathways Figures DB data]
+sed: can't read NCI-Nature_Curated.bp3.owl_UniProt.gmt: No such file or directory
+[Downloading current Panther Pathway data]
+
+gzip: stdin: not in gzip format
+tar: Child returned status 1
+tar: Error is not recoverable: exiting now
+sed: can't read *.owl_UniProt.gmt: No such file or directory
+[Downloading current Reactome data]
+200Archive:  biopax.zip
+ extracting: Homo_sapiens.owl        
+[Downloading current Human Phenotype data]
+[Downloading current Phenotype OBO file]
+Archive:  drugbank.xml.zip
+ extracting: full database.xml       
+[Downloading current Go Human EBI data]
+[Downloading current GO OBO file]
+cat: '*UniProt_summary.log': No such file or directory
+[Downloading current WikiPathways data]
+[Downloading current Pathways Figures DB data]
+[Downloading current Go Mouse MGI  data]
+cp: cannot stat '/sb/tool/November_30_2026/version/NetPath.txt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/NCI_Nature.txt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/humancyc.txt': No such file or directory
+cat: ../Mouse_AllPathways_withPFOCRNovember_30_2026_symbol.gmt: No such file or directory
+cat: ../Mouse_AllPathways_noPFOCRNovember_30_2026_symbol.gmt: No such file or directory
+cat: ../Mouse_AllPathways_withPFOCRNovember_30_2026_ensembl.gmt: No such file or directory
+cat: ../Mouse_AllPathways_noPFOCRNovember_30_2026_ensembl.gmt: No such file or directory
+cat: temp.log: No such file or directory
+./create_genesets_release.sh: line 590: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 591: cd: ensembl/GO: No such file or directory
+./create_genesets_release.sh: line 595: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 596: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 597: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 598: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 599: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 600: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 601: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 602: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 603: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 604: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 605: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 606: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 607: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 608: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 611: cd: ensembl/Pathways: No such file or directory
+./create_genesets_release.sh: line 615: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 616: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 617: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 620: cd: ensembl/miRs: No such file or directory
+./create_genesets_release.sh: line 623: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 624: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 625: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 628: cd: ensembl/TranscriptionFactors: No such file or directory
+./create_genesets_release.sh: line 632: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 633: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 634: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 637: cd: ensembl/DiseasePhenotypes: No such file or directory
+./create_genesets_release.sh: line 641: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 642: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 645: cd: ensembl/DrugTargets: No such file or directory
+./create_genesets_release.sh: line 649: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+./create_genesets_release.sh: line 650: ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt: No such file or directory
+mv: cannot stat 'ensembl/Summary_GeneSet_Counts_/sb/tool/November_30_2026/SRC_Mouse.txt': No such file or directory
+/sb/tool/GetAllStats.sh: line 2: ensembl/Build_summary_stats_/sb/tool/November_30_2026/SRC_Mouse.log: No such file or directory
+mv: cannot stat 'ensembl/Build_summary_stats_/sb/tool/November_30_2026/SRC_Mouse.log': No such file or directory
+Archive:  biopax.zip
+ extracting: Rattus_norvegicus.owl   
+mkdir: cannot create directory ‘/WikiPathways’: Permission denied
+[Downloading current WikiPathways data]
+Traceback (most recent call last):
+  File "/harness/GeneSetTools/tests/shell/fakes/fake_curl.py", line 115, in <module>
+    with open(opts["o"], "wb") as fh:
+FileNotFoundError: [Errno 2] No such file or directory: '/WikiPathways/WikiPathways_Rattus_norvegicus_entrezgene.gmt'
+./create_genesets_release.sh: line 1726: cd: /WikiPathways: No such file or directory
+[Downloading current Go Rat  data]
+[Downloading current GO OBO file]
+cp: cannot stat '/sb/tool/November_30_2026/version/NetPath.txt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/NCI_Nature.txt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/humancyc.txt': No such file or directory
+cat: temp.log: No such file or directory
+[Processing Woodchuck   data]
+cp: cannot stat '/sb/tool/November_30_2026/version/NetPath.txt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/NCI_Nature.txt': No such file or directory
+cp: cannot stat '/sb/tool/November_30_2026/version/humancyc.txt': No such file or directory
+[Converting Woodchuck data]
+mv: cannot stat 'temp.log': No such file or directory
+./create_genesets_release.sh: line 2113: create: command not found
+cat: temp.log: No such file or directory
+[Finished Woodchuck  data]
+[data build complete]

@@ -1,0 +1,26 @@
+Buildfile: /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/GeneSetTools.xml
+
+compile.module.genesettools.production:
+    [mkdir] Created dir: /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/classes
+    [javac] /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/GeneSetTools.xml:121: warning: 'includeantruntime' was not set, defaulting to build.sysclasspath=last; set to false for repeatable builds
+    [javac] Compiling 27 source files to /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/classes
+    [javac] /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/src/GenesetTools.java:327: error: illegal start of type
+    [javac] class BrokenOnPurpose { this does not compile }
+    [javac]                         ^
+    [javac] /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/src/GenesetTools.java:327: error: ';' expected
+    [javac] class BrokenOnPurpose { this does not compile }
+    [javac]                             ^
+    [javac] /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/src/GenesetTools.java:327: error: ';' expected
+    [javac] class BrokenOnPurpose { this does not compile }
+    [javac]                                      ^
+    [javac] /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/src/GenesetTools.java:327: error: <identifier> expected
+    [javac] class BrokenOnPurpose { this does not compile }
+    [javac]                                              ^
+    [javac] 4 errors
+
+BUILD FAILED
+/home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/GeneSetTools.xml:121: Compile failed; see the compiler error output for details.
+
+Total time: 1 second
+container command ran
+command_exit=0

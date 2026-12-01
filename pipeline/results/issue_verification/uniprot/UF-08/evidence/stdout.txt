@@ -1,0 +1,7 @@
+Loading GMT File...
+cytoscape.CytoscapeInit[INFO]: CytoscapeInit static initialization
+cytoscape.CytoscapeInit[INFO]: Parent_Dir: /root/.cytoscape created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/cytoscape.props created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/vizmap.props created.
+converting 10 ids in total
+Something is wrong with the uniprot web service: java.net.http.HttpTimeoutException: request timed out

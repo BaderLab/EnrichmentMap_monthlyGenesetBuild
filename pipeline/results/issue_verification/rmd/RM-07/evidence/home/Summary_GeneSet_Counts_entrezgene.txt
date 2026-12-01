@@ -1,0 +1,20 @@
+Gene Set Statistics for Release  March_02_2026
+GO with IEA Stats:
+12974 Human_GO_bp_with_GO_iea_entrezgene.gmt
+6161 Human_GO_mf_with_GO_iea_entrezgene.gmt
+Total GO with IEA:
+21122 Human_GOALL_with_GO_iea_March_02_2026_entrezgene.gmt
+------------------
+Pathway Stats:
+     212 Human_NCI_Nature_March_02_2026_Entrezgene.gmt
+    2692 Human_Reactome_March_02_2026_Entrezgene.gmt
+  53109 Human_PFOCR_March_02_2026_Entrezgene.gmt
+   941 Human_WikiPathways_March_02_2026_Entrezgene.gmt
+  57000 total
+------------------
+miR Stats:
+2468 Human_miRs_MSigdb_entrezgene.gmt
+Disease Phenotypes Stats:
+11338 Human_DiseasePhenotypes_entrezgene.gmt
+Drug Targets Stats:
+1425 Human_DrugBank_all_entrezgene.gmt

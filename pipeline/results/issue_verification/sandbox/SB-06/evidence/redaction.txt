@@ -1,0 +1,2 @@
+hard-coded logins found in this revision's scripts: 1
+evidence files where a hard-coded value was replaced by <REDACTED>: 1

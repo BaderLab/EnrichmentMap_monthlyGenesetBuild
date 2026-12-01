@@ -1,0 +1,7 @@
+file	legacy_lines	pipeline_lines	legacy_unique_ids	pipeline_unique_ids	legacy_duplicate_ids	pipeline_duplicate_ids	only_legacy	only_pipeline	identical_membership	identical_pct	name_or_description_mismatch	legacy_memberships	pipeline_memberships
+Human_GO_bp_no_GO_iea_UniProt.gmt	12877	12877	12877	12877	0	0	0	0	12877	100.0	0	780241	780241
+Human_GO_bp_with_GO_iea_UniProt.gmt	13626	13626	13626	13626	0	0	0	0	13626	100.0	0	884893	884893
+Human_GO_cc_no_GO_iea_UniProt.gmt	1996	1996	1996	1996	0	0	0	0	1996	100.0	0	328536	328536
+Human_GO_cc_with_GO_iea_UniProt.gmt	2098	2098	2098	2098	0	0	0	0	2098	100.0	0	366558	366558
+Human_GO_mf_no_GO_iea_UniProt.gmt	6309	6309	6309	6309	0	0	0	0	6309	100.0	0	307422	307422
+Human_GO_mf_with_GO_iea_UniProt.gmt	6500	6500	6500	6500	0	0	0	0	6500	100.0	0	356285	356285

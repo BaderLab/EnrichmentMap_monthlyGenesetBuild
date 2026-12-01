@@ -1,0 +1,4 @@
+source	method	method_version	unique_input_ids	supported	mapped	coverage_pct	mapped_multi	refused_ambiguous	ids_with_ground_truth	correct_pct_of_truth	wrong_or_guessed	reason_absent_from_method_reference
+GO_2026-11-30	uniprot_file	UniProt 2026_04 HUMAN_9606_idmapping.dat (cached file)	19682	yes	18749	95.26	94	0	19530	95.7	5	933
+GO_2026-11-30	bridgedb	BridgeDb webservice, Ensembl 111 (build 2024-10-22)	19682	yes	18588	94.44	238	0	19530	94.12	8	1094
+GO_2026-11-30	ensembl116	Ensembl 116 uniprot.tsv + entrez.tsv files	19682	yes	18699	95.01	269	0	19530	94.45	7	983

@@ -1,0 +1,11 @@
+Loading GMT File...
+cytoscape.CytoscapeInit[INFO]: CytoscapeInit static initialization
+cytoscape.CytoscapeInit[INFO]: Parent_Dir: /root/.cytoscape created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/cytoscape.props created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/vizmap.props created.
+converting 10 ids in total
+200
+{"jobId": "job1"}
+job1
+Returned errors -[{"code":50,"message":"Internal server error."}]
+Something is wrong with the uniprot web service: java.lang.Exception: Unable to get Finished status from uniprot job:job1

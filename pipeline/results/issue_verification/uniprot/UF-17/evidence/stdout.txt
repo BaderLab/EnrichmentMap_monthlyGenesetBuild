@@ -1,0 +1,24 @@
+Loading GMT File...
+cytoscape.CytoscapeInit[INFO]: CytoscapeInit static initialization
+cytoscape.CytoscapeInit[INFO]: Parent_Dir: /root/.cytoscape created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/cytoscape.props created.
+cytoscape.CytoscapeInit[INFO]: Config file: /root/.cytoscape/vizmap.props created.
+cytoscape.data.readers.TextFileReader[WARN]: Unable to open text file 'does_not_exist.gmt': does_not_exist.gmt (No such file or directory)
+
+Caused by:
+does_not_exist.gmt (No such file or directory)
+      at java.base/java.io.FileInputStream.open0(Native Method)
+      at java.base/java.io.FileInputStream.open(FileInputStream.java:219)
+      at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+      at java.base/java.io.FileInputStream.<init>(FileInputStream.java:112)
+      at java.base/java.io.FileReader.<init>(FileReader.java:60)
+      at cytoscape.data.readers.TextFileReader.read(TextFileReader.java:79)
+      at GMTFileReaderTask.parse(GMTFileReaderTask.java:132)
+      at GMTFileReaderTask.run(GMTFileReaderTask.java:220)
+      at GeneSetTranslator_UniprotREST.translate(GeneSetTranslator_UniprotREST.java:146)
+      at GenesetTools.translate(GenesetTools.java:115)
+      at GenesetTools$Command$1.run(GenesetTools.java:269)
+      at GenesetTools.main(GenesetTools.java:26)
+
+converting 0 ids in total
+ There are 0 that are still not found

@@ -1,0 +1,2 @@
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current BioCyc data - for species human"}
+HEADERS=Content-type: plication/json	DATA={"text":"[Downloading current DrugBank data"}

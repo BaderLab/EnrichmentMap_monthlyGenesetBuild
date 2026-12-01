@@ -1,0 +1,31 @@
+source	file	gene_set	input_members	mapped_uniprot_file	valid_uniprot_file	invalid_uniprot_file	out_genes_uniprot_file	mapped_bridgedb	valid_bridgedb	invalid_bridgedb	out_genes_bridgedb	mapped_ensembl116	valid_ensembl116	invalid_ensembl116	out_genes_ensembl116	delta
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	cytoskeleton organization%GObp%GO:0007010	1145	1133	1132	0	1133	1135	1135	0	1144	1135	1134	0	1144	-3
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	organelle envelope%GOcc%GO:0031967	1138	1126	1125	1	1130	1127	1127	0	1150	1128	1128	0	1137	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	multicellular organismal reproductive process%GObp%GO:0048609	598	593	592	1	602	594	594	0	606	593	593	0	605	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	negative regulation of reproductive process%GObp%GO:2000242	40	39	38	1	39	40	40	0	41	39	39	0	40	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	actin cytoskeleton organization%GObp%GO:0030036	489	481	481	0	481	483	483	0	486	482	482	0	484	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	fertilization%GObp%GO:0009566	115	111	111	0	114	113	113	0	116	112	112	0	115	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	single fertilization%GObp%GO:0007338	98	95	95	0	98	97	97	0	100	96	96	0	99	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	microtubule cytoskeleton organization%GObp%GO:0000226	546	542	542	0	542	544	544	0	549	543	543	0	549	-2
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	actin filament-based process%GObp%GO:0030029	558	550	550	0	550	552	552	0	556	551	551	0	554	-2
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	intermediate filament cytoskeleton%GOcc%GO:0045111	115	113	112	0	113	113	113	0	113	114	113	0	114	-1
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	nuclear envelope%GOcc%GO:0005635	393	388	388	0	391	389	389	0	406	389	389	0	392	-1
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	ooplasm%GOcc%GO:1990917	5	4	4	0	4	5	5	0	5	4	4	0	4	-1
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	mitochondrial membrane%GOcc%GO:0031966	725	718	717	1	719	718	718	0	724	719	719	0	725	-1
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	outer membrane%GOcc%GO:0019867	245	245	244	1	246	245	245	0	249	245	245	0	249	-1
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	organelle outer membrane%GOcc%GO:0031968	243	243	242	1	244	243	243	0	247	243	243	0	247	-1
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	regulation of biological process%GObp%GO:0050789	10723	10489	10482	2	10550	10429	10423	2	10572	10471	10463	0	10730	59
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	biological regulation%GObp%GO:0065007	11105	10866	10857	3	10927	10805	10798	2	10950	10848	10839	0	11110	59
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	membrane-bounded organelle%GOcc%GO:0043227	12729	12550	12542	3	12639	12489	12480	4	12743	12519	12511	1	12895	62
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	cell periphery%GOcc%GO:0071944	5632	5239	5234	2	5244	5174	5170	2	5212	5221	5212	2	5373	64
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	plasma membrane%GOcc%GO:0005886	5541	5149	5144	2	5154	5083	5079	2	5119	5131	5122	2	5282	65
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	organelle%GOcc%GO:0043226	13432	13240	13231	3	13329	13174	13165	4	13433	13208	13199	1	13589	66
+GO_2026-11-30	Human_GO_mf_no_GO_iea_UniProt.gmt	protein binding%GOmf%GO:0005515	14301	14134	14129	3	14225	14070	14063	5	14307	14110	14105	3	14447	66
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	cellular process%GObp%GO:0009987	13898	13631	13625	2	13701	13564	13556	4	13752	13618	13608	2	13927	69
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	intracellular anatomical structure%GOcc%GO:0005622	14468	14272	14263	3	14362	14201	14192	3	14460	14245	14234	1	14623	71
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	membrane%GOcc%GO:0016020	8603	8180	8173	3	8212	8102	8097	2	8192	8154	8144	2	8341	76
+GO_2026-11-30	Human_GO_mf_no_GO_iea_UniProt.gmt	binding%GOmf%GO:0005488	15568	15224	15217	3	15323	15143	15135	5	15402	15194	15184	4	15568	82
+GO_2026-11-30	Human_GO_bp_no_GO_iea_UniProt.gmt	biological_process%GObp%GO:0008150	16913	16341	16328	4	16429	16239	16227	5	16504	16313	16294	3	16706	101
+GO_2026-11-30	Human_GO_mf_no_GO_iea_UniProt.gmt	molecular_function%GOmf%GO:0003674	17871	17376	17363	5	17479	17250	17237	7	17550	17332	17311	6	17762	126
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	cellular_component%GOcc%GO:0005575	18066	17449	17434	5	17548	17315	17301	7	17605	17402	17382	5	17819	133
+GO_2026-11-30	Human_GO_cc_no_GO_iea_UniProt.gmt	cellular anatomical structure%GOcc%GO:0110165	18007	17402	17387	5	17501	17266	17253	6	17556	17353	17334	4	17770	134
