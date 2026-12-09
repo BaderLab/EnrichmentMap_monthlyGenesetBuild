@@ -210,8 +210,10 @@ function download_GOhuman_data {
 	curl -X POST -H 'Content-type: application/json' --data '{"text":"'"[Downloading current Go OBO data"'"}' `cat ${TOOLDIR}/slack_webhook`
 	#Feb 27,2026 - updated to https from http
 	URL="https://current.geneontology.org/ontology"
-	download_file ${URL}/go.obo ${GOSRC}/go.obo "GO OBO"
-	get_webfile_version ${URL}/go.obo "GO_OBO_FILE"
+	#Dec 2026 - go-basic.obo instead of go.obo: go.obo has cross-branch part_of links
+	#(MF part_of BP) that put ~1,300 BP terms into the MF gene sets (issue #22)
+	download_file ${URL}/go-basic.obo ${GOSRC}/go-basic.obo "GO OBO"
+	get_webfile_version ${URL}/go-basic.obo "GO_OBO_FILE"
 
 
 }
@@ -1184,7 +1186,7 @@ done
 GOSRC=${SOURCE}/GO
 mkdir ${GOSRC}
 download_GOhuman_data
-GOOBO=${GOSRC}/go.obo
+GOOBO=${GOSRC}/go-basic.obo
 cd ${GOSRC}
 gunzip *.gz
 for file in *.goa*; do
@@ -1753,8 +1755,10 @@ function download_GORat_data {
 	
 	curl -X POST -H 'Content-type: application/json' --data '{"text":"'"[Downloading current Go Rat OBO"'"}' `cat ${TOOLDIR}/slack_webhook`
 	URL="https://current.geneontology.org/ontology"
-	download_file ${URL}/go.obo ${GOSRC}/go.obo "GO OBO"
-	get_webfile_version ${URL}/go.obo "GO_OBO_FILE"
+	#Dec 2026 - go-basic.obo instead of go.obo: go.obo has cross-branch part_of links
+	#(MF part_of BP) that put ~1,300 BP terms into the MF gene sets (issue #22)
+	download_file ${URL}/go-basic.obo ${GOSRC}/go-basic.obo "GO OBO"
+	get_webfile_version ${URL}/go-basic.obo "GO_OBO_FILE"
 
 }
 
@@ -1855,7 +1859,7 @@ GOSRC=${RatSOURCE}/GO
 mkdir ${GOSRC}
 download_GORat_data
 cd ${GOSRC}
-GOOBO=${GOSRC}/go.obo
+GOOBO=${GOSRC}/go-basic.obo
 gunzip *.gz
 for file in *.rgd*; do
 	process_gaf $file "10116" "bp" ${GOOBO}

@@ -16,7 +16,7 @@
 #       geneset_build:<tag> /code/Docker_instance/run_go_only_test.sh /runs/go_live
 #
 # Cached inputs instead of a live download (the run is then labelled "cached"):
-#   GO_CACHED_GAF=/runs/inputs/goa_human.gaf.gz GO_CACHED_OBO=/runs/inputs/go.obo \
+#   GO_CACHED_GAF=/runs/inputs/goa_human.gaf.gz GO_CACHED_OBO=/runs/inputs/go-basic.obo \
 #       .../run_go_only_test.sh /runs/go_cached
 #
 # Options (environment, all off by default):
@@ -24,8 +24,8 @@
 #                             UniProt GOALL "cat" lines (needs no UniProt web service)
 #   LEGACY_REPO=/legacy       take create_genesets_release.sh and GenesetTools.jar from another
 #                             checkout (e.g. master, to reproduce on the unfixed revision)
-#   GO_CACHED_GAF may be gzipped or plain; GO_CACHED_OBO is copied to go.obo, so pointing it at
-#   go-basic.obo is what downloading go-basic.obo in download_GOhuman_data would do.
+#   GO_CACHED_GAF may be gzipped or plain; GO_CACHED_OBO is copied to go-basic.obo, the file download_GOhuman_data
+#   downloads; pointing it at a go.obo reproduces the old (pre-#22-fix) build.
 #
 # Exit status: 0 if every expected GMT exists and is non-empty, 1 otherwise.
 
@@ -123,7 +123,7 @@ if [ "${MODE}" = cached ]; then
 			*.gz) cp "${GO_CACHED_GAF}" "${GOSRC}/gene_association.goa_human.gz" ;;
 			*)    cp "${GO_CACHED_GAF}" "${GOSRC}/gene_association.goa_human" ;;
 		esac
-		cp "${GO_CACHED_OBO}" "${GOSRC}/go.obo"
+		cp "${GO_CACHED_OBO}" "${GOSRC}/go-basic.obo"
 		echo "GO_Human (cached) ${GO_CACHED_GAF}" > "${VERSIONS}/GO_Human.txt"
 		echo "GO_OBO_FILE (cached) ${GO_CACHED_OBO}" > "${VERSIONS}/GO_OBO_FILE.txt"
 	}
@@ -138,7 +138,7 @@ end=$(date +%s)
 # keep a copy of the exact inputs used, so a cached rerun can reproduce this one
 mkdir -p "${OUT}/inputs"
 gzip -c "${SOURCE}/GO/gene_association.goa_human" > "${OUT}/inputs/goa_human.gaf.gz" 2>/dev/null
-cp "${SOURCE}/GO/go.obo" "${OUT}/inputs/go.obo" 2>/dev/null
+cp "${SOURCE}/GO/go-basic.obo" "${OUT}/inputs/go-basic.obo" 2>/dev/null
 ( cd "${OUT}/inputs" && sha256sum * > SHA256SUMS )
 
 # --- check the outputs ---------------------------------------------------------
