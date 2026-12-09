@@ -119,7 +119,7 @@ Data: [`go_stage_change.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyG
 
 ![Duplicate GO IDs](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/go_funnel/go_duplicates_over_time.png?raw=true)
 
-**Fix.** Running the **same legacy code with `go-basic.obo`** (the GO edition without cross-branch links) gives **0 duplicates in every release**. Its counts match the GO reference to within 15 gene sets. In `create_genesets_release.sh`, that means downloading `go-basic.obo` instead of `go.obo`.
+**Fix.** Running the **same legacy code with `go-basic.obo`** (the GO edition without cross-branch links) gives **0 duplicates in every release**. Its counts match the GO reference to within 15 gene sets. **Adopted in December 2026:** `create_genesets_release.sh` now downloads `go-basic.obo` instead of `go.obo` for human, mouse and rat, as agreed with Ruth.
 
 | Aug 2026 | No IEA | With IEA |
 |---|---|---|
@@ -228,7 +228,7 @@ The test also caught a bug in the new GO module. A compressed file saved without
 
 ## Recommendations
 
-1. **Download `go-basic.obo` instead of `go.obo`** in `create_genesets_release.sh`. This removes all ~1,300 duplicate GO IDs (issue #22) without changing any other gene set.
+1. **Download `go-basic.obo` instead of `go.obo`** in `create_genesets_release.sh`. This removes all ~1,300 duplicate GO IDs (issue #22) without changing any other gene set. *Done (December 2026).*
 2. **Keep the UniProt mapping, but record its version** (UniProt release and date) with every release, and save the mapping table used so a release can be rebuilt.
 3. **Flag shared aliases** instead of letting the translator pick one gene.
 4. **Rescue renamed symbols in static sources** through HGNC previous symbols before translation.

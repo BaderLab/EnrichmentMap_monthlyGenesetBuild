@@ -48,6 +48,8 @@ branches, so the MF file also contains BP terms. That gives ~1,300 duplicate IDs
 because commit `f13239b` (May 2021) switched from `gene_ontology.1_2.obo` to the full `go.obo`, which has
 those cross-branch links. Running the **same legacy code with `go-basic.obo`** gives **0 duplicates** in every
 release, and its counts match the GO reference to within 15 gene sets (`go_duplicates_over_time.png`).
+**Adopted (Dec 2026):** `create_genesets_release.sh` now downloads `go-basic.obo` instead of `go.obo`,
+as agreed with Ruth.
 
 **Mapping (2.1).** UniProt → Entrez on 19,776 GO accessions: the legacy UniProt service is the most
 accurate (95.4% agree with HGNC, 0.5% one-to-many). Ensembl 94.2%, BridgeDb 93.9%, g:Profiler 91.8%.
