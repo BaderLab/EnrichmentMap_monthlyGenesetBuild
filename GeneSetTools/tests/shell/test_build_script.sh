@@ -255,9 +255,14 @@ start_test "no empty GMT files are produced from BioPAX (#34)"
 assert_true "no empty gmt files in SRC" bash -c "! find '$R/SRC' -name '*.gmt' -size 0 | grep -q ."
 assert_not_contains "$R/SRC/Reactome/Homosapiens.owl_UniProt.gmt" "/"
 
-start_test "Rat go.obo is downloaded over https (#35)"
-assert_contains "$S/curl.log" "https://current.geneontology.org/ontology/go.obo"
+start_test "Rat GO ontology is downloaded over https (#35)"
+assert_contains "$S/curl.log" "https://current.geneontology.org/ontology/go-basic.obo"
 assert_not_contains "$S/curl.log" "http://current.geneontology.org"
+
+start_test "GO uses go-basic.obo, not go.obo with its cross-branch links (#22)"
+assert_not_contains "$S/curl.log" "/ontology/go.obo"
+assert_file_exists "$R/SRC/GO/go-basic.obo"
+assert_file_missing "$R/SRC/GO/go.obo"
 
 start_test "no hard-coded logins in any script (#36)"
 # a literal user:password after curl -u (reading it from a file, -u "$(cat ...)", is fine)

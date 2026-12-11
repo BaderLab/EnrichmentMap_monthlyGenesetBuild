@@ -156,7 +156,7 @@ serve("data.wikipathways.org/pfocr/current/index.html", "<html><body>\n%s\n</bod
 
 for sp, fn in (("HUMAN", "goa_human.gaf.gz"), ("MOUSE", "goa_mouse.gaf.gz"), ("RAT", "goa_rat.gaf.gz")):
     serve("ftp.ebi.ac.uk/pub/databases/GO/goa/%s/%s" % (sp, fn), gzip.compress(b"!gaf-version: 2.2\nUniProtKB\tP04637\tTP53\n"))
-serve("current.geneontology.org/ontology/go.obo", "format-version: 1.2\n")
+serve("current.geneontology.org/ontology/go-basic.obo", "format-version: 1.2\n")
 serve("github.com/obophenotype/human-phenotype-ontology/releases/latest/download/genes_to_phenotype.txt", "ncbi_gene_id\tgene_symbol\n7157\tTP53\n")
 serve("raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo", "format-version: 1.2\n")
 
