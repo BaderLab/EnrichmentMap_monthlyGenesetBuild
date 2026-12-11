@@ -75,14 +75,18 @@ def ancestors_fn(parents):
     return anc
 
 
-def read_gaf(path):
-    """Yield (uniprot, symbol, qualifier, goid, evidence, aspect) for lines with >=15 columns."""
+def read_gaf(path, db=None):
+    """Yield (uniprot, symbol, qualifier, goid, evidence, aspect) for lines with >=15 columns.
+
+    db: keep only rows from this database (column 1), e.g. UniProtKB. The GO Consortium's archived
+    goa_human.gaf also holds RNAcentral and ComplexPortal rows that the EBI file the build
+    downloads does not."""
     with open_text(path) as fh:
         for line in fh:
             if line.startswith("!"):
                 continue
             t = line.rstrip("\n").split("\t")
-            if len(t) < 15:
+            if len(t) < 15 or (db and t[0] != db):
                 continue
             yield t[1], t[2], t[3], t[4], t[6], t[8]
 
@@ -162,13 +166,14 @@ def main():
     ap.add_argument("--no-gmt", action="store_true", help="only write counts.tsv")
     ap.add_argument("--keep-not", action="store_true",
                     help="keep NOT-qualified annotations, as the build did before commit 59afacb (Sept 2024)")
+    ap.add_argument("--db", help="keep only GAF rows from this database, e.g. UniProtKB")
     a = ap.parse_args()
 
     out = Path(a.outdir)
     out.mkdir(parents=True, exist_ok=True)
     mode_label = a.mode + ("_keepNOT" if a.keep_not else "") + ("_goBasic" if "go-basic" in a.obo else "")
     terms = parse_obo(a.obo)
-    gaf_rows = list(read_gaf(a.gaf))
+    gaf_rows = list(read_gaf(a.gaf, a.db))
 
     rows = []
     for ns_key, ns in BRANCH_NS.items():

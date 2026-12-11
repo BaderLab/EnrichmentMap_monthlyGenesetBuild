@@ -7,3 +7,4 @@ __pycache__/
 .pytest_cache/
 results/aim2/go_counts/
 results/issue_verification/
+/release/

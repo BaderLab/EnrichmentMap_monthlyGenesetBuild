@@ -1,0 +1,48 @@
+# Aim 3.1: run the tests on every push and pull request.
+#   pipeline   - pytest for the Snakemake pipeline, including the release checks run against a
+#                small made-up release (tests/test_validate.py, tests/test_publish.py)
+#   legacy     - the shell and Java tests for create_genesets_release.sh and GenesetTools
+name: tests
+on:
+  push:
+  pull_request:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - name: release checks on a small fixture release
+        run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, "tests")
+          import mini_release
+          mini_release.write_release("fixture/release")
+          mini_release.write_hgnc("fixture/hgnc.txt")
+          mini_release.write_history("fixture/history.tsv")
+          PY
+          python -m pytest -q tests/release -p no:cacheprovider --release-dir fixture/release \
+            --hgnc fixture/hgnc.txt --history fixture/history.tsv --full-release --report fixture/report.tsv
+      - run: snakemake -n monthly_raw translated_go publish
+
+  legacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "11"
+      - run: bash GeneSetTools/tests/shell/test_build_script.sh
+      - run: bash GeneSetTools/tests/shell/test_cron_and_summaries.sh
+      - run: bash GeneSetTools/tests/java/run_java_tests.sh

@@ -1,0 +1,166 @@
+fault	file	what	detected	n_new_findings	caught_by
+duplicate_ids	Human_GO_bp_no_GO_iea_UniProt.gmt	line 11174 repeated with 6 of 12 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_mf_no_GO_iea_UniProt.gmt	line 2107 repeated with 19 of 39 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_cc_with_GO_iea_UniProt.gmt	line 19 repeated with 11 of 23 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	line 4349 repeated with 2 of 5 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_with_GO_iea_UniProt.gmt	line 415 repeated with 2 of 5 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_no_GO_iea_UniProt.gmt	line 12562 repeated with 7 of 14 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_with_GO_iea_UniProt.gmt	line 5420 repeated with 6 of 13 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	line 7687 repeated with 2 of 5 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	line 10549 repeated with 1 of 3 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_mf_with_GO_iea_UniProt.gmt	line 3793 repeated with 1 of 2 genes	True	1	content:unique_ids
+duplicate_ids	Human_GOALL_with_GO_iea_UniProt.gmt	line 17917 repeated with 1 of 3 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_cc_with_GO_iea_UniProt.gmt	line 239 repeated with 408 of 816 genes	True	1	content:unique_ids
+duplicate_ids	Human_GOALL_no_GO_iea_UniProt.gmt	line 14479 repeated with 1 of 2 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_with_GO_iea_UniProt.gmt	line 1263 repeated with 73 of 146 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_bp_no_GO_iea_UniProt.gmt	line 8943 repeated with 2 of 4 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	line 1134 repeated with 277 of 554 genes	True	1	content:unique_ids
+duplicate_ids	Human_GOALL_with_GO_iea_UniProt.gmt	line 7773 repeated with 15 of 31 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_mf_no_GO_iea_UniProt.gmt	line 185 repeated with 2 of 4 genes	True	1	content:unique_ids
+duplicate_ids	Human_GO_cc_with_GO_iea_UniProt.gmt	line 1852 repeated with 7 of 14 genes	True	1	content:unique_ids
+duplicate_ids	Human_GOALL_with_GO_iea_UniProt.gmt	line 8428 repeated with 1 of 2 genes	True	1	content:unique_ids
+empty_set	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	line 8111 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	line 774 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_with_GO_iea_UniProt.gmt	line 1382 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	line 3863 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	line 2324 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	line 1121 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	line 1596 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	line 7401 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	line 2113 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	line 8132 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	line 455 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	line 1292 emptied	True	1	content:no_empty_sets
+empty_set	Human_GOALL_no_GO_iea_UniProt.gmt	line 506 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_with_GO_iea_UniProt.gmt	line 43 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	line 3936 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	line 6278 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	line 4754 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_bp_with_GO_iea_UniProt.gmt	line 3210 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_cc_no_GO_iea_UniProt.gmt	line 328 emptied	True	1	content:no_empty_sets
+empty_set	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	line 1248 emptied	True	1	content:no_empty_sets
+truncated	Human_GO_mf_with_GO_iea_UniProt.gmt	cut at byte 2141476 of 2253512	True	1	technical:ends_with_newline
+truncated	Human_GOALL_no_GO_iea_UniProt.gmt	cut at byte 1379186 of 11244919	True	4	content:no_empty_sets; technical:ends_with_newline; technical:name_format; technical:three_fields
+truncated	Human_GO_cc_no_GO_iea_UniProt.gmt	cut at byte 854329 of 2454083	True	1	technical:ends_with_newline
+truncated	Human_GO_mf_no_GO_iea_UniProt.gmt	cut at byte 1334653 of 1967902	True	1	technical:ends_with_newline
+truncated	Human_GOALL_no_GO_iea_UniProt.gmt	cut at byte 10599324 of 11244919	True	1	technical:ends_with_newline
+truncated	Human_GO_cc_no_GO_iea_UniProt.gmt	cut at byte 1311468 of 2454083	True	4	content:no_empty_sets; technical:ends_with_newline; technical:name_format; technical:three_fields
+truncated	Human_GO_bp_no_GO_iea_UniProt.gmt	cut at byte 1349342 of 6822934	True	1	technical:ends_with_newline
+truncated	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	cut at byte 1588037 of 2203726	True	3	drift:median_size_change; drift:unique_ids_change; technical:ends_with_newline
+truncated	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	cut at byte 841955 of 2056769	True	7	content:no_empty_sets; drift:median_size_change; drift:unique_ids_change; technical:ends_with_newline; technical:name_format; technical:three_fields
+truncated	Human_GOALL_no_GO_iea_UniProt.gmt	cut at byte 1719572 of 11244919	True	1	technical:ends_with_newline
+truncated	Human_GO_cc_with_GO_iea_UniProt.gmt	cut at byte 528250 of 2730209	True	1	technical:ends_with_newline
+truncated	Human_GO_cc_with_GO_iea_UniProt.gmt	cut at byte 813771 of 2730209	True	1	technical:ends_with_newline
+truncated	Human_GOALL_no_GO_iea_UniProt.gmt	cut at byte 5714573 of 11244919	True	1	technical:ends_with_newline
+truncated	Human_GO_mf_with_GO_iea_UniProt.gmt	cut at byte 471633 of 2253512	True	3	content:no_empty_sets; technical:ends_with_newline; technical:three_fields
+truncated	Human_GO_cc_no_GO_iea_UniProt.gmt	cut at byte 627247 of 2454083	True	1	technical:ends_with_newline
+truncated	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	cut at byte 843170 of 6114533	True	8	content:no_empty_sets; drift:median_size_change; drift:unique_ids_change; technical:ends_with_newline; technical:name_format; technical:three_fields
+truncated	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	cut at byte 1557333 of 2203726	True	3	drift:median_size_change; drift:unique_ids_change; technical:ends_with_newline
+truncated	Human_GO_bp_no_GO_iea_UniProt.gmt	cut at byte 3024986 of 6822934	True	1	technical:ends_with_newline
+truncated	Human_GO_mf_no_GO_iea_UniProt.gmt	cut at byte 1910452 of 1967902	True	3	content:no_empty_sets; technical:ends_with_newline; technical:three_fields
+truncated	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	cut at byte 608175 of 2056769	True	2	drift:unique_ids_change; technical:ends_with_newline
+reverted_symbols	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	1902 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	1755 of 17549 GOBP genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	1902 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	1902 of 19016 GOCC genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	1802 of 18022 GOCC genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	1797 of 17969 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	1755 of 17549 GOBP genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	1902 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	1797 of 17969 GOMF genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	1685 of 16846 GOBP genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	1755 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	1685 of 16846 GOBP genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	1902 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	1755 of 17549 GOBP genes reverted	True	1	content:valid_genes
+missing_source	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 2106 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	GOCC: 2005 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 5171 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 13707 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	GOCC: 2005 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 2106 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 2106 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	GOCC: 2005 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 2106 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 5017 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 5171 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 5017 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 2106 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 5017 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 12992 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 5171 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 13707 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 13707 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 2106 gene sets removed	True	1	technical:expected_file
+missing_source	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 5171 gene sets removed	True	1	technical:expected_file
+count_drop_30	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1551 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 3898 of 12992 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1551 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 1505 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 1505 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 1505 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 3898 of 12992 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 1505 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	GOCC: 602 of 2005 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 632 of 2106 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 4112 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 4112 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1551 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1551 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 632 of 2106 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 4112 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	GOCC: 602 of 2005 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 632 of 2106 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 4112 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_30	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 3898 of 12992 removed	True	1	drift:unique_ids_change
+reverted_symbols_1pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	184 of 18359 GOMF genes reverted	False	0	
+reverted_symbols_1pct	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	180 of 18022 GOCC genes reverted	False	0	
+reverted_symbols_1pct	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	180 of 18022 GOCC genes reverted	False	0	
+reverted_symbols_1pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	190 of 19016 GOCC genes reverted	False	0	
+reverted_symbols_1pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	180 of 17969 GOMF genes reverted	False	0	
+reverted_symbols_2pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	367 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols_2pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	380 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols_2pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	351 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols_2pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	359 of 17969 GOMF genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols_2pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	351 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols_5pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	877 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols_5pct	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	901 of 18022 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols_5pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	951 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols_5pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	877 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols_5pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	877 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols_10pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	1797 of 17969 GOMF genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols_10pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols_10pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	1797 of 17969 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols_10pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	1836 of 18359 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols_10pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	1797 of 17969 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols_20pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	3803 of 19016 GOCC genes reverted	True	1	content:valid_genes
+reverted_symbols_20pct	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	3604 of 18022 GOCC genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+reverted_symbols_20pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	3594 of 17969 GOMF genes reverted	True	1	content:valid_genes
+reverted_symbols_20pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	3510 of 17549 GOBP genes reverted	True	1	content:valid_genes
+reverted_symbols_20pct	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	3604 of 18022 GOCC genes reverted	True	2	content:no_duplicate_genes; content:valid_genes
+count_drop_5pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 251 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_5pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 251 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_5pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 105 of 2106 removed	True	1	drift:unique_ids_change
+count_drop_5pct	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 650 of 12992 removed	True	1	drift:unique_ids_change
+count_drop_5pct	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 650 of 12992 removed	True	1	drift:unique_ids_change
+count_drop_10pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 1371 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_10pct	Human_GO_mf_no_GO_iea_UniProt_symbol.gmt	GOMF: 502 of 5017 removed	True	1	drift:unique_ids_change
+count_drop_10pct	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 1299 of 12992 removed	True	1	drift:unique_ids_change
+count_drop_10pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 211 of 2106 removed	True	1	drift:unique_ids_change
+count_drop_10pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 1371 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_20pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1034 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_20pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 2741 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_20pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 2741 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_20pct	Human_GO_cc_with_GO_iea_UniProt_symbol.gmt	GOCC: 421 of 2106 removed	True	1	drift:unique_ids_change
+count_drop_20pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1034 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_30pct	Human_GO_bp_with_GO_iea_UniProt_symbol.gmt	GOBP: 4112 of 13707 removed	True	1	drift:unique_ids_change
+count_drop_30pct	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 3898 of 12992 removed	True	1	drift:unique_ids_change
+count_drop_30pct	Human_GO_cc_no_GO_iea_UniProt_symbol.gmt	GOCC: 602 of 2005 removed	True	2	drift:median_size_change; drift:unique_ids_change
+count_drop_30pct	Human_GO_mf_with_GO_iea_UniProt_symbol.gmt	GOMF: 1551 of 5171 removed	True	1	drift:unique_ids_change
+count_drop_30pct	Human_GO_bp_no_GO_iea_UniProt_symbol.gmt	GOBP: 3898 of 12992 removed	True	1	drift:unique_ids_change

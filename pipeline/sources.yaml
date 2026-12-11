@@ -19,7 +19,7 @@ sources:
     parser: go_build
     files:
       gaf: https://ftp.ebi.ac.uk/pub/databases/GO/goa/HUMAN/goa_human.gaf.gz
-      obo: https://current.geneontology.org/ontology/go.obo
+      obo: https://current.geneontology.org/ontology/go-basic.obo  # not go.obo: its MF part_of BP links caused issue #22
     outputs: GO/Human_GO_{bp,mf,cc}_{with,no}_GO_iea, GO/Human_GOALL_*
   GO_mouse:
     status: active
@@ -29,7 +29,7 @@ sources:
     parser: go_build
     files:
       gaf: https://ftp.ebi.ac.uk/pub/databases/GO/goa/MOUSE/goa_mouse.gaf.gz
-      obo: https://current.geneontology.org/ontology/go.obo
+      obo: https://current.geneontology.org/ontology/go-basic.obo  # not go.obo: its MF part_of BP links caused issue #22
   GO_rat:
     status: active
     species: [rat]
@@ -38,7 +38,7 @@ sources:
     parser: go_build
     files:
       gaf: https://ftp.ebi.ac.uk/pub/databases/GO/goa/RAT/goa_rat.gaf.gz
-      obo: https://current.geneontology.org/ontology/go.obo
+      obo: https://current.geneontology.org/ontology/go-basic.obo  # not go.obo: its MF part_of BP links caused issue #22
   Reactome:
     status: active
     species: [human, rat]

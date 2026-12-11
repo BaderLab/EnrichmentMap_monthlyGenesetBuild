@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "file": "Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt",
+  "sha256": "d725b8589238bf59012c28e9bbaadf32f735aee908986818e62cbbde9b7c866b",
+  "gene_sets": 12777,
+  "release": "2026-12",
+  "written_utc": "2026-12-11T16:21:54+00:00",
+  "source": {
+    "name": "GO_mouse",
+    "status": "fresh",
+    "carried_forward_from": null
+  },
+  "inputs": [
+    {
+      "role": "gaf",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/GO/goa/HUMAN/goa_human.gaf.gz",
+      "downloaded_utc": "2026-12-11T16:13:14+00:00",
+      "last_modified": "Wed, 02 Dec 2026 03:06:00 GMT",
+      "sha256": "f89605b89a8692e9d5afd20cd12323f646666636ab3e72b314e253fce552f5fe"
+    },
+    {
+      "role": "obo",
+      "url": "https://current.geneontology.org/ontology/go-basic.obo",
+      "downloaded_utc": "2026-12-11T16:13:08+00:00",
+      "last_modified": "Sat, 08 Aug 2026 22:27:06 GMT",
+      "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc"
+    }
+  ],
+  "identifier_mapping": {
+    "method": "compara",
+    "ensembl_release": "116",
+    "rule": "one2one always; one2many/many2many only if is_high_confidence",
+    "species": "mouse",
+    "build_manifest_sha256": "3416e6ebf4392d6b13c3f8119b7de3f4b9ab39f6cf7e9f875f54bcad4fcdd90c"
+  },
+  "code": {
+    "git_commit": "e654ade388097d88ba69d21f9b3d052e4fb36480",
+    "git_dirty": true
+  },
+  "container": {
+    "image": "none",
+    "digest": ""
+  },
+  "validation": {
+    "report": "validation/GO_mouse.validation.tsv",
+    "fails": 0,
+    "warnings": 0
+  }
+}

@@ -14,9 +14,7 @@ median set size, unique genes, and genes that are not approved HGNC symbols toda
 import argparse
 import json
 import re
-import statistics
 import time
-from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -25,6 +23,7 @@ import pandas as pd
 import requests
 
 from common import USER_AGENT
+from release_stats import file_key, series_table, summarise_lines
 from plotstyle import SERIES, TEXT2, plt
 
 S = requests.Session()
@@ -50,30 +49,9 @@ def release_date(folder):
 
 
 def summarise(url, approved):
-    per = defaultdict(lambda: {"lines": 0, "ids": [], "sizes": [], "genes": set()})
     with S.get(url, stream=True, timeout=600) as r:
         r.raise_for_status()
-        for raw in r.iter_lines(decode_unicode=True):
-            if not raw:
-                continue
-            parts = raw.rstrip("\r").split("\t")
-            name = parts[0]
-            bits = name.split("%")
-            src, gid = (bits[-2], bits[-1]) if len(bits) >= 3 else ("UNKNOWN", name)
-            genes = [g for g in parts[2:] if g]
-            d = per[src.upper()]
-            d["lines"] += 1
-            d["ids"].append(gid)
-            d["sizes"].append(len(genes))
-            d["genes"].update(genes)
-    out = {}
-    for src, d in per.items():
-        out[src] = {"lines": d["lines"], "unique_ids": len(set(d["ids"])),
-                    "duplicate_ids": d["lines"] - len(set(d["ids"])),
-                    "median_size": statistics.median(d["sizes"]) if d["sizes"] else 0,
-                    "unique_genes": len(d["genes"]),
-                    "genes_not_approved_symbol": len(d["genes"] - approved) if approved else None}
-    return out
+        return summarise_lines(r.iter_lines(decode_unicode=True), approved)
 
 
 def collect(archive, cache, approved, window):
@@ -112,11 +90,6 @@ def collect(archive, cache, approved, window):
     return True
 
 
-def file_key(name):
-    # Human_Reactome_November_01_2026_symbol.gmt -> Human_Reactome_symbol.gmt
-    return re.sub(r"_[A-Z][a-z]+_\d{2}_\d{4}", "", name)
-
-
 def assemble(cache):
     rows = []
     for rel_dir in sorted(Path(cache).iterdir()):
@@ -147,9 +120,7 @@ def report(df, outdir):
     df.to_csv(out / "release_history.tsv", sep="\t", index=False)
 
     # one series per source: pathway files + GOALL (avoids double counting GO branch files)
-    keep = df[(df["division"] != "GO") | df["file"].str.contains("GOALL")]
-    keep = keep.assign(series=lambda x: x["source"] + x["file"].str.extract(r"(no_GO_iea|with_GO_iea)")[0].fillna("").radd(" ").str.rstrip())
-    piv = keep.groupby(["date", "series"])["unique_ids"].sum().unstack()
+    piv = series_table(df).pivot(index="date", columns="series", values="unique_ids")
     cps = []
     for s in piv.columns:
         ser = piv[s].dropna()

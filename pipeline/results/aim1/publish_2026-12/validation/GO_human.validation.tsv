@@ -1,0 +1,253 @@
+level	check	status	file	source	value	limit	detail
+technical	expected_file	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt				
+technical	three_fields	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt		0		
+technical	name_format	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt		0		
+content	no_empty_sets	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt		0		
+content	no_duplicate_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt		0		
+content	unique_ids	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt		0		
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt	GOBP	0.0	1.97	0 of 16918 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt	GOMF	0.0	2.17	0 of 17881 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_UniProt.gmt	GOCC	0.0	2.26	0 of 18066 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt	GOBP	0.21	1.97	40 of 18895 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt	GOMF	0.19	2.17	37 of 19934 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_ensembl.gmt	GOCC	0.18	2.26	36 of 20202 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt	GOBP	0.06	1.97	10 of 16436 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 100996750, 102724428, 112267897, 122539214
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt	GOMF	0.04	2.17	7 of 17489 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 102724428, 122539214, 124905359, 124905412
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_entrezgene.gmt	GOCC	0.05	2.26	9 of 17548 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 102723971, 102724428, 105373297, 122539214
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt	GOBP	0.25	1.97	43 of 16983 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C17orf99
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt	GOMF	0.28	2.17	51 of 17961 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C16orf87
+content	valid_genes	PASS	Human/GO/Human_GOALL_no_GO_iea_symbol.gmt	GOCC	0.26	2.26	48 of 18140 symbol IDs not valid (history median + 3 MAD), e.g. ACOT7L, BARGIN, C12orf54, C17orf99, C2orf74
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt	GOBP	0.0	1.97	0 of 17630 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt	GOMF	0.0	2.17	0 of 18280 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_UniProt.gmt	GOCC	0.0	2.26	0 of 19026 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt	GOBP	0.22	1.97	43 of 19582 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt	GOMF	0.19	2.17	39 of 20280 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_ensembl.gmt	GOCC	0.2	2.26	43 of 21088 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt	GOBP	0.07	1.97	12 of 17048 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 100996750, 102724428, 112267897, 122539214
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt	GOMF	0.05	2.17	9 of 17797 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 102723971, 102724428, 122539214, 124905359
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_entrezgene.gmt	GOCC	0.08	2.26	14 of 18295 entrezgene IDs not valid (history median + 3 MAD), e.g. 100288966, 100653049, 100996750, 102723971, 102724250
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt	GOBP	0.3	1.97	53 of 17689 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C17orf99
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt	GOMF	0.33	2.17	60 of 18344 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C16orf87
+content	valid_genes	PASS	Human/GO/Human_GOALL_with_GO_iea_symbol.gmt	GOCC	0.41	2.26	79 of 19066 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C17orf99
+content	valid_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_UniProt.gmt	GOBP	0.0	1.97	0 of 16918 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_ensembl.gmt	GOBP	0.21	1.97	40 of 18895 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_entrezgene.gmt	GOBP	0.06	1.97	10 of 16436 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 100996750, 102724428, 112267897, 122539214
+content	valid_genes	PASS	Human/GO/Human_GO_bp_no_GO_iea_symbol.gmt	GOBP	0.25	1.97	43 of 16983 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C17orf99
+content	valid_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_UniProt.gmt	GOBP	0.0	1.97	0 of 17630 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_ensembl.gmt	GOBP	0.22	1.97	43 of 19582 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_entrezgene.gmt	GOBP	0.07	1.97	12 of 17048 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 100996750, 102724428, 112267897, 122539214
+content	valid_genes	PASS	Human/GO/Human_GO_bp_with_GO_iea_symbol.gmt	GOBP	0.3	1.97	53 of 17689 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C17orf99
+content	valid_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_UniProt.gmt	GOCC	0.0	2.26	0 of 18066 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_ensembl.gmt	GOCC	0.18	2.26	36 of 20202 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_entrezgene.gmt	GOCC	0.05	2.26	9 of 17548 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 102723971, 102724428, 105373297, 122539214
+content	valid_genes	PASS	Human/GO/Human_GO_cc_no_GO_iea_symbol.gmt	GOCC	0.26	2.26	48 of 18140 symbol IDs not valid (history median + 3 MAD), e.g. ACOT7L, BARGIN, C12orf54, C17orf99, C2orf74
+content	valid_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_UniProt.gmt	GOCC	0.0	2.26	0 of 19026 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_ensembl.gmt	GOCC	0.2	2.26	43 of 21088 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_entrezgene.gmt	GOCC	0.08	2.26	14 of 18295 entrezgene IDs not valid (history median + 3 MAD), e.g. 100288966, 100653049, 100996750, 102723971, 102724250
+content	valid_genes	PASS	Human/GO/Human_GO_cc_with_GO_iea_symbol.gmt	GOCC	0.41	2.26	79 of 19066 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C17orf99
+content	valid_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_UniProt.gmt	GOMF	0.0	2.17	0 of 17881 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_ensembl.gmt	GOMF	0.19	2.17	37 of 19934 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_entrezgene.gmt	GOMF	0.04	2.17	7 of 17489 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 102724428, 122539214, 124905359, 124905412
+content	valid_genes	PASS	Human/GO/Human_GO_mf_no_GO_iea_symbol.gmt	GOMF	0.28	2.17	51 of 17961 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C16orf87
+content	valid_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_UniProt.gmt	GOMF	0.0	2.17	0 of 18280 uniprot IDs not valid (history median + 3 MAD)
+content	valid_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_ensembl.gmt	GOMF	0.19	2.17	39 of 20280 ensembl IDs not valid (history median + 3 MAD), e.g. ENSG00000167774, ENSG00000173867, ENSG00000196826, ENSG00000213204, ENSG00000241962
+content	valid_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_entrezgene.gmt	GOMF	0.05	2.17	9 of 17797 entrezgene IDs not valid (history median + 3 MAD), e.g. 100653049, 102723971, 102724428, 122539214, 124905359
+content	valid_genes	PASS	Human/GO/Human_GO_mf_with_GO_iea_symbol.gmt	GOMF	0.33	2.17	60 of 18344 symbol IDs not valid (history median + 3 MAD), e.g. AATK, ACOT7L, BARGIN, C12orf54, C16orf87
+drift	unique_ids_change	PASS		GOBP no_GO_iea	-0.97	-1.47..0.53	12992 -> 12866 vs last release (2026-08-05 00:00:00)
+drift	unique_ids_change	PASS		GOBP with_GO_iea	-0.54	-1.66..0.69	13707 -> 13633 vs last release (2026-08-05 00:00:00)
+drift	unique_ids_change	PASS		GOCC no_GO_iea	0.2	-0.79..1.55	2005 -> 2009 vs last release (2026-08-05 00:00:00)
+drift	unique_ids_change	PASS		GOCC with_GO_iea	0.14	-0.95..1.59	2106 -> 2109 vs last release (2026-08-05 00:00:00)
+drift	unique_ids_change	PASS		GOMF no_GO_iea	-0.12	-1.31..2.83	5017 -> 5011 vs last release (2026-08-05 00:00:00)
+drift	unique_ids_change	PASS		GOMF with_GO_iea	0.37	-0.86..1.83	5171 -> 5190 vs last release (2026-08-05 00:00:00)
+drift	median_size_change	PASS		GOBP no_GO_iea	0.0	-1.00..1.00	6 -> 6 vs last release (2026-08-05 00:00:00)
+drift	median_size_change	PASS		GOBP with_GO_iea	0.0	-1.00..1.00	7 -> 7 vs last release (2026-08-05 00:00:00)
+drift	median_size_change	PASS		GOCC no_GO_iea	0.0	-1.00..1.00	6 -> 6 vs last release (2026-08-05 00:00:00)
+drift	median_size_change	PASS		GOCC with_GO_iea	0.0	-1.00..1.00	7 -> 7 vs last release (2026-08-05 00:00:00)
+drift	median_size_change	PASS		GOMF no_GO_iea	0.0	-1.00..1.00	3 -> 3 vs last release (2026-08-05 00:00:00)
+drift	median_size_change	PASS		GOMF with_GO_iea	0.0	-1.00..1.00	3 -> 3 vs last release (2026-08-05 00:00:00)

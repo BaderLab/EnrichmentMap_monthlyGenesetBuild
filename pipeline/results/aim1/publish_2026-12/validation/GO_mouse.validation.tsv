@@ -1,0 +1,62 @@
+level	check	status	file	source	value	limit	detail
+technical	expected_file	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt				
+technical	expected_file	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt				
+technical	three_fields	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt		0		
+technical	three_fields	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt		0		
+technical	name_format	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	no_empty_sets	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	no_duplicate_genes	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	unique_ids	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt		0		
+content	valid_genes	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt	GOBP	0.11	5.0	17 of 14980 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt	GOMF	0.11	5.0	17 of 15825 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GOALL_no_GO_iea_entrezgene.gmt	GOCC	0.11	5.0	17 of 15922 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt	GOBP	0.12	5.0	18 of 15481 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt	GOMF	0.11	5.0	18 of 16077 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GOALL_with_GO_iea_entrezgene.gmt	GOCC	0.11	5.0	18 of 16487 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GO_bp_no_GO_iea_entrezgene.gmt	GOBP	0.11	5.0	17 of 14980 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GO_bp_with_GO_iea_entrezgene.gmt	GOBP	0.12	5.0	18 of 15481 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GO_cc_no_GO_iea_entrezgene.gmt	GOCC	0.11	5.0	17 of 15922 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GO_cc_with_GO_iea_entrezgene.gmt	GOCC	0.11	5.0	18 of 16487 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GO_mf_no_GO_iea_entrezgene.gmt	GOMF	0.11	5.0	17 of 15825 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+content	valid_genes	PASS	Mouse/GO/Mouse_GO_mf_with_GO_iea_entrezgene.gmt	GOMF	0.11	5.0	18 of 16077 entrezgene IDs not valid (no history: fixed limit), e.g. Htd2-201, Pcdhgb7-201, Pcdhgb7-202, Pcdhgb7-203, Ptp4a1-218
+drift	history_available	WARN					no history given: drift not checked

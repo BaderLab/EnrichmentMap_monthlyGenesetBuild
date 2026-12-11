@@ -1,0 +1,7 @@
+fault	trials	detected	detection_pct
+duplicate_ids	20	20	100.0
+empty_set	20	20	100.0
+truncated	20	20	100.0
+reverted_symbols	20	20	100.0
+missing_source	20	20	100.0
+count_drop_30	20	20	100.0

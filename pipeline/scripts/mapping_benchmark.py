@@ -75,8 +75,9 @@ def uniprot_job(ids, frm, to, tax=None):
         url = f"https://rest.uniprot.org/idmapping/uniprotkb/results/stream/{job}?format=tsv&fields=accession"
         out = defaultdict(set)
         for line in S.get(url, timeout=300).text.splitlines()[1:]:
-            f, acc = line.split("\t")[:2]
-            out[f].add(acc)
+            parts = line.split("\t")
+            if len(parts) >= 2 and parts[1]:
+                out[parts[0]].add(parts[1])
         return out
     js = S.get(f"https://rest.uniprot.org/idmapping/stream/{job}", timeout=300).json()
     out = defaultdict(set)
@@ -94,7 +95,10 @@ def legacy_uniprot(accs):
 
 
 def legacy_symbol(symbols):
-    sym2acc = uniprot_job(list(symbols), "Gene_Name", "UniProtKB", tax="9606")
+    sym2acc = defaultdict(set)
+    for c in chunks(symbols, 2000):
+        for k, v in uniprot_job(c, "Gene_Name", "UniProtKB", tax="9606").items():
+            sym2acc[k] |= v
     accs = sorted(set().union(*sym2acc.values())) if sym2acc else []
     acc2gene = legacy_uniprot(accs)
     return {s: set().union(*(acc2gene.get(a, set()) for a in accs_)) for s, accs_ in sym2acc.items()}
