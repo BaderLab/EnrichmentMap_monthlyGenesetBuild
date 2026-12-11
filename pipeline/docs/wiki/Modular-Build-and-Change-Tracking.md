@@ -91,7 +91,7 @@ python -m pytest tests
 
 **Method:** I rebuilt GO gene sets from 17 archived GO releases (January 2021 to August 2026) with the legacy logic, counting the gene sets left after each step. I compared the counts with a reference that keeps only what GO itself defines: each branch's own, non-obsolete terms.
 
-![GO gene sets per release](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/go_funnel/go_genesets_over_time.png?raw=true)
+![GO gene sets per release](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/go_funnel/go_genesets_over_time.png?raw=true)
 
 **Result:** In every release, the legacy build's unique GO IDs (blue) track GO's own count (green) to within 0.31%.
 
@@ -105,11 +105,11 @@ python -m pytest tests
 
 This chart shows where in the processing the change happens:
 
-![Change per processing stage](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/go_funnel/go_stage_change.png?raw=true)
+![Change per processing stage](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/go_funnel/go_stage_change.png?raw=true)
 
 Annotations grew by 50%, but GO retired 13.6% of its live terms, so annotations now sit on fewer terms.
 
-Data: [`go_stage_change.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/go_funnel/go_stage_change.tsv), [`go_funnel_counts.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/go_funnel/go_funnel_counts.tsv)
+Data: [`go_stage_change.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/go_funnel/go_stage_change.tsv), [`go_funnel_counts.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/go_funnel/go_funnel_counts.tsv)
 
 ### 2. Duplicate GO IDs (issue #22)
 
@@ -117,7 +117,7 @@ Data: [`go_stage_change.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyG
 
 **Why it started in October 2021.** The code has done this since 2012. In May 2021, commit `f13239b` switched the ontology file from `gene_ontology.1_2.obo` to the full `go.obo`, which contains the cross-branch links. Those months fall in the archive gap, so October 2021 is the first published release that shows the duplicates.
 
-![Duplicate GO IDs](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/go_funnel/go_duplicates_over_time.png?raw=true)
+![Duplicate GO IDs](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/go_funnel/go_duplicates_over_time.png?raw=true)
 
 **Fix.** Running the **same legacy code with `go-basic.obo`** (the GO edition without cross-branch links) gives **0 duplicates in every release**. Its counts match the GO reference to within 15 gene sets. **Adopted in December 2026:** `create_genesets_release.sh` now downloads `go-basic.obo` instead of `go.obo` for human, mouse and rat, as agreed with Ruth.
 
@@ -141,7 +141,7 @@ Four methods were compared:
 
 **Test A: UniProt to Entrez** on all 19,776 UniProt accessions in the human GO annotation file, scored against HGNC.
 
-![UniProt mapping](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/mapping/mapping_uniprot.png?raw=true)
+![UniProt mapping](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/mapping/mapping_uniprot.png?raw=true)
 
 | Method | Coverage | Agrees with HGNC | One-to-many |
 |---|---|---|---|
@@ -150,9 +150,9 @@ Four methods were compared:
 | bridgedb | 94.2% | 93.9% | 1.3% |
 | gprofiler | 94.5% | 91.8% | 3.7% |
 
-**Test B: symbol to Entrez** on a labelled set of 200 symbols, 50 per category, saved as a regression test in [`symbol_testset.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/mapping/symbol_testset.tsv).
+**Test B: symbol to Entrez** on a labelled set of 200 symbols, 50 per category, saved as a regression test in [`symbol_testset.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/mapping/symbol_testset.tsv).
 
-![Symbol test set](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/mapping/mapping_symbol_testset.png?raw=true)
+![Symbol test set](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/mapping/mapping_symbol_testset.png?raw=true)
 
 | % correct | Unambiguous | Renamed (previous symbol) | Shared alias (should not guess) | Withdrawn (should not map) |
 |---|---|---|---|---|
@@ -171,7 +171,7 @@ Four methods were compared:
 
 Mouse and rat gene sets are converted from human with **HomoloGene**, which NCBI stopped updating in 2014. This test compares it with current **Ensembl Compara** orthologues, measured on human protein-coding genes. It also checks the woodchuck homology table from 2021.
 
-![Cross-species conversion](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/orthology/orthology.png?raw=true)
+![Cross-species conversion](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/orthology/orthology.png?raw=true)
 
 | | Mouse: HomoloGene | Mouse: Compara | Rat: HomoloGene | Rat: Compara |
 |---|---|---|---|---|
@@ -188,7 +188,7 @@ Out of 19,298 human protein-coding genes:
 
 So because HomoloGene is frozen, the mouse and rat conversions cover about 5 (mouse) and 10 (rat) percentage points fewer human genes than Compara would. It is slightly less often one-to-one, so the conversion needs a rule for genes with several orthologs.
 
-Data: [`orthology_summary.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/orthology/orthology_summary.tsv)
+Data: [`orthology_summary.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/orthology/orthology_summary.tsv)
 
 ### 5. Static sources and identifier decay
 
@@ -200,11 +200,11 @@ Every source in `sources.yaml` is classified each month:
 | **static** | content unchanged for 12 months | reuse the archived file; re-translate IDs only |
 | **unavailable** | download failed in 2 consecutive months | carry the last good version forward and alert maintainers |
 
-Any change of class is flagged `needs_review` for a maintainer to confirm. Current classes: [`source_status.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/status/source_status.tsv).
+Any change of class is flagged `needs_review` for a maintainer to confirm. Current classes: [`source_status.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/status/source_status.tsv).
 
 **Identifier decay** is the share of a static source's genes that no longer match an approved HGNC identifier, measured against HGNC monthly snapshots from 2021 to 2026.
 
-![Identifier decay](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/feature/reena-bugfixes/pipeline/results/aim2/status/decay.png?raw=true)
+![Identifier decay](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/status/decay.png?raw=true)
 
 | Source (frozen since) | ID type | Genes | Not current (Oct 2026) | After previous-symbol rescue |
 |---|---|---|---|---|

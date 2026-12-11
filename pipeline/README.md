@@ -33,6 +33,9 @@ python -m pytest tests          # GO module tests (toy ontology reproducing issu
   `--mode fixed` keeps each branch to its own non-obsolete terms (the reference for "what GO contains").
 - `scripts/compare_gmt.py`: per-gene-set Jaccard parity check between two GMT files.
 - `results/aim2/…`: tables (`.tsv`) and figures (`.png`) for each analysis.
+- `results/issue_verification/` (not in `master`, 30 MB): the recorded runs behind the issue #22–#53
+  checks are kept at tag `issue-verification-evidence-2026-11-30`. The scripts in
+  `scripts/issue_verification/` write a fresh copy.
 
 ## Findings so far (18 Nov 2026)
 
