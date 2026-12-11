@@ -1,0 +1,7 @@
+pair	before_file	after_file	before_lines	before_unique_ids	before_duplicate_ids	before_duplicates_differing_genes	after_lines	after_unique_ids	after_duplicate_ids	after_duplicates_differing_genes	ids_removed	ids_added	single_copy_ids_identical_genes	single_copy_ids_changed_genes	duplicated_ids_after_equals_one_copy	duplicated_ids_after_matches_no_copy	single_copy_name_or_description_changed
+pinned_master_no_GO_iea	Human_GOALL_no_GO_iea_November_30_2026_UniProt.gmt	Human_GOALL_no_GO_iea_November_30_2026_UniProt.gmt	21466	20184	1282	1210	20148	20148	0	0	36	0	18866	0	1282	0	0
+pinned_branch_no_GO_iea	Human_GOALL_no_GO_iea_November_30_2026_UniProt.gmt	Human_GOALL_no_GO_iea_November_30_2026_UniProt.gmt	21466	20184	1282	1210	20148	20148	0	0	36	0	18866	0	1282	0	0
+original_branch_no_GO_iea	Human_GOALL_no_GO_iea_November_30_2026_UniProt.gmt	Human_GOALL_no_GO_iea_November_30_2026_UniProt.gmt	21182	19908	1274	1202	19871	19871	0	0	37	0	18597	0	1274	0	0
+pinned_master_with_GO_iea	Human_GOALL_with_GO_iea_November_30_2026_UniProt.gmt	Human_GOALL_with_GO_iea_November_30_2026_UniProt.gmt	22433	21103	1330	1171	21102	21102	0	0	1	0	19772	0	1330	0	0
+pinned_branch_with_GO_iea	Human_GOALL_with_GO_iea_November_30_2026_UniProt.gmt	Human_GOALL_with_GO_iea_November_30_2026_UniProt.gmt	22433	21103	1330	1171	21102	21102	0	0	1	0	19772	0	1330	0	0
+original_branch_with_GO_iea	Human_GOALL_with_GO_iea_November_30_2026_UniProt.gmt	Human_GOALL_with_GO_iea_November_30_2026_UniProt.gmt	22224	20905	1319	1169	20901	20901	0	0	4	0	19582	0	1319	0	0

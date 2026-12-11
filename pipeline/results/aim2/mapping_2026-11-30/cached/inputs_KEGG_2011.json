@@ -1,0 +1,15 @@
+{
+  "probe": "KEGGprobe_symbol.gmt",
+  "probe_sha256": "7728aaf50b3e2c68cfb4749aef0eac99554f15f32a4161173dfa0a7f63d97a23",
+  "unique_ids": 5963,
+  "gmts": {
+    "July2011_Human_KEGG_symbol.gmt": "0d5a9d55ff93814719f6b1ece4db5e1a7913570610c5c09cd218e5b1b8e6f3bd"
+  },
+  "hgnc_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651",
+  "hgnc_date": "",
+  "versions": {
+    "uniprot_file": "UniProt 2026_04 HUMAN_9606_idmapping.dat (cached file)",
+    "bridgedb": "BridgeDb webservice, Ensembl 111 (build 2024-10-22)",
+    "ensembl116": "Ensembl 116 uniprot.tsv + entrez.tsv files"
+  }
+}

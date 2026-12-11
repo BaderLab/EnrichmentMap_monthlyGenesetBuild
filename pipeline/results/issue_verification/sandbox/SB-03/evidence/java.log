@@ -1,0 +1,328 @@
+toGSEA	--biopax biopax-level3.owl.modified.owl --outfile biopax-level3.owl_UniProt.gmt --id UniProt --speciescheck --source HumanCyc --species 9606	/sb/tool/November_30_2026/SRC/Humancyc
+translate	--gmt biopax-level3.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/Humancyc
+translate	--gmt biopax-level3.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/Humancyc
+translate	--gmt biopax-level3.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/Humancyc
+toGSEA	--biopax PW000001.owl --outfile PW000001.owl_UniProt.gmt --id UniProt --source Pathbank	/sb/tool/November_30_2026/SRC/Pathbank
+translate	--gmt PW000001.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/Pathbank
+translate	--gmt PW000001.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/Pathbank
+translate	--gmt PW000001.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/Pathbank
+translate	--gmt WikiPathways_Homo_sapiens_entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/WikiPathways
+translate	--gmt WikiPathways_Homo_sapiens_entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/WikiPathways
+translate	--gmt WikiPathways_Homo_sapiens_entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/WikiPathways
+translate	--gmt PFOCR_Homo_sapiens_entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/PFOCR
+translate	--gmt PFOCR_Homo_sapiens_entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/PFOCR
+translate	--gmt PFOCR_Homo_sapiens_entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/PFOCR
+toGSEA	--biopax NCI-Nature_Curated.bp3.owl --outfile NCI-Nature_Curated.bp3.owl_UniProt.gmt --id UniProt --speciescheck --source NCI_Nature --species 9606	/sb/tool/November_30_2026/SRC/NCI
+translate	--gmt NCI-Nature_Curated.bp3.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/NCI
+translate	--gmt NCI-Nature_Curated.bp3.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/NCI
+translate	--gmt NCI-Nature_Curated.bp3.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/NCI
+toGSEA	--biopax P00001.owl --outfile P00001.owl_UniProt.gmt --id UniProt --speciescheck --source Panther --species 9606	/sb/tool/November_30_2026/SRC/Panther
+toGSEA	--biopax P00002.owl --outfile P00002.owl_UniProt.gmt --id UniProt --speciescheck --source Panther --species 9606	/sb/tool/November_30_2026/SRC/Panther
+translate	--gmt P00001.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/Panther
+translate	--gmt P00001.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/Panther
+translate	--gmt P00001.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/Panther
+translate	--gmt P00002.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/Panther
+translate	--gmt P00002.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/Panther
+translate	--gmt P00002.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/Panther
+toGSEA	--biopax NetPath_1.owl.modified.owl --outfile NetPath_1.owl_ncbigene.gmt --id ncbi gene --speciescheck --source NetPath --species 9606	/sb/tool/November_30_2026/SRC/NetPath
+toGSEA	--biopax NetPath_2.owl.modified.owl --outfile NetPath_2.owl_ncbigene.gmt --id ncbi gene --speciescheck --source NetPath --species 9606	/sb/tool/November_30_2026/SRC/NetPath
+translate	--gmt NetPath_1.owl_entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/NetPath
+translate	--gmt NetPath_1.owl_entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/NetPath
+translate	--gmt NetPath_1.owl_entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/NetPath
+translate	--gmt NetPath_2.owl_entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/NetPath
+translate	--gmt NetPath_2.owl_entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/NetPath
+translate	--gmt NetPath_2.owl_entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/NetPath
+toGSEA	--biopax Homosapiens.owl --outfile Homosapiens.owl_UniProt.gmt --id UniProt --speciescheck --source Reactome --species 9606	/sb/tool/November_30_2026/SRC/Reactome
+translate	--gmt Homosapiens.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/Reactome
+translate	--gmt Homosapiens.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/Reactome
+translate	--gmt Homosapiens.owl_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/Reactome
+createHPO	--annotfile genes_to_phenotype.txt --obofile human-phenotype-ontology.obo --outfile Human_DiseasePhenotypes_entrezgene.gmt	/sb/tool/November_30_2026/SRC/DiseasePhenotypes
+translate	--gmt Human_DiseasePhenotypes_entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/DiseasePhenotypes
+translate	--gmt Human_DiseasePhenotypes_entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/DiseasePhenotypes
+translate	--gmt Human_DiseasePhenotypes_entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/DiseasePhenotypes
+translate	--gmt Human_DrugBank_all_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_all_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_all_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_approved_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_approved_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_approved_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_experimental_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_experimental_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_experimental_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_illicit_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_illicit_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_illicit_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_nutraceutical_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_nutraceutical_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_nutraceutical_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_withdrawn_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_withdrawn_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/DrugBank
+translate	--gmt Human_DrugBank_withdrawn_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/DrugBank
+toGSEA	--biopax Wnt.owl_updated_v1.owl --outfile Wnt.owl_updated_v1.owl_Entrezgene.gmt --id Entrez gene --speciescheck --source IOB --species 9606	/sb/tool/November_30_2026/SRC/IOB
+translate	--gmt Wnt.owl_updated_v1.owl_Entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/IOB
+translate	--gmt Wnt.owl_updated_v1.owl_Entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/IOB
+translate	--gmt Wnt.owl_updated_v1.owl_Entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/IOB
+translate	--gmt July2011_Human_KEGG_symbol.gmt --organism 9606 --oldID symbol --newID UniProt	/sb/tool/November_30_2026/SRC/KEGG
+translate	--gmt July2011_Human_KEGG_symbol.gmt --organism 9606 --oldID symbol --newID entrezgene	/sb/tool/November_30_2026/SRC/KEGG
+translate	--gmt July2011_Human_KEGG_symbol.gmt --organism 9606 --oldID symbol --newID ensembl	/sb/tool/November_30_2026/SRC/KEGG
+translate	--gmt c3.mir.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/mirs
+translate	--gmt c3.mir.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/mirs
+translate	--gmt c3.mir.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/mirs
+translate	--gmt h.all.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/msigdb_hall
+translate	--gmt h.all.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/msigdb_hall
+translate	--gmt h.all.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/msigdb_hall
+translate	--gmt c2.cp.cpfiltered.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/msigdb_path
+translate	--gmt c2.cp.cpfiltered.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/msigdb_path
+translate	--gmt c2.cp.cpfiltered.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/msigdb_path
+translate	--gmt c3.tft.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC/tf
+translate	--gmt c3.tft.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC/tf
+translate	--gmt c3.tft.v2026.1.entrezgene.gmt --organism 9606 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC/tf
+createGo	--organism 9606 --branch bp --gaffile gene_association.goa_human --obofile /sb/tool/November_30_2026/SRC/GO/go.obo	/sb/tool/November_30_2026/SRC/GO
+createGo	--organism 9606 --branch bp --gaffile gene_association.goa_human --obofile /sb/tool/November_30_2026/SRC/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC/GO
+createGo	--organism 9606 --branch mf --gaffile gene_association.goa_human --obofile /sb/tool/November_30_2026/SRC/GO/go.obo	/sb/tool/November_30_2026/SRC/GO
+createGo	--organism 9606 --branch mf --gaffile gene_association.goa_human --obofile /sb/tool/November_30_2026/SRC/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC/GO
+createGo	--organism 9606 --branch cc --gaffile gene_association.goa_human --obofile /sb/tool/November_30_2026/SRC/GO/go.obo	/sb/tool/November_30_2026/SRC/GO
+createGo	--organism 9606 --branch cc --gaffile gene_association.goa_human --obofile /sb/tool/November_30_2026/SRC/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_bp_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_bp_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_bp_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_bp_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_bp_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_bp_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_cc_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_cc_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_cc_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_cc_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_cc_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_cc_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_mf_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_mf_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_mf_no_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_mf_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_mf_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt Human_GO_mf_with_GO_iea_UniProt.gmt --organism 9606 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC/GO
+translate	--gmt WikiPathways_Mus_musculus_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/WikiPathways
+translate	--gmt WikiPathways_Mus_musculus_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/WikiPathways
+translate	--gmt WikiPathways_Mus_musculus_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/WikiPathways
+translate	--gmt PFOCR_Mus_musculus_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/PFOCR
+translate	--gmt PFOCR_Mus_musculus_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/PFOCR
+translate	--gmt PFOCR_Mus_musculus_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/PFOCR
+createGo	--organism 10090 --branch bp --gaffile gene_association.mgi --obofile /sb/tool/November_30_2026/SRC/GO/go.obo	/sb/tool/November_30_2026/SRC_Mouse/GO
+createGo	--organism 10090 --branch bp --gaffile gene_association.mgi --obofile /sb/tool/November_30_2026/SRC/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC_Mouse/GO
+createGo	--organism 10090 --branch mf --gaffile gene_association.mgi --obofile /sb/tool/November_30_2026/SRC/GO/go.obo	/sb/tool/November_30_2026/SRC_Mouse/GO
+createGo	--organism 10090 --branch mf --gaffile gene_association.mgi --obofile /sb/tool/November_30_2026/SRC/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC_Mouse/GO
+createGo	--organism 10090 --branch cc --gaffile gene_association.mgi --obofile /sb/tool/November_30_2026/SRC/GO/go.obo	/sb/tool/November_30_2026/SRC_Mouse/GO
+createGo	--organism 10090 --branch cc --gaffile gene_association.mgi --obofile /sb/tool/November_30_2026/SRC/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_bp_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_bp_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_bp_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_bp_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_bp_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_bp_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_cc_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_cc_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_cc_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_cc_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_cc_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_cc_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_mf_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_mf_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_mf_no_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_mf_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_mf_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Mouse/GO
+translate	--gmt MOUSE_GO_mf_with_GO_iea_UniProt.gmt --organism 10090 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/GO
+convertGeneSets	--gmt Human_DrugBank_all_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_DrugBank_all_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_approved_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_DrugBank_approved_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_experimental_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_DrugBank_experimental_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_illicit_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_DrugBank_illicit_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_nutraceutical_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_DrugBank_nutraceutical_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_withdrawn_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_DrugBank_withdrawn_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_HumanCyc_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_HumanCyc_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_IOB_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_IOB_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_MSigdb_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_MSigdb_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_NCI_Nature_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_NCI_Nature_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_NetPath_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_NetPath_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_Panther_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_Panther_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_Pathbank_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_Pathbank_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+convertGeneSets	--gmt Human_Reactome_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10090 --outfile Mouse_Human_Reactome_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_all_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_all_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_all_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_approved_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_approved_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_approved_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_experimental_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_experimental_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_experimental_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_illicit_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_illicit_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_illicit_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_withdrawn_entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_withdrawn_entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_DrugBank_withdrawn_entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_IOB_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_IOB_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_IOB_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Panther_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Panther_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Panther_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Reactome_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Reactome_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+translate	--gmt Mouse_Human_Reactome_November_30_2026_Entrezgene.gmt --organism 10090 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Mouse/ToBeConverted
+toGSEA	--biopax Rattus_norvegicus.owl --outfile Rattus_norvegicus.owl_UniProt.gmt --id UniProt --speciescheck --source Reactome --species 10116	/sb/tool/November_30_2026/SRC_Rat/Reactome
+translate	--gmt Rattus_norvegicus.owl_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/Reactome
+translate	--gmt Rattus_norvegicus.owl_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/Reactome
+translate	--gmt Rattus_norvegicus.owl_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/Reactome
+translate	--gmt WikiPathways_Rattus_norvegicus_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/WikiPathways
+translate	--gmt WikiPathways_Rattus_norvegicus_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/WikiPathways
+translate	--gmt WikiPathways_Rattus_norvegicus_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/WikiPathways
+createGo	--organism 10116 --branch bp --gaffile gene_association.rgd --obofile /sb/tool/November_30_2026/SRC_Rat/GO/go.obo	/sb/tool/November_30_2026/SRC_Rat/GO
+createGo	--organism 10116 --branch bp --gaffile gene_association.rgd --obofile /sb/tool/November_30_2026/SRC_Rat/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC_Rat/GO
+createGo	--organism 10116 --branch mf --gaffile gene_association.rgd --obofile /sb/tool/November_30_2026/SRC_Rat/GO/go.obo	/sb/tool/November_30_2026/SRC_Rat/GO
+createGo	--organism 10116 --branch mf --gaffile gene_association.rgd --obofile /sb/tool/November_30_2026/SRC_Rat/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC_Rat/GO
+createGo	--organism 10116 --branch cc --gaffile gene_association.rgd --obofile /sb/tool/November_30_2026/SRC_Rat/GO/go.obo	/sb/tool/November_30_2026/SRC_Rat/GO
+createGo	--organism 10116 --branch cc --gaffile gene_association.rgd --obofile /sb/tool/November_30_2026/SRC_Rat/GO/go.obo --exclude	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_bp_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_bp_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_bp_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_bp_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_bp_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_bp_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_cc_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_cc_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_cc_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_cc_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_cc_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_cc_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_mf_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_mf_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_mf_no_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_mf_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID symbol	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_mf_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID entrezgene	/sb/tool/November_30_2026/SRC_Rat/GO
+translate	--gmt RAT_GO_mf_with_GO_iea_UniProt.gmt --organism 10116 --oldID UniProt --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/GO
+convertGeneSets	--gmt Human_DrugBank_all_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_DrugBank_all_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_approved_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_DrugBank_approved_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_experimental_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_DrugBank_experimental_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_illicit_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_DrugBank_illicit_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_nutraceutical_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_DrugBank_nutraceutical_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_withdrawn_entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_DrugBank_withdrawn_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_HumanCyc_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_HumanCyc_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_IOB_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_IOB_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_MSigdb_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_MSigdb_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_NCI_Nature_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_NCI_Nature_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_NetPath_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_NetPath_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_Panther_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_Panther_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_Pathbank_November_30_2026_Entrezgene.gmt --homology /sb/tool/testFiles/homologene.data --newtaxid 10116 --outfile Rat_Human_Pathbank_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_all_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_all_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_all_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_approved_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_approved_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_approved_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_experimental_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_experimental_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_experimental_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_illicit_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_illicit_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_illicit_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_withdrawn_entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_withdrawn_entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_DrugBank_withdrawn_entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_IOB_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_IOB_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_IOB_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Panther_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Panther_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Panther_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID symbol	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID UniProt	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+translate	--gmt Rat_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 10116 --oldID entrezgene --newID ensembl	/sb/tool/November_30_2026/SRC_Rat/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_all_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_DrugBank_all_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_approved_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_DrugBank_approved_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_experimental_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_DrugBank_experimental_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_illicit_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_DrugBank_illicit_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_nutraceutical_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_DrugBank_nutraceutical_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_DrugBank_withdrawn_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_DrugBank_withdrawn_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GOALL_no_GO_iea_November_30_2026_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GOALL_no_GO_iea_November_30_2026_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GOALL_with_GO_iea_November_30_2026_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GOALL_with_GO_iea_November_30_2026_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GO_bp_no_GO_iea_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GO_bp_no_GO_iea_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GO_bp_with_GO_iea_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GO_bp_with_GO_iea_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GO_cc_no_GO_iea_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GO_cc_no_GO_iea_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GO_cc_with_GO_iea_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GO_cc_with_GO_iea_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GO_mf_no_GO_iea_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GO_mf_no_GO_iea_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_GO_mf_with_GO_iea_entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_GO_mf_with_GO_iea_entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_HumanCyc_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_HumanCyc_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_IOB_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_IOB_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_MSigdb_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_MSigdb_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_NCI_Nature_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_NCI_Nature_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_NetPath_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_NetPath_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_Panther_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_Panther_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_Pathbank_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_Pathbank_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_Reactome_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_Reactome_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+convertGeneSets	--gmt Human_WikiPathways_November_30_2026_Entrezgene.gmt --homology /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv --newtaxid 9995 --outfile Woodchuck_Human_WikiPathways_November_30_2026_Entrezgene.gmt	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_DrugBank_all_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_DrugBank_approved_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_DrugBank_experimental_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_DrugBank_illicit_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_DrugBank_nutraceutical_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_DrugBank_withdrawn_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GOALL_no_GO_iea_November_30_2026_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GOALL_with_GO_iea_November_30_2026_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GO_bp_no_GO_iea_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GO_bp_with_GO_iea_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GO_cc_no_GO_iea_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GO_cc_with_GO_iea_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GO_mf_no_GO_iea_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_GO_mf_with_GO_iea_entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_Hallmark_MSigdb_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_HumanCyc_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_IOB_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_MSigdb_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_NCI_Nature_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_NetPath_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_Panther_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_Pathbank_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_Reactome_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted
+translate	--gmt Woodchuck_Human_WikiPathways_November_30_2026_Entrezgene.gmt --organism 9995 --oldID entrezgene --newID symbol --idconversionfile /sb/tool/woodchuck_gmt_conversion/homologroupHumanWoodchuck_May29_2021_addedcol.tsv	/sb/tool/November_30_2026/SRC_Woodchuck/ToBeConverted

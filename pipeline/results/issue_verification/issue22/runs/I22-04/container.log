@@ -1,0 +1,17 @@
+[cached GO inputs: /inputs/goa_human.gaf.gz /inputs/go-basic.obo]
+mode=cached
+stop_after_createGo=1
+legacy_repo=/legacy
+cached_gaf=/inputs/goa_human.gaf.gz
+cached_obo=/inputs/go-basic.obo
+started=2026-11-30T14:56:24Z
+release_script_sha256=db91b6bcaa39273f1272fb190f0d5a195463aa2784782183f4529d0c3c3ea187
+functions_sha256=982d4c8a5ced364029c1e8b730b8cbe0b6b92a23c230e8b4f462c22c934b9b36
+go_block_sha256=73aa6d41a41108c8730ea89ec6df90e074602a6dc4f3d4e0afafd870c1ab2996
+jar_sha256=e86de0d6d6eade51668a7ede2745a989cec02ab063721dcfb551c00856b0a873
+harness_sha256=6e74c86f8a7eb811774074574ecdc10a6bfdd42ff4726da99d1dd3c4cd0cc215
+git_commit=11c38c77f78e4fa883e880f910ea48665d0560f2
+java=openjdk version "11.0.27" 2025-04-15
+finished=2026-11-30T14:57:03Z
+runtime_seconds=36
+exit_status=0

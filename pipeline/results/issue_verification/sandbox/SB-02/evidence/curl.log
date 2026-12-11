@@ -1,0 +1,54 @@
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://pathbank.org/downloads/pathbank_primary_biopax.zip	/sb/tool/November_30_2026/SRC/Pathbank/pathbank_primary_biopax.zip	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	s 	https://data.wikipathways.org/current/gmt/	-	-
+GET	LSfs 	https://data.wikipathways.org/current/gmt//wikipathways-20261010-gmt-Homo_sapiens.gmt	/sb/tool/November_30_2026/SRC/WikiPathways/WikiPathways_Homo_sapiens_entrezgene.gmt	-
+GET	Is 	https://data.wikipathways.org/current/gmt//wikipathways-20261010-gmt-Homo_sapiens.gmt	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	s 	https://data.wikipathways.org/pfocr/current/	-	-
+GET	LSfs 	https://data.wikipathways.org/pfocr/current//pfocr-20250701-gmt-Homo_sapiens.gmt	/sb/tool/November_30_2026/SRC/PFOCR/PFOCR_Homo_sapiens_entrezgene.gmt	-
+GET	Is 	https://data.wikipathways.org/pfocr/current//pfocr-20250701-gmt-Homo_sapiens.gmt	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://data.pantherdb.org/ftp/pathway/current_release//BioPAX.tar.gz	/sb/tool/November_30_2026/SRC/Panther/BioPAX.tar.gz	-
+GET	Is 	https://data.pantherdb.org/ftp/pathway/current_release//BioPAX.tar.gz	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	Sfs 	https://reactome.org/ContentService/data/database/version	-	-
+GET	LSfs 	https://download.reactome.org/95/biopax.zip	/sb/tool/November_30_2026/SRC/Reactome/biopax.zip	-
+GET	Is 	https://download.reactome.org/95/biopax.zip	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://github.com/obophenotype/human-phenotype-ontology/releases/latest/download/genes_to_phenotype.txt	/sb/tool/November_30_2026/SRC/DiseasePhenotypes/genes_to_phenotype.txt	-
+GET	Is 	https://github.com/obophenotype/human-phenotype-ontology/releases/latest/download/genes_to_phenotype.txt	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://raw.github<REDACTED>content.com/obophenotype/human-phenotype-ontology/master/hp.obo	/sb/tool/November_30_2026/SRC/DiseasePhenotypes/human-phenotype-ontology.obo	-
+GET	Is 	https://raw.github<REDACTED>content.com/obophenotype/human-phenotype-ontology/master/hp.obo	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/HUMAN//goa_human.gaf.gz	/sb/tool/November_30_2026/SRC/GO/gene_association.goa_human.gz	-
+GET	Is 	ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/HUMAN//goa_human.gaf.gz	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://current.geneontology.org/ontology/go.obo	/sb/tool/November_30_2026/SRC/GO/go.obo	-
+GET	Is 	https://current.geneontology.org/ontology/go.obo	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	s 	https://data.wikipathways.org/current/gmt/	-	-
+GET	LSfs 	https://data.wikipathways.org/current/gmt//wikipathways-20261010-gmt-Mus_musculus.gmt	/sb/tool/November_30_2026/SRC_Mouse/WikiPathways/WikiPathways_Mus_musculus_entrezgene.gmt	-
+GET	Is 	https://data.wikipathways.org/current/gmt//wikipathways-20261010-gmt-Mus_musculus.gmt	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	s 	https://data.wikipathways.org/pfocr/current/	-	-
+GET	LSfs 	https://data.wikipathways.org/pfocr/current//pfocr-20250701-gmt-Homo_sapiens.gmt	/sb/tool/November_30_2026/SRC_Mouse/PFOCR/PFOCR_Mus_musculus_entrezgene.gmt	-
+GET	Is 	https://data.wikipathways.org/pfocr/current//pfocr-20250701-gmt-Homo_sapiens.gmt	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/MOUSE/goa_mouse.gaf.gz	/sb/tool/November_30_2026/SRC_Mouse/GO/gene_association.mgi.gz	-
+GET	Is 	ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/MOUSE/goa_mouse.gaf.gz	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	s 	https://data.wikipathways.org/current/gmt/	-	-
+GET	LSfs 	https://data.wikipathways.org/current/gmt//wikipathways-20261010-gmt-Rattus_norvegicus.gmt	/sb/tool/November_30_2026/SRC_Rat/WikiPathways/WikiPathways_Rattus_norvegicus_entrezgene.gmt	-
+GET	Is 	https://data.wikipathways.org/current/gmt//wikipathways-20261010-gmt-Rattus_norvegicus.gmt	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/RAT/goa_rat.gaf.gz	/sb/tool/November_30_2026/SRC_Rat/GO/gene_association.rgd.gz	-
+GET	Is 	ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/RAT/goa_rat.gaf.gz	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+GET	LSfs 	https://current.geneontology.org/ontology/go.obo	/sb/tool/November_30_2026/SRC_Rat/GO/go.obo	-
+GET	Is 	https://current.geneontology.org/ontology/go.obo	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-
+POST	 	https://hooks.slack.test/services/T000/B000/XXXX	-	-

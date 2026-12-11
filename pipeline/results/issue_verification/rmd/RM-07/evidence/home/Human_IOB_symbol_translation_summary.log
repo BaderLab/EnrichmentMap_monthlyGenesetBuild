@@ -1,0 +1,22 @@
+File name:	Wnt.owl_Entrezgene.gmt
+original Identifier	entrezgene
+ID translated to	symbol
+Total number of genes in the file:	63
+total Number of genes in file successfully converted:	61
+total Number Identifiers unable to map	2
+Percentage ids not translated	3.175%
+Total annotations in the file	189
+Total Untranslated annotations	0
+Percentage annotations not translated	0%
+===================================
+File name:	Notch.owl_Entrezgene.gmt
+original Identifier	entrezgene
+ID translated to	symbol
+Total number of genes in the file:	122
+total Number of genes in file successfully converted:	120
+total Number Identifiers unable to map	2
+Percentage ids not translated	1.639%
+Total annotations in the file	366
+Total Untranslated annotations	3
+Percentage annotations not translated	0.82%
+===================================

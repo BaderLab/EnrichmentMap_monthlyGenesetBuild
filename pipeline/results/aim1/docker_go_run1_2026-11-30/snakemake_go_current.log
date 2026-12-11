@@ -1,0 +1,44 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-11-30 13:38:16
+  Workflow ID: 442242d5-d8d8-462d-89a8-6600fb9bfd05
+  Platform: Linux-6.8.0-106-generic-x86_64-with-glibc2.41
+  Host: ab60906a723a
+  User: root
+  Snakemake version: 9.27.2
+  Python version: 3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]
+  Command: /usr/local/bin/snakemake build/2026-11/GO_human/counts.tsv -c2 --rerun-triggers mtime
+  Snakefile: /code/pipeline/Snakefile
+  Base directory: /code/pipeline
+  Run directory: /code/pipeline
+  Working directory: /code/pipeline
+  Config file(s): ['config.yaml']
+  Config MD5: unavailable
+
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Job stats:
+job           count
+----------  -------
+go_current        1
+total             1
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon Nov 30 13:38:17 2026]
+localrule go_current:
+    input: raw/GO_human/2026-11/gaf.download, raw/GO_human/2026-11/obo.download
+    output: build/2026-11/GO_human/counts.tsv
+    jobid: 0
+    reason: Missing output files: build/2026-11/GO_human/counts.tsv
+    resources: tmpdir=/tmp
+[Mon Nov 30 13:38:28 2026]
+Finished jobid: 0 (Rule: go_current)
+1 of 1 steps (100%) done
+Complete log(s): /code/pipeline/.snakemake/log/2026-11-30T133816.916754.snakemake.log
+Elapsed time: 0:00:11.810069

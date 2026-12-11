@@ -1,0 +1,15 @@
+case	unreachable
+r_version	R version 4.1.2 (2021-11-01)
+site_block_lines	60-148 of test_geneset_tracking.R
+render_seconds	1
+render_error	Could not read the list of releases from https://download.baderlab.org/EM_Genesets/
+warnings	none
+blank_png_bytes	444
+figures	none
+in_report:Overall_geneset_stats.png	FALSE
+in_report:Pathway_identifier_stats.png	FALSE
+in_report:Drugbank_identifier_stats.png	FALSE
+in_report:Mir_identifier_stats.png	FALSE
+in_report:Disease_identifier_stats.png	FALSE
+downloaded_logs	none
+ssl_verify_off_in_rmd	FALSE

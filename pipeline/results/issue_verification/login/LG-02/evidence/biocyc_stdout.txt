@@ -1,0 +1,4 @@
+[Downloading current BioCyc data - for species human]
+curl https://brg-files.ai.sri.com/subscription/dist/flatfiles-52983746/tier1-tier2-biopax.tar.gz -o /tmp/out/human.tar.gz 
+curl: (22) The requested URL returned error: 404
+ERROR: BioCyc download failed

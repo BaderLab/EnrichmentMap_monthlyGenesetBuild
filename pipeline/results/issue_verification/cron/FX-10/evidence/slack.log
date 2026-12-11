@@ -1,0 +1,1 @@
+HEADERS=Content-type: application/json	DATA={"text":"Geneset Stats build FAILED for at least one species - see November_2026_geneset_summary.log"}

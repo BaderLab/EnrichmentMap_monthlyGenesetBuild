@@ -1,6 +1,15 @@
 FROM adoptopenjdk/openjdk11:latest
 #FROM ubuntu:18.04
 
+# Optional Ubuntu mirror, for networks that block archive.ubuntu.com, e.g.
+#   docker build --build-arg UBUNTU_MIRROR=http://mirror.csclub.uwaterloo.ca/ubuntu ...
+# Left empty (the default), the image uses the stock Ubuntu mirrors as before.
+ARG UBUNTU_MIRROR=
+RUN if [ -n "$UBUNTU_MIRROR" ]; then \
+      sed -i -e "s|http://archive.ubuntu.com/ubuntu|$UBUNTU_MIRROR|g" \
+             -e "s|http://security.ubuntu.com/ubuntu|$UBUNTU_MIRROR|g" /etc/apt/sources.list ; \
+    fi
+
 # Install requirement (wget)
 RUN apt-get update && apt-get install -y wget
 
@@ -46,7 +55,8 @@ RUN apt-get update \
 #install ant
 ENV ANT_VERSION 1.10.12
 RUN cd && \
-    wget -q https://dlcdn.apache.org//ant/binaries/apache-ant-${ANT_VERSION}-bin.tar.gz && \
+    # archive.apache.org keeps every release; dlcdn only keeps the newest (1.10.12 there is a 404)
+    wget -q https://archive.apache.org/dist/ant/binaries/apache-ant-${ANT_VERSION}-bin.tar.gz && \
     tar -xzf apache-ant-${ANT_VERSION}-bin.tar.gz && \
     mv apache-ant-${ANT_VERSION} /opt/ant && \
     rm apache-ant-${ANT_VERSION}-bin.tar.gz
@@ -74,6 +84,8 @@ RUN cpanm CPAN::Meta \
  
 #set up to run the docker entry script on start up - compile the jar 
 COPY docker-entrypoint.sh /usr/local/bin/
+# git checkouts do not always keep the executable bit; without it the container cannot start
+RUN chmod 755 /usr/local/bin/docker-entrypoint.sh
 RUN ln -s usr/local/bin/docker-entrypoint.sh / # backwards compat
 ENTRYPOINT ["docker-entrypoint.sh"]
 

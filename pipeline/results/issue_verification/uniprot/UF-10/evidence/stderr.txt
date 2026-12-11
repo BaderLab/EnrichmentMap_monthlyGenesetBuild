@@ -1,0 +1,1 @@
+Something is wrong with the uniprot web service: java.lang.Exception: Uniprot did not return a job id (HTTP status 500): {"messages": ["Internal server error"]}

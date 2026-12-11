@@ -1,0 +1,18 @@
+Buildfile: /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/GeneSetTools.xml
+
+compile.module.genesettools.production:
+    [mkdir] Created dir: /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/classes
+    [javac] /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/GeneSetTools.xml:121: warning: 'includeantruntime' was not set, defaulting to build.sysclasspath=last; set to false for repeatable builds
+    [javac] Compiling 27 source files to /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/classes
+    [javac] Note: /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/src/BulkGSEAConverter.java uses or overrides a deprecated API.
+    [javac] Note: Recompile with -Xlint:deprecation for details.
+    [javac] Note: Some input files use unchecked or unsafe operations.
+    [javac] Note: Recompile with -Xlint:unchecked for details.
+
+jars:
+      [jar] Building jar: /home/geneset-cron/EnrichmentMap_monthlyGenesetBuild/GeneSetTools/GenesetTools.jar
+
+BUILD SUCCESSFUL
+Total time: 7 seconds
+container command ran
+command_exit=0

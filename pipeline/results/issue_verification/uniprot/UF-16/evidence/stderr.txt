@@ -1,0 +1,10 @@
+"--no-such-option" is not a valid option
+ --gmt VAL              : name of gmt file to convert
+ --idconversionfile VAL : file containing the id mapping from genemania flat
+                          file (extracted from ensembl)
+ --ncbiIDfile VAL       : file containing the id mapping from ncbi ftp site
+                          (filtered by taxon)
+ --newID VAL            : id to convert the gmt file to
+ --oldID VAL            : id currently used in the gmt file
+ --organism N           : taxonomy id of organism
+ --uniprotIDfile VAL    : file containing the id mapping from uniprot ftp site

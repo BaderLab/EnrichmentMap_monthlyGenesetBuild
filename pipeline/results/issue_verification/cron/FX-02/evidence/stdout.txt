@@ -1,0 +1,2 @@
+ERROR: Mouse summary failed, README not updated (see processing_output_Mouse_November_2026.txt)
+ERROR: Rat summary failed, README not updated (see processing_output_Rat_November_2026.txt)

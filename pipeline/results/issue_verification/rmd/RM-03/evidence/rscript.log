@@ -1,0 +1,22 @@
+[1] TRUE
+[1] TRUE
+[safe_getURL] https://download.baderlab.org/EM_Genesets/NAHuman/ -> ERROR: Failed to connect to download.baderlab.org port 443: Connection refused
+[safe_getURL] https://download.baderlab.org/EM_Genesets/Human/ -> ERROR: Failed to connect to download.baderlab.org port 443: Connection refused
+Quitting from lines 410-453 (Geneset_tracking.Rmd) 
+png 
+  3 
+case	unreachable
+r_version	R version 4.1.2 (2021-11-01)
+site_block_lines	60-148 of test_geneset_tracking.R
+render_seconds	1.2
+render_error	object 'num_sets' not found
+warnings	none
+blank_png_bytes	444
+figures	Overall_geneset_stats.png=0
+in_report:Overall_geneset_stats.png	FALSE
+in_report:Pathway_identifier_stats.png	FALSE
+in_report:Drugbank_identifier_stats.png	FALSE
+in_report:Mir_identifier_stats.png	FALSE
+in_report:Disease_identifier_stats.png	FALSE
+downloaded_logs	none
+ssl_verify_off_in_rmd	TRUE

@@ -1,0 +1,8 @@
+Filename	Original Identifier	ID translated	Total #genes	 #genes translated	#genes missing	 percent not translated	 Total Annotations	 Annotations not translated 	 percent annot not translated
+
+WikiPathways_Homo_sapiens_entrezgene.gmt	entrezgene	symbol	8579	8574	5	1%	25737	622	2%	
+	Human_GO_bp_with_GO_iea_UniProt.gmt	entrezgene	symbol	17100	17095	5	1%	51300	855	2%	
+	Human_GO_bp_no_GO_iea_UniProt.gmt	entrezgene	symbol	16150	16145	5	1%	48450	760	2%	
+	Human_GO_mf_with_GO_iea_UniProt.gmt	entrezgene	symbol	15200	15195	5	1%	45600	665	2%	
+	Human_GO_cc_with_GO_iea_UniProt.gmt	entrezgene	symbol	14250	14245	5	1%	42750	570	2%	
+	Homosapiens.owl_UniProt.gmt	entrezgene	symbol	11070	11065	5	1%	33210	3811	2%	
