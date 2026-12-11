@@ -1,6 +1,6 @@
 # Modular Build and Change Tracking
 
-*Status as of 18 November 2026. Code lives in [`pipeline/`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/tree/feature/reena-bugfixes/pipeline) on the `feature/reena-bugfixes` branch.*
+*Status as of 11 December 2026. Code lives in [`pipeline/`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/tree/master/pipeline).*
 
 This page covers the new Snakemake workflow that runs next to the legacy monthly build (`GeneSetTools/create_genesets_release.sh`), and what it shows about how the gene sets have changed since 2021.
 
@@ -20,9 +20,15 @@ This page covers the new Snakemake workflow that runs next to the legacy monthly
    - [Cross-species conversion](#4-cross-species-conversion)
    - [Static sources and identifier decay](#5-static-sources-and-identifier-decay)
    - [Failure isolation](#6-failure-isolation)
-5. [Recommendations](#recommendations)
-6. [Still to do](#still-to-do)
-7. [Caveats](#caveats)
+   - [Mapping per source](#7-identifier-mapping-per-source)
+   - [Release checks (Aim 3.1)](#8-release-checks-aim-31)
+   - [Fault injection (Aim 3.2)](#9-fault-injection-aim-32)
+   - [Publishing, carry-forward and manifests (Aims 1.2, 1.3)](#10-publishing-carry-forward-and-manifests-aims-12-13)
+   - [Biological validation (Aim 3.3)](#11-biological-validation-aim-33)
+5. [Scope](#scope)
+6. [Recommendations](#recommendations)
+7. [Still to do](#still-to-do)
+8. [Caveats](#caveats)
 
 ---
 
@@ -37,7 +43,7 @@ The new workflow:
 - records a **SHA-256 checksum, URL, download time and `Last-Modified` date** for every downloaded file;
 - reads every source from one registry file, `sources.yaml`.
 
-It doesn't replace the legacy build yet. GO is the first source fully ported (see [Still to do](#still-to-do)).
+It runs next to the legacy build, which stays the production build (see [Scope](#scope)). GO is fully ported: built, translated, converted to mouse and rat, checked, and published with a manifest per file.
 
 ## How it is organised
 
@@ -55,8 +61,17 @@ pipeline/
     go_funnel_report.py     Aim 2.2
     release_history.py      Aim 2.2 (Bader Lab archive)
     source_status.py        Aim 2.3
-  tests/test_go_build.py
-  results/aim2/         tables (.tsv) and figures (.png)
+    mapping_by_source.py    Aim 2.1, per source
+    validate_release.py     Aim 3.1: technical, content and drift checks of any folder of GMT files
+    inject_faults.py        Aim 3.2: six fault types, detection rates
+    false_alarms.py         Aim 3.2: the checks on real published releases
+    publish_release.py      Aims 1.2, 1.3: per-source publish, carry-forward, manifests
+    bio_validation.R        Aim 3.3: fgsea / GSEA CLI / g:Profiler, legacy vs new
+    em_themes.R             Aim 3.3: EnrichmentMap + AutoAnnotate themes in Cytoscape
+    nightly_archive.sh      the jobs that may only run 9 pm-8 am ET
+  schemas/gmt_manifest.schema.json
+  tests/                pytest (tests/release: the release checks as the last workflow step)
+  results/aim1-3/       tables (.tsv) and figures (.png)
 ```
 
 **The GO module matches the legacy Java tool exactly.** On GO release 2026-08-05, all 21,466 no-IEA gene sets are identical (Jaccard = 1) for both UniProt and symbol output.
@@ -77,7 +92,11 @@ python -m pytest tests
 | `snakemake -c4 mapping_benchmark` | Compare four ID-mapping methods | any time |
 | `snakemake -c1 orthology_benchmark` | HomoloGene vs Ensembl Compara for mouse and rat | any time |
 | `snakemake -c1 source_status` | Classify sources and measure identifier decay | monthly |
+| `snakemake -c4 --keep-going translated_go` | Build, translate and convert GO for human, mouse, rat | monthly |
+| `snakemake -c1 --forcerun publish publish` | Check each source, publish it or carry it forward, write manifests | monthly, after the build |
 | `snakemake -c1 release_history` | Summarise every published release on download.baderlab.org | **9 pm-8 am ET only** |
+| `bash scripts/nightly_archive.sh` | release_history + mirror of the newest 12 releases + false alarms + decay | **nightly (cron), 9 pm** |
+| `bash scripts/run_bio_validation.sh LEGACY.gmt NEW.gmt OUT` | Aim 3.3 enrichment comparison | any time |
 
 > **Download window.** The Bader Lab download server asks for downloads between 9 pm and 8 am Eastern. `release_history` refuses to start outside that window, stops when it closes, and picks up where it left off the next night.
 
@@ -224,7 +243,96 @@ To test failure isolation, Panther's download URL was broken on purpose:
 
 The test also caught a bug in the new GO module. A compressed file saved without a `.gz` ending was read as text and produced 0 gene sets with no error, the same silent-empty failure the legacy build has. Fixed: compression is now detected from the file's contents, and `go_build.py` exits with an error if it writes no gene sets.
 
+
+### 7. Identifier mapping per source
+
+The benchmark in section 3 used GO's UniProt IDs only. `mapping_by_source.py` repeats it for every source whose native IDs are available: each source's own files, cut to human IDs where a source covers many species (Panther, PathBank, Reactome).
+
+![Mapping per source](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/mapping_by_source/mapping_by_source.png?raw=true)
+
+- **UniProt sources** (GO, Panther, PathBank, Reactome, NCI): the legacy UniProt service is the most accurate for every source (95.7-99.6% agree with HGNC), as for GO.
+- **Entrez sources** (WikiPathways, PFOCR, HPO, IOB): BridgeDb, the Ensembl files and g:Profiler all agree with HGNC 97-99.9%.
+- **The build's own Entrez route doesn't work.** For Entrez sources the build asks UniProt for `GeneID -> Gene_Name` and `GeneID -> Ensembl` in one step. UniProt rejects both as invalid combinations (checked 11 December 2026). Since the #41 fix the build reports this as an error. Before, it failed without a message. The closest UniProt route that works (`GeneID -> UniProtKB -> Gene_Name`) is the least accurate for these sources (88-94%, ~5% one-to-many). **To be confirmed against the published symbol files (nightly mirror).**
+- **Symbols** (KEGG): the adopted method (UniProt + HGNC previous symbols, no guessing) is the most accurate, 99.5%.
+
+Data: [`mapping_by_source.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/mapping_by_source/mapping_by_source.tsv)
+
+### 8. Release checks (Aim 3.1)
+
+`validate_release.py` checks any folder of GMT files at three levels:
+
+| Level | Checks | On failure |
+|---|---|---|
+| Technical | expected files exist and aren't empty or cut off; every line has 3+ fields; names are `NAME%SOURCE%ID`; for a full release, no file or source of the last release is missing | blocks the release |
+| Content | gene set IDs unique per file; no empty sets; no gene twice in a set; genes valid for the namespace (HGNC symbols and Entrez IDs, Ensembl gene IDs from HGNC and the Ensembl release) | blocks the release |
+| Drift | month-to-month change of each source's gene set count and median size, against the median + 3 MAD of its own history (at least 1 percentage point) | flagged for a maintainer |
+
+The invalid-gene check uses each source's own history too, because static sources always carry some retired symbols (section 5).
+
+- The checks run as the last workflow step (`publish`) and as a pytest suite (`tests/release`). GitHub Actions runs the pipeline and legacy tests and the checks on a small made-up release on every push (`.github/workflows/tests.yml`).
+- **They catch issue #22.** The November build made with `go.obo` fails with 1,274 / 1,319 duplicate IDs in GOALL. The same IDs carry different source labels (GObp / GOmf), so uniqueness is checked per file, not per source.
+- They found two things nobody had reported. About 12% of the Ensembl IDs in the GO files are genes on alternate haplotypes of chromosome 6 (e.g. RPS18, OR14J1). They are real Ensembl genes, but HGNC lists only the primary-assembly ID, so the reference had to include the Ensembl release. And the GO Consortium's archived GAFs include RNAcentral (`URS…`) and ComplexPortal (`CPX-…`) rows that the EBI file doesn't have, so archived rebuilds need `go_build.py --db UniProtKB`.
+
+### 9. Fault injection (Aim 3.2)
+
+`inject_faults.py` puts one error into a copy of a clean release, runs the checks, and counts the error as found when the checks report something new. It was run on the GO release of 5 August 2026, built as production now builds it (`go-basic.obo`). The drift history was the 16 GO releases before it (`results/aim3/go_history`). 20 trials per fault type:
+
+| Fault | Detected | Caught by |
+|---|---|---|
+| Duplicated ID with different genes | **20 / 20** | unique IDs |
+| Empty gene set | **20 / 20** | no empty sets |
+| Truncated file | **20 / 20** | last line without newline, invalid genes, drift |
+| Symbols reverted to previous names (10% of a source) | **20 / 20** | invalid genes |
+| Missing source | **20 / 20** | expected files |
+| 30% drop in a source's gene sets | **20 / 20** | drift |
+
+The clean release raised nothing. Smaller changes: reverting **2%** of a source's symbols is caught every time, 1% is not. A **5%** drop in gene sets is caught every time.
+
+Data: [`detection.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/fault_injection_go_2026-08-05/detection.tsv), [`sensitivity.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/fault_injection_go_2026-08-05/sensitivity.tsv), [`trials.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/fault_injection_go_2026-08-05/trials.tsv)
+
+**False alarms on real releases:** `false_alarms.py` runs the checks on the newest 12 published releases, each against the history before it. It runs on the build server's VM at night (pending).
+
+### 10. Publishing, carry-forward and manifests (Aims 1.2, 1.3)
+
+`publish_release.py` assembles a month from the builds, one source at a time:
+
+1. It stages the files under the Bader Lab names, plus GOALL files made from the branch files.
+2. It runs the release checks on them.
+3. A source that passes is published. A source whose build is missing or fails a check is **carried forward** from the newest earlier release and marked as such. Only a source with nothing to carry forward stops the run.
+4. It writes a manifest next to every GMT, checked against `schemas/gmt_manifest.schema.json`. The manifest records:
+   - every input (URL, download time, `Last-Modified`, SHA-256)
+   - the mapping versions (UniProt release, HGNC file checksum, Ensembl release)
+   - the code commit and whether the working tree had changes
+   - the container image
+   - the validation result
+
+It always writes `release_status.tsv` and `release_summary.md`, also when sources failed.
+
+**December 2026:** GO for human (32 files), mouse (8) and rat (8) was built with `go-basic.obo`, passed every check with no drift warnings, and was published. The November build made with `go.obo` was blocked by the duplicate check. The tests cover a source that fails and is carried forward, a build that fails a check, and a month with nothing to carry forward.
+
+Evidence: [`results/aim1/publish_2026-12`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/tree/master/pipeline/results/aim1/publish_2026-12)
+
+### 11. Biological validation (Aim 3.3)
+
+`run_bio_validation.sh` reruns the protocol's two analyses (Reimand et al. 2019, data from [BaderLab/Cytoscape_workflows](https://github.com/BaderLab/Cytoscape_workflows/tree/master/EnrichmentMapPipeline/data)) with a legacy and a new GO BP file:
+
+- **GSEA** of mesenchymal vs immunoreactive ovarian cancer, with the GSEA 4 CLI (protocol settings) and with `fgsea`.
+- **g:Profiler** on the 127 cancer driver genes (ordered query, custom GMT).
+
+It compares the significant gene sets (Jaccard), the enrichment scores (Spearman), and the protocol's subtype themes as positive controls. It gives a cause for every gene set that is significant with only one file. `em_themes.R` builds both enrichment maps in Cytoscape, clusters them into themes with AutoAnnotate, and matches the themes.
+
+The final comparison uses the published legacy file (pending: nightly mirror). A trial run between the pipeline's November build (`go.obo`) and the December release (`go-basic.obo`) gave:
+
+- **GSEA:** Jaccard 0.936 (fgsea) and 0.947 (GSEA CLI); Spearman of the enrichment scores 0.999.
+- **g:Profiler:** Jaccard 0.989.
+- **Positive controls:** all 7 recovered in the right direction with both files.
+- **Pathways significant with only one file:** 91, every one with a cause. Most are borderline (FDR just past 0.05 with the other file), plus a few whose size crossed the 15-200 limit or that are only in one file.
+
 ---
+
+## Scope
+
+The proposal's Aim 1.2 deliverable was a workflow *replacing* the legacy cron script. Agreed with Ruth Isserlin (December 2026): the new workflow **runs next to the legacy build**, and the legacy script stays the production build. GO is fully ported. It is built, translated, converted, checked and published by the new workflow, matching the legacy Java tool on all 21,466 no-IEA gene sets. The other sources are downloaded by the new workflow but still parsed by the legacy tools. Porting them is future work (see [Still to do](#still-to-do)). Woodchuck conversion stays in the legacy build.
 
 ## Recommendations
 
@@ -234,13 +342,25 @@ The test also caught a bug in the new GO module. A compressed file saved without
 4. **Rescue renamed symbols in static sources** through HGNC previous symbols before translation.
 5. **Replace HomoloGene with Ensembl Compara** for mouse and rat conversion, with a rule for one-to-many orthologs and the Ensembl release recorded.
 6. **Count unique gene set IDs, not lines**, in summary reports and monitoring.
+7. **Run the release checks before every publish** (`validate_release.py` on the release folder, or `pytest tests/release`). They would have blocked every GOALL file with duplicates since October 2021.
+8. **Fix the Entrez -> symbol / Ensembl translation** for Entrez-native sources (WikiPathways, PFOCR, HPO, NetPath, IOB, MSigDB): UniProt no longer accepts the build's one-step request. BridgeDb, the Ensembl files or g:Profiler are all 97-99.9% accurate for these sources.
 
 ## Still to do
 
+Night jobs on the build server's VM (`scripts/nightly_archive.sh`, 9 pm-8 am ET only):
+
+- `release_history`: what each published release contained, and its change points (Aim 2.2).
+- Mirror of the newest 12 releases:
+  - false alarms of the release checks on real releases (3.2)
+  - decay of HumanCyc, DrugBank, NetPath and the MSigDB collections, whose files are only on the build server (2.3)
+  - the published legacy GO file for the biological validation (3.3)
+  - whether the published symbol files of Entrez-native sources are complete
+- Build-log audit: runtimes and failure points of the last six builds (Aim 1.1).
+
+Future work (out of scope, see [Scope](#scope)):
+
 - Port the BioPAX sources (Reactome, Panther, PathBank, HumanCyc, NCI, NetPath, IOB), HPO and DrugBank. They are still parsed by the legacy Java/Perl tools (`*_legacy` in `sources.yaml`).
-- Move ID translation (UniProt to Entrez / symbol / Ensembl) and mouse/rat/woodchuck conversion into the workflow.
-- Provenance manifest per GMT file (Aim 1.3). The `.download.json` files already hold the URL, time, `Last-Modified` and SHA-256.
-- Run `release_history` overnight to measure what each *published* release contained and to detect change points.
+- Woodchuck conversion in the new workflow.
 
 ## Caveats
 
@@ -248,3 +368,5 @@ The test also caught a bug in the new GO module. A compressed file saved without
 - `gene_ontology.1_2.obo` isn't archived, so the duplicate timing rests on the code history plus the `go-basic.obo` test, not on a rebuild with the original file.
 - Ensembl BioMart was unreachable on 18 Nov 2026, so Ensembl results use the release 116 download files.
 - Duplicate counts here come from rebuilds and may differ slightly from the published files (1,296 / 1,344 in April 2026).
+- The GO drift history for Aim 3 is rebuilt from archived GO releases (UniProtKB rows only), not taken from published files, until `release_history` has run.
+- The mapping benchmark's Entrez -> symbol "uniprot_2step" route is not what the legacy build does: the build's one-step request is rejected by UniProt (section 7).

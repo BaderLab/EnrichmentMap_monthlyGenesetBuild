@@ -71,6 +71,28 @@ def genes_nci(repo, cfg):
 EXTRACTORS = {"KEGG": genes_kegg, "IOB": genes_iob, "NCI_Nature": genes_nci}
 
 
+def genes_published(release_dir, cfg):
+    """Static sources whose files are only on the build server: their native IDs from a published
+    release, i.e. the gene sets labelled cfg['published']['label'] in Human/<namespace>/."""
+    pub = cfg.get("published")
+    folder = Path(release_dir) / "Human" / pub["namespace"]
+    if not folder.exists():
+        return None
+    pat = re.compile(pub["label"], re.I)
+    genes, labels = set(), set()
+    for f in folder.rglob("*.gmt"):
+        for name, _, gs in read_gmt(f):
+            bits = name.split("%")
+            lab = bits[-2] if len(bits) >= 3 else ""
+            labels.add(lab)
+            if pat.search(lab):
+                genes.update(gs)
+    if not genes:
+        print(f"  no gene sets labelled /{pub['label']}/ in {folder}; labels there: {sorted(labels)[:40]}")
+        return None
+    return ({"UniProt": "uniprot", "entrezgene": "entrez"}[pub["namespace"]], genes)
+
+
 # ------------------------------------------------------------------ decay
 def available_snapshots():
     url = ("https://storage.googleapis.com/storage/v1/b/public-download-files/o?maxResults=1000&fields=items(name)"
@@ -148,6 +170,8 @@ def main():
     ap.add_argument("--ledger", required=True)
     ap.add_argument("--raw", default="raw")
     ap.add_argument("--outdir", required=True)
+    ap.add_argument("--published", help="a mirrored published release (fetch_published.py) for the "
+                                        "static sources that are not in git")
     a = ap.parse_args()
     out = Path(a.outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -180,6 +204,13 @@ def main():
         r = fn(a.repo, sources[s])
         if r:
             genesets[s] = r
+    if a.published:
+        for s, cfg in sources.items():
+            if cfg["status"] == "static" and "published" in cfg and s not in genesets:
+                r = genes_published(a.published, cfg)
+                if r:
+                    genesets[s] = r
+                    print(f"{s}: {len(r[1]):,} {r[0]} IDs from {a.published}")
     rows = []
     avail = available_snapshots()
     months = sorted({nearest(m, avail) for m in a.months})

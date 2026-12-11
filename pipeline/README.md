@@ -23,7 +23,13 @@ python -m pytest tests          # GO module tests (toy ontology reproducing issu
 | `snakemake -c2 translated_go` | Aim 2.1 adopted method: translates this month's GO gene sets to Entrez/symbol/Ensembl (`scripts/translate.py`) and converts them to mouse and rat with Ensembl Compara (`scripts/orthologs.py`). Each output has a `.manifest.json` (UniProt or Ensembl release, counts, checksums) and a `.mapping.tsv` (every ID and what it became) | monthly, after `monthly_raw` |
 | `snakemake -c1 orthology_benchmark` | Aim 2.1: HomoloGene (legacy) vs Ensembl Compara for mouse/rat, plus woodchuck table coverage | any time |
 | `snakemake -c1 source_status` | Aim 2.3: classifies every source (active/static/unavailable) and plots identifier decay of static sources | monthly, after `monthly_raw` |
+| `snakemake -c1 --forcerun publish publish` | Aims 1.2, 1.3, 3.1: checks each source (`validate_release.py`), publishes it or carries it forward from the last release, and writes a manifest per GMT (checked against `schemas/gmt_manifest.schema.json`) into `release/<month>/` | monthly, after `translated_go` |
+| `python -m pytest tests/release --release-dir DIR --hgnc ...` | Aim 3.1: the release checks on any folder of GMT files, as a pytest run | before any publish |
+| `python scripts/inject_faults.py --release DIR ...` | Aim 3.2: six fault types, detection rates | any time |
+| `python scripts/mapping_by_source.py ...` | Aim 2.1: mapping benchmark per source | any time |
+| `bash scripts/run_bio_validation.sh LEGACY.gmt NEW.gmt OUT` (+ `Rscript scripts/em_themes.R` with Cytoscape open) | Aim 3.3: GSEA CLI, fgsea, g:Profiler and EnrichmentMap themes, legacy vs new | any time |
 | `snakemake -c1 release_history` | Aim 2.2: summarises every published Bader Lab release | **only 9 pm–8 am ET** (the server's rule). It refuses to start outside that window, stops when the window closes, and resumes the next night. |
+| `bash scripts/nightly_archive.sh` | release_history, a mirror of the newest 12 releases, then false alarms (3.2) and decay of the static sources not in git (2.3) | **nightly from cron, 9 pm ET** |
 
 ## Files
 
@@ -83,11 +89,11 @@ finished. Rerunning after the fix ran only the Panther job.
 
 ## Not done yet
 
-- BioPAX (Reactome, Panther, PathBank, HumanCyc, NCI, NetPath, IOB), HPO and DrugBank are still parsed by the
-  legacy Java/Perl tools. `sources.yaml` marks them `*_legacy`.
-- Woodchuck conversion (uses the lab's own table, not Compara), and translation of non-GO sources in the new pipeline.
-- Provenance manifests (Aim 1.3). The `.download.json` files already hold the URL, time, `Last-Modified` and SHA-256.
-- `release_history` hasn't run yet because of the download window.
+- Scope (agreed with Ruth, Dec 2026): the pipeline runs next to the legacy build. GO is fully ported. The
+  other sources are downloaded here but still parsed by the legacy Java/Perl tools (`*_legacy` in
+  `sources.yaml`). Porting them, and woodchuck conversion, is future work.
+- Night jobs (`scripts/nightly_archive.sh` on the build server's VM): `release_history`, false alarms of the
+  release checks, decay of HumanCyc / DrugBank / NetPath / MSigDB, the published legacy GO file for Aim 3.3.
 - Note: Ensembl 116 keeps human-rat pairs only in the human Compara dump and human-mouse pairs only in the
   mouse dump, so `orthology_benchmark.py` reads both.
 - Caveats: the archived GO files are the GO Consortium copies of the EBI GOA files the live build downloads.

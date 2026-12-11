@@ -101,6 +101,7 @@ sources:
     parser: biopax_legacy
     path: GeneSetTools/staticSrcFiles/biocyc
     in_repo: false
+    published: {namespace: UniProt, label: 'HUMANCYC'}  # native IDs in a published release (decay, Aim 2.3)
   NCI_Nature:
     status: static
     species: [human]
@@ -117,6 +118,7 @@ sources:
     parser: biopax_legacy
     path: GeneSetTools/staticSrcFiles/NetPath
     in_repo: false
+    published: {namespace: entrezgene, label: 'NETPATH'}  # native IDs in a published release (decay, Aim 2.3)
   IOB:
     status: static
     species: [human]
@@ -141,6 +143,7 @@ sources:
     parser: drugbank_legacy
     path: GeneSetTools/staticSrcFiles/Drugbank
     in_repo: false
+    published: {namespace: UniProt, label: 'DRUGBANK'}  # native IDs in a published release (decay, Aim 2.3)
   MSigDB_C2:
     status: static
     species: [human]
@@ -149,6 +152,7 @@ sources:
     parser: gmt
     path: GeneSetTools/staticSrcFiles/msigdb_path
     in_repo: false
+    published: {namespace: entrezgene, label: 'MSIGDB_C2'}  # native IDs in a published release (decay, Aim 2.3)
   MSigDB_Hallmark:
     status: static
     species: [human]
@@ -157,6 +161,7 @@ sources:
     parser: gmt
     path: GeneSetTools/staticSrcFiles/msigdb_hall
     in_repo: false
+    published: {namespace: entrezgene, label: 'HALLMARK'}  # native IDs in a published release (decay, Aim 2.3)
   MSigDB_miR:
     status: static
     species: [human]
@@ -165,6 +170,7 @@ sources:
     parser: gmt
     path: GeneSetTools/staticSrcFiles/mirs
     in_repo: false
+    published: {namespace: entrezgene, label: 'MIR'}  # native IDs in a published release (decay, Aim 2.3)
   MSigDB_TF:
     status: static
     species: [human]
@@ -173,6 +179,7 @@ sources:
     parser: gmt
     path: GeneSetTools/staticSrcFiles/tf
     in_repo: false
+    published: {namespace: entrezgene, label: 'MSIGDB_TF|TFT'}  # native IDs in a published release (decay, Aim 2.3)
 
 # Not gene set sources, but inputs that change results (Aim 2.1):
 mapping:

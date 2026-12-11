@@ -325,8 +325,11 @@ rule source_status:
         "results/aim2/status/source_status.tsv",
     params:
         months=" ".join(str(m) for m in config["decay_months"]),
+        # a mirrored published release (scripts/fetch_published.py) for static sources not in git
+        published=lambda w: f"--published {config['published']}" if config.get("published") else "",
     shell:
         """
         python3 scripts/source_status.py --sources sources.yaml --repo .. --months {params.months} \
-            --cache raw/hgnc_monthly --ledger results/aim2/status/ledger.tsv --outdir results/aim2/status
+            --cache raw/hgnc_monthly --ledger results/aim2/status/ledger.tsv --outdir results/aim2/status \
+            {params.published}
         """
