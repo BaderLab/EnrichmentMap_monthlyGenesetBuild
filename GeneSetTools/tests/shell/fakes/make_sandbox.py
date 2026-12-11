@@ -92,28 +92,40 @@ write(os.path.join(tool, "woodchuck_gmt_conversion", "homologroupHumanWoodchuck_
 # ---- static source files ----
 static = os.path.join(tool, "staticSrcFiles")
 repo_static = os.path.join(repo, "staticSrcFiles")
+
+
+def copy_note(*parts):
+    """Copy a committed version note. A revision without it (e.g. master before the
+    #33 fix) gets none, so the sandbox reflects what that revision ships."""
+    src = os.path.join(repo_static, *parts)
+    if os.path.exists(src):
+        shutil.copy(src, os.path.join(static, *parts[:-1]))
+    else:
+        print("make_sandbox: %s is not in this revision - not copied" % os.path.join(*parts))
+
+
 write(os.path.join(static, "biocyc", "human.tar.gz"),
       tgz_bytes({"humancyc/29.0/x.txt": "not owl\n", "humancyc/biopax-level3.owl": owl("HumanCyc")}), "wb")
-shutil.copy(os.path.join(repo_static, "biocyc", "humancyc.txt"), os.path.join(static, "biocyc"))
+copy_note("biocyc", "humancyc.txt")
 write(os.path.join(static, "NCI", "NCI-Nature_Curated.bp3.owl.gz"), gzip.compress(owl("NCI").encode()), "wb")
-shutil.copy(os.path.join(repo_static, "NCI", "NCI_Nature.txt"), os.path.join(static, "NCI"))
+copy_note("NCI", "NCI_Nature.txt")
 for n in (1, 2):
     write(os.path.join(static, "NetPath", "NetPath_modified", "NetPath_%d.owl" % n), owl("NetPath_%d" % n))
 # the real version note committed in the repo
-shutil.copy(os.path.join(repo_static, "NetPath", "NetPath.txt"), os.path.join(static, "NetPath"))
+copy_note("NetPath", "NetPath.txt")
 write(os.path.join(static, "Drugbank", "drugbank.xml.zip"), zip_bytes({"full database.xml": "<drugbank/>\n"}), "wb")
 write(os.path.join(static, "Drugbank", "DrugBank.txt"), "DrugBank\nstatic copy\n=====\n")
 write(os.path.join(static, "IOB", "Wnt.owl_updated_v1.owl"), owl("Wnt"))
-shutil.copy(os.path.join(repo_static, "IOB", "IOB.txt"), os.path.join(static, "IOB"))
+copy_note("IOB", "IOB.txt")
 write(os.path.join(static, "KEGG", "July2011_Human_KEGG_symbol.gmt"), gmt_line("KEGG pathway", "KEGG", ["TP53", "BRCA1"]))
-shutil.copy(os.path.join(repo_static, "KEGG", "KEGG.txt"), os.path.join(static, "KEGG"))
+copy_note("KEGG", "KEGG.txt")
 # (file names follow the earlier releases, e.g. c2.cp.cpfiltered.v2023.1.entrezgene.gmt)
 for d, txt, name in (("msigdb_path", "msigdb_path.txt", "c2.cp.cpfiltered.v2026.1.entrezgene.gmt"),
                      ("msigdb_hall", "msigdb_hall.txt", "h.all.v2026.1.entrezgene.gmt"),
                      ("mirs", "msigdb_mirs.txt", "c3.mir.v2026.1.entrezgene.gmt"),
                      ("tf", "msigdb_tf.txt", "c3.tft.v2026.1.entrezgene.gmt")):
     write(os.path.join(static, d, name), "%s_SET\thttp://msigdb\t7157\t672\n" % d.upper())
-    shutil.copy(os.path.join(repo_static, d, txt), os.path.join(static, d))
+    copy_note(d, txt)
 
 # ---- the fake internet ----
 def serve(url_path, data):
@@ -156,7 +168,10 @@ serve("data.wikipathways.org/pfocr/current/index.html", "<html><body>\n%s\n</bod
 
 for sp, fn in (("HUMAN", "goa_human.gaf.gz"), ("MOUSE", "goa_mouse.gaf.gz"), ("RAT", "goa_rat.gaf.gz")):
     serve("ftp.ebi.ac.uk/pub/databases/GO/goa/%s/%s" % (sp, fn), gzip.compress(b"!gaf-version: 2.2\nUniProtKB\tP04637\tTP53\n"))
-serve("current.geneontology.org/ontology/go-basic.obo", "format-version: 1.2\n")
+# go-basic.obo is what the build downloads since #22; older revisions (run by the
+# issue-verification sandbox) still ask for go.obo
+for obo in ("go-basic.obo", "go.obo"):
+    serve("current.geneontology.org/ontology/" + obo, "format-version: 1.2\n")
 serve("github.com/obophenotype/human-phenotype-ontology/releases/latest/download/genes_to_phenotype.txt", "ncbi_gene_id\tgene_symbol\n7157\tTP53\n")
 serve("raw.githubusercontent.com/obophenotype/human-phenotype-ontology/master/hp.obo", "format-version: 1.2\n")
 
