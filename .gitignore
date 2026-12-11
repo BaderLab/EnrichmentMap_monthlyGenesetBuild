@@ -3,3 +3,4 @@ GeneSetTools/slack_webhook
 GeneSetTools/geneset_tracking/slack_webhook
 GeneSetTools/biocyc_login
 GeneSetTools/drugbank_login
+.DS_Store
