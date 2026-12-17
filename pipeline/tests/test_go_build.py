@@ -97,6 +97,18 @@ def test_not_and_iea_filters(tmp_path):
     assert "P1" in bp_no.split("GO:0000001")[1].split("\n")[0]  # propagated to the root
 
 
+def test_no_propagate_keeps_direct_annotations_only(tmp_path):
+    write_inputs(tmp_path)
+    out = run(tmp_path, "--mode", "legacy", "--no-propagate")
+    bp = (out / "Human_GO_bp_with_GO_iea_UniProt.gmt").read_text()
+    mf = (out / "Human_GO_mf_with_GO_iea_UniProt.gmt").read_text()
+    assert "GO:0000001" not in bp          # root has no direct annotation, so no set
+    assert "GO:0000002" in bp and "GO:0000002" not in mf   # no part_of leak across branches
+    c = counts(out / "counts.tsv")
+    assert c[("with_GO_iea", "GOALL", "duplicate_go_ids")] == 0
+    assert "_noPropagation" in (out / "counts.tsv").read_text()
+
+
 def test_obo_parser_skips_nothing_needed():
     import tempfile
     with tempfile.TemporaryDirectory() as d:

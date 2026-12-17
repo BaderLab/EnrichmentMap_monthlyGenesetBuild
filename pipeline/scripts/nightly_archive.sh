@@ -22,6 +22,7 @@ echo "release_history done=$hist_done  fetch_published done=$pub_done"
 if [ $hist_done = 1 ] && [ $pub_done = 1 ]; then
 	latest=$(ls -d raw/published/*/ | $PY -c 'import sys; from datetime import datetime as d
 r=[l.strip().rstrip("/") for l in sys.stdin]; print(max(r, key=lambda p: d.strptime(p.split("/")[-1], "%B_%d_%Y")))')
+	snakemake -c1 reference_files   # HGNC table for false_alarms; no-op once downloaded
 	$PY scripts/false_alarms.py --mirror raw/published --history results/aim2/release_history/release_history.tsv \
 		--hgnc raw/reference/hgnc_complete_set.txt --outdir results/aim3/false_alarms
 	snakemake -c1 --forcerun source_status source_status --config published="$latest"

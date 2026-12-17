@@ -8,6 +8,10 @@ Two modes:
             namespace, and annotations only propagate along edges inside that namespace.
             This is the "what GO itself contains" reference for the attrition analysis.
 
+--no-propagate (either mode): each term's set holds only the genes annotated directly to
+that term in the GAF; nothing is passed up to its is_a / part_of ancestors. For measuring
+how much the up-propagation adds (e.g. to enrichment-map connectivity).
+
 Outputs (in --outdir):
   Human_GO_{bp,mf,cc}_{with,no}_GO_iea_UniProt.gmt   (and _symbol.gmt from GAF column 3)
   Human_GOALL_{with,no}_GO_iea_UniProt.gmt           (cat of the three branches, as release.sh does)
@@ -91,7 +95,7 @@ def read_gaf(path, db=None):
             yield t[1], t[2], t[3], t[4], t[6], t[8]
 
 
-def build(gaf_rows, terms, branch, exclude, mode, keep_not=False):
+def build(gaf_rows, terms, branch, exclude, mode, keep_not=False, propagate=True):
     """Return (sets, stats). sets = {goid: (uniprot_set, symbol_set)}."""
     stats = defaultdict(int)
     direct_u = defaultdict(set)
@@ -124,7 +128,7 @@ def build(gaf_rows, terms, branch, exclude, mode, keep_not=False):
         direct_u = {g: s for g, s in direct_u.items() if g in ok}
         direct_s = {g: s for g, s in direct_s.items() if g in ok}
 
-    anc = ancestors_fn(parents)
+    anc = ancestors_fn(parents) if propagate else (lambda t: set())
     prop_u = defaultdict(set)
     prop_s = defaultdict(set)
     for goid in direct_u:
@@ -166,12 +170,15 @@ def main():
     ap.add_argument("--no-gmt", action="store_true", help="only write counts.tsv")
     ap.add_argument("--keep-not", action="store_true",
                     help="keep NOT-qualified annotations, as the build did before commit 59afacb (Sept 2024)")
+    ap.add_argument("--no-propagate", action="store_true",
+                    help="direct annotations only: do not pass genes up to ancestor terms")
     ap.add_argument("--db", help="keep only GAF rows from this database, e.g. UniProtKB")
     a = ap.parse_args()
 
     out = Path(a.outdir)
     out.mkdir(parents=True, exist_ok=True)
-    mode_label = a.mode + ("_keepNOT" if a.keep_not else "") + ("_goBasic" if "go-basic" in a.obo else "")
+    mode_label = a.mode + ("_keepNOT" if a.keep_not else "") + ("_goBasic" if "go-basic" in a.obo else "") \
+        + ("_noPropagation" if a.no_propagate else "")
     terms = parse_obo(a.obo)
     gaf_rows = list(read_gaf(a.gaf, a.db))
 
@@ -186,7 +193,7 @@ def main():
         goall_ids = []
         goall_lines = []
         for branch in BRANCH_NS:
-            sets, stats = build(gaf_rows, terms, branch, exclude, a.mode, a.keep_not)
+            sets, stats = build(gaf_rows, terms, branch, exclude, a.mode, a.keep_not, not a.no_propagate)
             for k, v in stats.items():
                 rows.append((label, branch, k, v))
             goall_ids += list(sets)
