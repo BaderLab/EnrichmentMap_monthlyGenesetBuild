@@ -9,8 +9,11 @@ import pandas as pd
 
 
 def split_name(name):
-    """'NAME%SOURCE%ID' -> (SOURCE upper-cased, ID); names without two '%' -> ('UNKNOWN', name)."""
+    """'NAME%SOURCE%ID' -> (SOURCE upper-cased, ID); names without two '%' -> ('UNKNOWN', name).
+    WikiPathways names end in a species (NAME%WikiPathways_DATE%WP123%Homo sapiens): the ID is WP123."""
     bits = name.split("%")
+    if len(bits) >= 4 and re.fullmatch(r"WP\d+", bits[-2], re.I):
+        return bits[-2].upper(), bits[-2].upper()
     if len(bits) >= 3:
         return bits[-2].upper(), bits[-1]
     return "UNKNOWN", name
@@ -50,6 +53,26 @@ def file_key(name):
     return re.sub(r"_[A-Z][a-z]+_\d{2}_\d{4}", "", name)
 
 
+def is_combined(name):
+    """The *AllPathways* files only concatenate the per-source files."""
+    return "AllPathways" in name
+
+
+def series_source(source, file=""):
+    """One name per real source. Labels that hold an ID or a version are not sources of their own:
+    WP123 -> WIKIPATHWAYS, REACTOME DATABASE ID RELEASE 98 -> REACTOME, the BioCyc labels inside the
+    HumanCyc file -> HUMANCYC, and PFOCR names (PMC123__F1, no source) -> PFOCR."""
+    if re.fullmatch(r"WP\d+", source):
+        return "WIKIPATHWAYS"
+    if source.startswith("REACTOME"):
+        return "REACTOME"
+    if source in ("ARACYC", "BIOCYC", "ECOCYC", "HUMANCYC"):
+        return "HUMANCYC"
+    if source == "UNKNOWN" and "PFOCR" in file:
+        return "PFOCR"
+    return source
+
+
 def series_table(df):
     """One row per (date, series): the time series that drift checks and change points use.
 
@@ -59,6 +82,8 @@ def series_table(df):
     """
     if df.empty:
         return pd.DataFrame(columns=["date", "series", "unique_ids", "median_size", "not_approved_pct"])
+    df = df[~df["file"].map(is_combined)].copy()
+    df["source"] = [series_source(str(s), f) for s, f in zip(df["source"], df["file"])]
     # GO: use GOALL where the release has it, else the branch files (a pipeline build has no GOALL symbol file)
     has_all = df[df["file"].str.contains("GOALL")].groupby("date").size()
     is_go = df["division"] == "GO"
@@ -83,7 +108,7 @@ def summarise_release(root, date, pattern="*.gmt", approved=None, release=None):
     root = Path(root)
     rows = []
     for f in sorted(root.rglob(pattern)):
-        if not f.is_file() or not f.name.lower().endswith("symbol.gmt"):
+        if not f.is_file() or not f.name.lower().endswith("symbol.gmt") or is_combined(f.name):
             continue
         if not (f.name.startswith("Human") or "/Human/" in str(f)):
             continue

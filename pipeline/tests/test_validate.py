@@ -130,3 +130,28 @@ def test_fault_injector_detects_every_fault_type(env, tmp_path):
     # fault type must always be caught
     assert (det.drop("truncated") == 1.0).all(), df[~df["detected"]].to_string()
     assert det["truncated"] >= 0.8
+
+
+def test_combined_files_and_wikipathways_ids_do_not_create_drift(tmp_path):
+    """Combined files repeat the per-source files; WP123 is an ID, not a source."""
+    from release_stats import series_table, split_name, summarise_release
+    d = tmp_path / "Human" / "symbol" / "Pathways"
+    d.mkdir(parents=True)
+    wp = "".join(f"P{i}%WikiPathways_20260101%WP{i}%Homo sapiens\tx\tGENE1\tGENE2\n" for i in range(5))
+    (d / "Human_WikiPathways_symbol.gmt").write_text(wp)
+    (d.parent / "Human_AllPathways_noPFOCR_symbol.gmt").write_text(wp)
+    assert split_name("P1%WikiPathways_20260101%WP1%Homo sapiens") == ("WP1", "WP1")
+    st = series_table(summarise_release(tmp_path, "2026-01-01"))
+    assert st[["series", "unique_ids"]].values.tolist() == [["WIKIPATHWAYS", 5]]
+    assert fails(validate(tmp_path)).empty
+
+
+def test_genes_lost_in_translation_fail(tmp_path):
+    hgnc = tmp_path / "hgnc.txt"
+    hgnc.write_text("symbol\tstatus\tentrez_id\tensembl_gene_id\tuniprot_ids\tlocus_group\n" + "".join(
+        f"GENE{i}\tApproved\t{i}\t\tP{i:05d}\tprotein-coding gene\n" for i in range(1, 41)))
+    for ns, genes in (("Entrezgene", [str(i) for i in range(1, 41)]), ("symbol", [f"GENE{i}" for i in range(1, 37)])):
+        (tmp_path / f"Human_X_May_01_2026_{ns}.gmt").write_text("a%SRC%1\ta\t" + "\t".join(genes) + "\n")
+    rep = validate(tmp_path, hgnc=str(hgnc))
+    row = rep[rep["check"] == "genes_kept"].iloc[0]
+    assert row["status"] == "FAIL" and row["value"] == 10.0 and "GENE37" in row["detail"]

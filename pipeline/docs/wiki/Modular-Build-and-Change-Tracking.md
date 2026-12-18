@@ -225,11 +225,19 @@ Any change of class is flagged `needs_review` for a maintainer to confirm. Curre
 
 ![Identifier decay](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/status/decay.png?raw=true)
 
-| Source (frozen since) | ID type | Genes | Not current (Oct 2026) | After previous-symbol rescue |
+| Source | ID type | Genes | Not current (Oct 2026) | After previous-symbol rescue |
 |---|---|---|---|---|
 | KEGG (July 2011) | symbol | 5,963 | 5.2% | 0.8% |
 | NCI-Nature (2014) | UniProt | 2,571 | 1.9% | n/a |
+| MSigDB TF targets | Entrez | 19,096 | 1.0% | n/a |
+| DrugBank | UniProt | 3,022 | 0.7% | n/a |
+| HumanCyc | UniProt | 1,103 | 0.3% | n/a |
+| NetPath | Entrez | 1,157 | 0.2% | n/a |
 | IOB (July 2011) | Entrez | 861 | 0.1% | n/a |
+| MSigDB miR targets | Entrez | 16,874 | 0.1% | n/a |
+| MSigDB C2 | Entrez | 3,147 | 0.03% | n/a |
+
+The files of HumanCyc, NetPath, DrugBank and MSigDB are only on the build server, so their native IDs come from the newest published release that still holds them. MSigDB Hallmark is published without its Entrez file, so its decay can't be measured.
 
 Symbols decay much faster than stable IDs, which supports storing stable identifiers alongside symbols. For KEGG, looking up unambiguous previous symbols would recover most of the lost genes.
 
@@ -252,7 +260,7 @@ The benchmark in section 3 used GO's UniProt IDs only. `mapping_by_source.py` re
 
 - **UniProt sources** (GO, Panther, PathBank, Reactome, NCI): the legacy UniProt service is the most accurate for every source (95.7-99.6% agree with HGNC), as for GO.
 - **Entrez sources** (WikiPathways, PFOCR, HPO, IOB): BridgeDb, the Ensembl files and g:Profiler all agree with HGNC 97-99.9%.
-- **The build's own Entrez route doesn't work.** For Entrez sources the build asks UniProt for `GeneID -> Gene_Name` and `GeneID -> Ensembl` in one step. UniProt rejects both as invalid combinations (checked 11 December 2026). Since the #41 fix the build reports this as an error. Before, it failed without a message. The closest UniProt route that works (`GeneID -> UniProtKB -> Gene_Name`) is the least accurate for these sources (88-94%, ~5% one-to-many). **To be confirmed against the published symbol files (nightly mirror).**
+- **The build's own Entrez route loses genes.** It goes `GeneID -> UniProtKB -> symbol`, and the first step keeps only one accession per gene. In the published symbol files 17-27% of the protein-coding genes of these sources are missing (section 12).
 - **Symbols** (KEGG): the adopted method (UniProt + HGNC previous symbols, no guessing) is the most accurate, 99.5%.
 
 Data: [`mapping_by_source.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/mapping_by_source/mapping_by_source.tsv)
@@ -290,7 +298,15 @@ The clean release raised nothing. Smaller changes: reverting **2%** of a source'
 
 Data: [`detection.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/fault_injection_go_2026-08-05/detection.tsv), [`sensitivity.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/fault_injection_go_2026-08-05/sensitivity.tsv), [`trials.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/fault_injection_go_2026-08-05/trials.tsv)
 
-**False alarms on real releases:** `false_alarms.py` runs the checks on the newest 12 published releases, each against the history before it. It runs on the build server's VM at night (pending).
+**False alarms on real releases:** `false_alarms.py` runs the checks on the newest 12 published human releases (April 2025 to November 2026), each against the releases before it. A finding is *standing* if the same check already failed the month before, and *new* otherwise. Leaving out the first release, which has nothing to compare with:
+
+- **Every new failure was a real defect in the file; none was a false alarm.** There were 62 in 11 releases. Many are minor: one to 19 gene sets that lost all their genes in translation.
+- **Every release would have been blocked**, because 18-31 known problems stand every month (duplicate GO IDs, empty gene sets, genes lost in translation, PFOCR names). Blocking only makes sense on *new* failures until those are fixed.
+- **The drift warnings do give false alarms.** Of 42 new warnings, many are ordinary source updates or a small median size moving by one gene (6 to 7 genes is +17%).
+
+The checks were corrected on these same releases (WikiPathways pathway IDs were counted as sources, combined files were counted again, and a check for genes lost in translation was added), so these rates are not an independent test.
+
+Data: [`findings.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim3/false_alarms/findings.tsv)
 
 ### 10. Publishing, carry-forward and manifests (Aims 1.2, 1.3)
 
@@ -321,12 +337,55 @@ Evidence: [`results/aim1/publish_2026-12`](https://github.com/BaderLab/Enrichmen
 
 It compares the significant gene sets (Jaccard), the enrichment scores (Spearman), and the protocol's subtype themes as positive controls. It gives a cause for every gene set that is significant with only one file. `em_themes.R` builds both enrichment maps in Cytoscape, clusters them into themes with AutoAnnotate, and matches the themes.
 
-The final comparison uses the published legacy file (pending: nightly mirror). A trial run between the pipeline's November build (`go.obo`) and the December release (`go-basic.obo`) gave:
+The new file is the pipeline's December 2026 release. The legacy file is a published one, October 2026 (intact) or November 2026 (12% of its genes missing, section 12):
 
-- **GSEA:** Jaccard 0.936 (fgsea) and 0.947 (GSEA CLI); Spearman of the enrichment scores 0.999.
-- **g:Profiler:** Jaccard 0.989.
-- **Positive controls:** all 7 recovered in the right direction with both files.
-- **Pathways significant with only one file:** 91, every one with a cause. Most are borderline (FDR just past 0.05 with the other file), plus a few whose size crossed the 15-200 limit or that are only in one file.
+| | October vs December | November vs December |
+|---|---|---|
+| GSEA (fgsea), Jaccard of significant sets | 0.936 | 0.796 |
+| GSEA 4 CLI, Jaccard | 0.934 | 0.799 |
+| g:Profiler, Jaccard | 0.970 | 0.845 |
+| Spearman of the enrichment scores | 0.999 | 0.991 |
+| Gene sets significant with only one file | 123 | 512 |
+| Positive controls recovered | 7 of 7 | 7 of 7 |
+
+With an intact legacy file, old and new sets support the same biology. With the damaged November file, about one in five significant gene sets differs, and nothing in the file shows that something is wrong. The main themes survive. Every difference has a cause in `discrepant_pathways.tsv`. The EnrichmentMap themes (`em_themes.R`) still need Cytoscape.
+
+### 12. What the published releases contained (Aim 2.2)
+
+`release_history.py` summarised all 189 published human releases (September 2011 to November 2026).
+
+**Genes lost in translation.** `symbol_loss.py` compares each symbol file with the Entrez or UniProt file it was made from:
+
+| Source (November 2026) | Protein-coding genes | Missing from the symbol file |
+|---|---|---|
+| NetPath | 1,153 | 22.4% |
+| IOB | 1,180 | 21.1% |
+| HPO (DiseasePhenotypes) | 5,210 | 18.6% |
+| WikiPathways | 8,721 | 18.3% |
+| PFOCR | 14,247 | 17.0% |
+
+- **TP53, AKT1, ABL1 and ACTB are in none of these symbol files**, in any of the 12 releases checked. TP53 is in 91 WikiPathways gene sets in the Entrez file and in 0 in the symbol file.
+- **Cause.** `QueryUniprotREST.java` (`getJobResults`) stores the results with `convertedIds.put(from, <one ID>)`, so when UniProt returns several accessions for a gene, each overwrites the one before. For TP53 only `Q53GA5` is left, which has no gene name. Checked against UniProt on 17 December 2026 for 104 of the lost WikiPathways genes: the last accession gives the right symbol for 5, all accessions together for 104.
+- **Since December 2020.** NetPath, IOB, HPO and MSigDB all drop 14-22% in the release of 10 December 2020, the first after the build moved from Synergizer to UniProt (commit `4caf599`, 4 December 2020).
+- The UniProt files of these sources carry the same wrong choice of accession. UniProt-native sources (Reactome, Panther, NCI) are not affected.
+
+**Incomplete UniProt answers.** GO files lost about 12% of their protein-coding genes in two releases: BP with IEA in October 2026 (2,030 genes; CC no-IEA lost 1,049) and BP no-IEA in November 2026 (1,955 genes, including AKT1). The other GO files of the same months lost under 1%. The pattern fits UniProt jobs that came back incomplete, which the pipeline's `translate.py` already asks for again and the legacy build doesn't.
+
+**Empty or missing files**
+
+| Release | Problem |
+|---|---|
+| May, September, October, November 2026 | all six DrugBank files empty |
+| September 2025, October and November 2026 | HumanCyc empty |
+| November 2025, September, October, November 2026 | MSigDB C2, Hallmark and TF files hold each gene set up to 7 times, mostly without genes (C2: 2,928 of 3,416 lines); the miR file is missing |
+| November 2025 | WikiPathways missing |
+| 2 March 2026 | one Reactome file empty (a second one is complete) |
+| 4 September 2024 | GOALL with IEA has no MF gene sets |
+| 10 December 2020 | GOALL files hold every line twice; GO BP has 5 genes in total (fixed the next day) |
+
+In the MSigDB files the gene set name is nested in itself (`X%MSIGDBHALLMARK%X%MSIGDBHALLMARK%X`), which looks like files that were already translated being processed again. That has to be confirmed on the build server.
+
+Data: [`symbol_loss.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/symbol_loss/symbol_loss.tsv), [`release_history.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/release_history/release_history.tsv), [`change_points.tsv`](https://github.com/BaderLab/EnrichmentMap_monthlyGenesetBuild/blob/master/pipeline/results/aim2/release_history/change_points.tsv)
 
 ---
 
@@ -343,18 +402,11 @@ The proposal's Aim 1.2 deliverable was a workflow *replacing* the legacy cron sc
 5. **Replace HomoloGene with Ensembl Compara** for mouse and rat conversion, with a rule for one-to-many orthologs and the Ensembl release recorded.
 6. **Count unique gene set IDs, not lines**, in summary reports and monitoring.
 7. **Run the release checks before every publish** (`validate_release.py` on the release folder, or `pytest tests/release`). They would have blocked every GOALL file with duplicates since October 2021.
-8. **Fix the Entrez -> symbol / Ensembl translation** for Entrez-native sources (WikiPathways, PFOCR, HPO, NetPath, IOB, MSigDB): UniProt no longer accepts the build's one-step request. BridgeDb, the Ensembl files or g:Profiler are all 97-99.9% accurate for these sources.
+8. **Fix the Entrez -> symbol / UniProt translation** in `QueryUniprotREST.java`: keep every accession UniProt returns instead of the last one, or map Entrez IDs directly with HGNC, BridgeDb or the Ensembl files (97-99.9% accurate for these sources). It affects every release since December 2020.
+9. **Ask UniProt again for IDs missing from a finished job**, as `translate.py` does, and fail when a symbol file loses more than 5% of its source's genes (the `genes_kept` check).
 
 ## Still to do
 
-Night jobs on the build server's VM (`scripts/nightly_archive.sh`, 9 pm-8 am ET only):
-
-- `release_history`: what each published release contained, and its change points (Aim 2.2).
-- Mirror of the newest 12 releases:
-  - false alarms of the release checks on real releases (3.2)
-  - decay of HumanCyc, DrugBank, NetPath and the MSigDB collections, whose files are only on the build server (2.3)
-  - the published legacy GO file for the biological validation (3.3)
-  - whether the published symbol files of Entrez-native sources are complete
 - Build-log audit: runtimes and failure points of the last six builds (Aim 1.1).
 
 Future work (out of scope, see [Scope](#scope)):
@@ -369,4 +421,3 @@ Future work (out of scope, see [Scope](#scope)):
 - Ensembl BioMart was unreachable on 18 Nov 2026, so Ensembl results use the release 116 download files.
 - Duplicate counts here come from rebuilds and may differ slightly from the published files (1,296 / 1,344 in April 2026).
 - The GO drift history for Aim 3 is rebuilt from archived GO releases (UniProtKB rows only), not taken from published files, until `release_history` has run.
-- The mapping benchmark's Entrez -> symbol "uniprot_2step" route is not what the legacy build does: the build's one-step request is rejected by UniProt (section 7).

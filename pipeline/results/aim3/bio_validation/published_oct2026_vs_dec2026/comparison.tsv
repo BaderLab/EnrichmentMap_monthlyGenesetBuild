@@ -1,0 +1,4 @@
+analysis	sig_legacy	sig_new	sig_both	jaccard	tested_both	spearman_NES
+GSEA (fgsea)	1091	1073	1046	0.936	3105	0.999
+GSEA (GSEA 4 CLI)	1027	1033	995	0.934	3105	0.999
+g:Profiler (127 drivers)	1692	1703	1672	0.97	2526	

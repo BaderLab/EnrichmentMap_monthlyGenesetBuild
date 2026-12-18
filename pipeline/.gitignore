@@ -8,3 +8,5 @@ __pycache__/
 results/aim2/go_counts/
 results/issue_verification/
 /release/
+results/aim3/bio_validation/*/gsea_*/
+results/aim3/bio_validation/*/gsea_*.log

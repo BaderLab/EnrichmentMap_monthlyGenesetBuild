@@ -11,7 +11,9 @@ Three levels of check (one report row per check, file and source):
                    every line has >= 3 tab-separated fields; names look like NAME%SOURCE%ID;
                    with --full-release, no source of the last release is missing
   content    FAIL  gene set IDs are unique per file; no empty gene sets; no gene twice in a set;
-                   genes are valid in the file's namespace (see below)
+                   genes are valid in the file's namespace (see below); translation kept the
+                   genes: at most 5% of the protein-coding genes of the Entrez or UniProt file are
+                   missing from the symbol file (when DIR holds both)
   drift      WARN  each series' month-to-month change in gene set count and median size is
                    compared with its own history: flagged when it is further from the median
                    change than 3 median absolute deviations (MAD floor: 1 percentage point)
@@ -23,7 +25,7 @@ Namespaces are read from the file name (_symbol, _entrezgene, _ensembl, _UniProt
 files the genes are checked against HGNC: approved symbols, their Entrez and Ensembl IDs. Other
 species and UniProt are checked for format only. A real release always holds a few genes that
 are no longer approved (static sources decay, Aim 2.3), so the invalid-gene check fails only when
-a source's share of invalid genes is above its own history (median + 3 MAD, floor 1 point) or,
+a source's share of invalid genes is above its last 12 releases (median + 3 MAD, floor 1 point) or,
 with no history, above 5%.
 """
 import argparse
@@ -38,7 +40,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
-from release_stats import file_key, series_table, split_name, summarise_release  # noqa: E402
+from release_stats import file_key, is_combined, series_source, series_table, split_name, summarise_release  # noqa: E402
 
 FORMAT = {
     "entrezgene": re.compile(r"^\d+$"),
@@ -48,6 +50,8 @@ FORMAT = {
 }
 NAME_RE = re.compile(r"^.+%[^%\t]+%[^%\t]+$")
 NO_HISTORY_INVALID_PCT = 5.0
+INVALID_HISTORY = 12  # releases: static sources decay, so only the last year or so is comparable
+MAX_LOST_PCT = 5.0    # human genes of a file that may be missing from its symbol translation
 MAD_FLOOR = 1.0  # percentage points
 
 
@@ -169,11 +173,17 @@ def check_invalid(results, history_series, report):
     for name, r in results.items():
         if r["ns"] is None:
             continue
+        # summed over the labels of one source (WP1, WP2, ...), as in the history
+        merged = {}
         for src, (n_bad, n_all, ex) in r["invalid"].items():
+            m = merged.setdefault(series_source(src, name), [0, 0, []])
+            m[0], m[1], m[2] = m[0] + n_bad, m[1] + n_all, sorted(set(m[2]) | set(ex))[:5]
+        iea = re.search(r"(no_GO_iea|with_GO_iea)", name)
+        for src, (n_bad, n_all, ex) in merged.items():
             if n_all == 0:
                 continue
             pct = 100 * n_bad / n_all
-            hist = history_series.get(src, [])
+            hist = history_series.get(f"{src} {iea.group(1)}" if iea else src, history_series.get(src, []))
             if len(hist) >= 3:
                 med, allowed = robust_limit(hist)
                 limit, how = med + allowed, "history median + 3 MAD"
@@ -182,6 +192,51 @@ def check_invalid(results, history_series, report):
             status = "FAIL" if pct > limit else "PASS"
             report.add("content", "valid_genes", status, name, src, value=round(pct, 2), limit=round(limit, 2),
                        detail=f"{n_bad} of {n_all} {r['ns']} IDs not valid ({how})" + (f", e.g. {', '.join(ex)}" if n_bad else ""))
+
+
+def translation_key(path):
+    """Same key for the namespaces of one source file: Human_IOB_May_01_2026_{Entrezgene,symbol}.gmt"""
+    return re.sub(r"_(symbol|entrezgene|uniprot)(?=[_.])", "", file_key(Path(path).name), flags=re.I).lower()
+
+
+def file_genes(path):
+    genes = set()
+    with open(path, encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            genes.update(g for g in line.rstrip("\r\n").split("\t")[2:] if g)
+    return genes
+
+
+def check_translation(files, hgnc, report):
+    """Did translating to symbols keep the genes? Compares the human protein-coding genes (HGNC) of
+    each Entrez / UniProt file with those of the matching symbol file. A file that silently lost
+    genes is well formed, so no other check sees it."""
+    h = pd.read_csv(hgnc, sep="\t", dtype=str, low_memory=False).fillna("")
+    if not {"locus_group", "entrez_id", "uniprot_ids"} <= set(h.columns):
+        return
+    h = h[(h["status"] == "Approved") & (h["locus_group"] == "protein-coding gene")]
+    to_symbol = {"entrezgene": dict(zip(h["entrez_id"], h["symbol"])),
+                 "uniprot": {u: s for us, s in zip(h["uniprot_ids"], h["symbol"]) for u in us.split("|") if u}}
+    by_ns = {}
+    for f in files:
+        if species(f) == "Human" and not is_combined(Path(f).name):
+            by_ns.setdefault(translation_key(f), {})[namespace(Path(f).name)] = f
+    for group in by_ns.values():
+        if "symbol" not in group:
+            continue
+        sym = file_genes(group["symbol"])
+        for ns in ("entrezgene", "uniprot"):
+            if ns not in group:
+                continue
+            expected = {to_symbol[ns][g] for g in file_genes(group[ns]) if g in to_symbol[ns]}
+            if len(expected) < 20:
+                continue
+            lost = sorted(expected - sym)
+            pct = 100 * len(lost) / len(expected)
+            report.add("content", "genes_kept", "FAIL" if pct > MAX_LOST_PCT else "PASS", Path(group["symbol"]).name,
+                       ns, value=round(pct, 2), limit=MAX_LOST_PCT,
+                       detail=f"{len(lost)} of {len(expected)} protein-coding genes of the {ns} file are missing"
+                              + (f", e.g. {', '.join(lost[:5])}" if lost else ""))
 
 
 def check_drift(cur, hist, report, full_release=False):
@@ -262,8 +317,10 @@ def validate(root, hgnc=None, history=None, expect=(), date=None, ensembl=(), dr
     if hist is not None and not hist.empty and hist["genes_not_approved_symbol"].notna().any():
         st = series_table(hist)
         for s, g in st.groupby("series"):
-            hist_invalid[s.split(" ")[0]] = g["not_approved_pct"].dropna().tolist()
+            hist_invalid[s] = g.sort_values("date")["not_approved_pct"].dropna().tolist()[-INVALID_HISTORY:]
     check_invalid(results, hist_invalid, report)
+    if hgnc:
+        check_translation(files, hgnc, report)
     date = pd.Timestamp(date) if date else (hist["date"].max() + pd.Timedelta(days=30) if hist is not None and not hist.empty
                                             else pd.Timestamp.today().normalize())
     cur = summarise_release(root, date, drift_glob, valid.get("symbol"), release="candidate")

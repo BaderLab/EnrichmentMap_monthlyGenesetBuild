@@ -25,6 +25,8 @@ import pandas as pd
 import yaml
 
 from common import download, read_gmt
+from release_history import release_date
+from release_stats import is_combined
 from plotstyle import SERIES, TEXT2, label_end, plt
 
 HGNC_MONTHLY = "https://storage.googleapis.com/public-download-files/hgnc/archive/archive/monthly/tsv/hgnc_complete_set_{m}.txt"
@@ -71,26 +73,24 @@ def genes_nci(repo, cfg):
 EXTRACTORS = {"KEGG": genes_kegg, "IOB": genes_iob, "NCI_Nature": genes_nci}
 
 
-def genes_published(release_dir, cfg):
-    """Static sources whose files are only on the build server: their native IDs from a published
-    release, i.e. the gene sets labelled cfg['published']['label'] in Human/<namespace>/."""
-    pub = cfg.get("published")
-    folder = Path(release_dir) / "Human" / pub["namespace"]
-    if not folder.exists():
-        return None
-    pat = re.compile(pub["label"], re.I)
-    genes, labels = set(), set()
-    for f in folder.rglob("*.gmt"):
-        for name, _, gs in read_gmt(f):
-            bits = name.split("%")
-            lab = bits[-2] if len(bits) >= 3 else ""
-            labels.add(lab)
-            if pat.search(lab):
-                genes.update(gs)
-    if not genes:
-        print(f"  no gene sets labelled /{pub['label']}/ in {folder}; labels there: {sorted(labels)[:40]}")
-        return None
-    return ({"UniProt": "uniprot", "entrezgene": "entrez"}[pub["namespace"]], genes)
+def genes_published(mirror, cfg):
+    """Static sources whose files are only on the build server: their native IDs from the newest
+    mirrored release that still holds them (a source can be empty or missing in later releases).
+    cfg['published'] gives the namespace, the gene set label and optionally part of the file name."""
+    pub = cfg["published"]
+    pat, fpat = re.compile(pub["label"], re.I), re.compile(pub.get("file", ""), re.I)
+    for rel in sorted((p for p in Path(mirror).iterdir() if release_date(p.name)),
+                      key=lambda p: release_date(p.name), reverse=True):
+        genes = set()
+        for f in (rel / "Human" / pub["namespace"]).rglob("*.gmt"):
+            if is_combined(f.name) or not fpat.search(f.name):
+                continue
+            for name, _, gs in read_gmt(f):
+                if any(pat.search(b) for b in name.split("%")[1:-1]):
+                    genes.update(g for g in gs if g)
+        if genes:
+            return {"UniProt": "uniprot", "entrezgene": "entrez"}[pub["namespace"]], genes, rel.name
+    return None
 
 
 # ------------------------------------------------------------------ decay
@@ -170,8 +170,8 @@ def main():
     ap.add_argument("--ledger", required=True)
     ap.add_argument("--raw", default="raw")
     ap.add_argument("--outdir", required=True)
-    ap.add_argument("--published", help="a mirrored published release (fetch_published.py) for the "
-                                        "static sources that are not in git")
+    ap.add_argument("--published", help="folder of mirrored published releases (fetch_published.py), for "
+                                        "the static sources that are not in git")
     a = ap.parse_args()
     out = Path(a.outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -209,8 +209,10 @@ def main():
             if cfg["status"] == "static" and "published" in cfg and s not in genesets:
                 r = genes_published(a.published, cfg)
                 if r:
-                    genesets[s] = r
-                    print(f"{s}: {len(r[1]):,} {r[0]} IDs from {a.published}")
+                    genesets[s] = r[:2]
+                    print(f"{s}: {len(r[1]):,} {r[0]} IDs from the {r[2]} release")
+                else:
+                    print(f"{s}: its native IDs are in no mirrored release")
     rows = []
     avail = available_snapshots()
     months = sorted({nearest(m, avail) for m in a.months})
@@ -227,22 +229,28 @@ def main():
     dec.to_csv(out / "decay.tsv", sep="\t", index=False)
     print(dec.to_string(index=False))
 
-    fig, ax = plt.subplots(figsize=(8, 3.8))
     dec["date"] = pd.to_datetime(dec["month"])
-    for i, (s, d) in enumerate(dec.groupby("source", sort=False)):
-        idt = d["id_type"].iloc[0]
-        ax.plot(d["date"], d["decay_pct"], color=SERIES[i], marker="o", label=f"{s} ({idt}, {d['genes'].iloc[0]:,} genes)")
+    order = dec.groupby("source")["decay_pct"].last().sort_values(ascending=False).index
+    rows_n = -(-len(order) // 3)
+    fig, axes = plt.subplots(rows_n, 3, figsize=(10, 2.3 * rows_n), sharex=True, sharey=True, squeeze=False)
+    for ax in axes.flat[len(order):]:
+        ax.set_visible(False)
+    for ax, s in zip(axes.flat, order):
+        d = dec[dec["source"] == s]
+        ax.plot(d["date"], d["decay_pct"], color=SERIES[0], marker="o", markersize=3)
         label_end(ax, d["date"].iloc[-1], d["decay_pct"].iloc[-1], f"{d['decay_pct'].iloc[-1]:.1f}%")
-        if idt == "symbol":
-            ax.plot(d["date"], d["decay_after_rescue_pct"], color=SERIES[i], ls="--", marker="o",
-                    label=f"{s} after previous-symbol rescue")
+        if d["id_type"].iloc[0] == "symbol":
+            ax.plot(d["date"], d["decay_after_rescue_pct"], color=SERIES[0], ls="--")
             label_end(ax, d["date"].iloc[-1], d["decay_after_rescue_pct"].iloc[-1],
-                      f"{d['decay_after_rescue_pct'].iloc[-1]:.1f}%")
-    ax.set_ylabel("% of genes not current in HGNC")
-    ax.set_title("Identifier decay of static sources")
-    ax.set_ylim(bottom=0)
-    ax.legend(fontsize=8, loc="center left", bbox_to_anchor=(0.01, 0.62))
-    fig.text(0.01, -0.02, "HGNC monthly snapshots; 'not current' = no approved gene with that ID", color=TEXT2, fontsize=8)
+                      f"{d['decay_after_rescue_pct'].iloc[-1]:.1f}% after rescue")
+        ax.set_title(f"{s} ({d['id_type'].iloc[0]}, {d['genes'].iloc[0]:,})", fontsize=9)
+        ax.tick_params(axis="x", labelsize=8)
+    axes[0][0].set_ylim(bottom=0)
+    fig.supylabel("% of genes not current in HGNC", fontsize=9, color=TEXT2)
+    fig.suptitle("Identifier decay of static sources (ID type, number of genes)", fontsize=11, fontweight="bold")
+    fig.text(0.01, -0.02, "HGNC monthly snapshots; 'not current' = no approved gene with that ID; "
+                          "dashed = after looking up previous symbols", color=TEXT2, fontsize=8)
+    fig.tight_layout()
     fig.savefig(out / "decay.png")
     plt.close(fig)
 

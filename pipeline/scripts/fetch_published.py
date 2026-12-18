@@ -50,18 +50,21 @@ def main():
                          f"{a.window[0]}:00 and {a.window[1]}:00 ET.")
     archive = a.archive.rstrip("/") + "/"
     rels = sorted((d for d in listing(archive) if release_date(d)), key=release_date)[-a.releases:]
+    incomplete = []
     for rel in rels:
         name = rel.strip("/")
         root = Path(a.out) / name
         if (root / "_done").exists():
             continue
         base = archive + name + "/"
+        failed = 0
         urls = [base + f for f in listing(base) if f.endswith((".txt", ".log"))]
         for ns in a.namespaces:
             try:
                 urls += [u for u in walk(f"{base}Human/{ns}/") if u.endswith(".gmt")]
-            except Exception as e:  # noqa: BLE001 - a release without this namespace
-                print(f"{name}: no Human/{ns}/ ({e})")
+            except Exception as e:  # noqa: BLE001
+                print(f"{name}: could not list Human/{ns}/ ({e})")
+                failed += 1
         for u in urls:
             dest = root / u[len(base):]
             if dest.exists():
@@ -73,10 +76,16 @@ def main():
                 fetch(u, dest)
             except Exception as e:  # noqa: BLE001
                 print(f"  failed {u}: {e}")
+                failed += 1
                 continue
             time.sleep(1)
+        if failed:  # no marker, so the next run retries the missing files
+            incomplete.append(name)
+            continue
         (root / "_done").write_text("")
         print(f"done {name}: {len(urls)} files")
+    if incomplete:
+        raise SystemExit(f"incomplete, rerun to retry: {', '.join(incomplete)}")
 
 
 if __name__ == "__main__":

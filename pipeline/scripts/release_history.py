@@ -21,6 +21,8 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 from common import USER_AGENT
 from release_stats import file_key, series_table, summarise_lines
@@ -28,6 +30,8 @@ from plotstyle import SERIES, TEXT2, plt
 
 S = requests.Session()
 S.headers["User-Agent"] = USER_AGENT
+# the lab server now and then drops a connection without answering
+S.mount("https://", HTTPAdapter(max_retries=Retry(total=5, backoff_factor=2, status_forcelist=[500, 502, 503, 504])))
 ET = ZoneInfo("America/Toronto")
 
 
@@ -51,13 +55,15 @@ def release_date(folder):
 def summarise(url, approved):
     with S.get(url, stream=True, timeout=600) as r:
         r.raise_for_status()
-        return summarise_lines(r.iter_lines(decode_unicode=True), approved)
+        # the server sends no charset, so decode here (iter_lines would hand back bytes)
+        return summarise_lines((b.decode("utf-8", "replace") for b in r.iter_lines()), approved)
 
 
 def collect(archive, cache, approved, window):
     cache = Path(cache)
     releases = sorted((d for d in listing(archive) if release_date(d)), key=release_date)
     print(f"{len(releases)} dated releases in the archive")
+    complete = True
     for rel in releases:
         base = f"{archive.rstrip('/')}/{rel.strip('/')}/Human/symbol/"
         done_marker = cache / rel.strip("/") / "_done"
@@ -67,7 +73,9 @@ def collect(archive, cache, approved, window):
             divisions = [d for d in listing(base) if d.endswith("/")]
         except requests.RequestException as e:
             print(f"skip {rel}: {e}")
+            complete = False
             continue
+        rel_ok = True
         for div in divisions:
             for f in [x for x in listing(base + div) if x.endswith(".gmt")]:
                 out = cache / rel.strip("/") / f"{div.strip('/')}__{f}.json"
@@ -80,14 +88,18 @@ def collect(archive, cache, approved, window):
                     res = summarise(base + div + f, approved)
                 except requests.RequestException as e:
                     print(f"  failed {rel}{div}{f}: {e}")
+                    rel_ok = False
                     continue
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_text(json.dumps(res))
                 time.sleep(1)  # be gentle with the lab server
+        if not rel_ok:  # no marker, so the next run retries the missing files
+            complete = False
+            continue
         done_marker.parent.mkdir(parents=True, exist_ok=True)
         done_marker.write_text("")
         print(f"done {rel}")
-    return True
+    return complete
 
 
 def assemble(cache):

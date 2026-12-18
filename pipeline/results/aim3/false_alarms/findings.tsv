@@ -1,0 +1,405 @@
+release	level	check	status	file	source	value	limit	detail	kind
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		385.0		gene sets with no genes; first at line(s) 76, 85, 93, 106, 136	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		5.0		gene sets with no genes; first at line(s) 1319, 1652, 3194, 5442, 6101	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2.0		gene sets with no genes; first at line(s) 623, 1945	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		15.0		gene sets with no genes; first at line(s) 14, 399, 501, 905, 1197	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_April_01_2025_symbol.gmt		2.0		gene sets with no genes; first at line(s) 15929, 20680	baseline
+April_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_April_01_2025_symbol.gmt		1326.0		1326 IDs appear more than once, e.g. GO:0045727, GO:0070050, GO:0042823, GO:0086021, GO:0071870	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_April_01_2025_symbol.gmt		7.0		gene sets with no genes; first at line(s) 7589, 15652, 18000, 19660, 19932	baseline
+April_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_April_01_2025_symbol.gmt		1383.0		1383 IDs appear more than once, e.g. GO:0045727, GO:0070050, GO:0042823, GO:0086021, GO:0031989	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 7589	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_with_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 872	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 706, 5457	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		5.0		gene sets with no genes; first at line(s) 1234, 2894, 3166, 3576, 4566	baseline
+April_01_2025	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_April_01_2025_symbol.gmt		1.0		lines with fewer than 3 tab-separated fields; first at line(s) 23790	baseline
+April_01_2025	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_April_01_2025_symbol.gmt		52108.0		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_April_01_2025_symbol.gmt		114.0		gene sets with no genes; first at line(s) 12, 419, 594, 1302, 2589	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_April_01_2025_symbol.gmt		8.0		gene sets with no genes; first at line(s) 221, 455, 934, 1137, 1476	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_April_01_2025_symbol.gmt		4.0		gene sets with no genes; first at line(s) 165, 226, 304, 484	baseline
+April_01_2025	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_April_01_2025_symbol.gmt		4.0		gene sets with no genes; first at line(s) 35, 48, 427, 1051	baseline
+April_01_2025	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	19.88	5.0	1008 of 5071 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA3, ABCA4, ABCA7	baseline
+April_01_2025	content	genes_kept	FAIL	Human_IOB_April_01_2025_symbol.gmt	entrezgene	23.14	5.0	273 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	baseline
+April_01_2025	content	genes_kept	FAIL	Human_MSigdb_April_01_2025_symbol.gmt	entrezgene	21.94	5.0	687 of 3131 protein-coding genes of the entrezgene file are missing, e.g. ABCA3, ABI1, ABI2, ABL1, ABR	baseline
+April_01_2025	content	genes_kept	FAIL	Human_NetPath_April_01_2025_symbol.gmt	entrezgene	23.24	5.0	268 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACLY, ACP1, ACTB	baseline
+April_01_2025	content	genes_kept	FAIL	Human_PFOCR_April_01_2025_symbol.gmt	entrezgene	18.84	5.0	2653 of 14081 protein-coding genes of the entrezgene file are missing, e.g. A1BG, AARD, ABCA12, ABCA3, ABCA4	baseline
+April_01_2025	content	genes_kept	FAIL	Human_WikiPathways_April_01_2025_symbol.gmt	entrezgene	20.29	5.0	1729 of 8521 protein-coding genes of the entrezgene file are missing, e.g. ABCA1, ABCC4, ABI1, ABI2, ABL1	baseline
+April_01_2025	content	genes_kept	FAIL	Human_TranscriptionFactors_MSigdb_April_01_2025_symbol.gmt	entrezgene	18.87	5.0	3316 of 17573 protein-coding genes of the entrezgene file are missing, e.g. A1BG, A2ML1, AARD, ABCA12, ABCA3	baseline
+April_01_2025	content	genes_kept	FAIL	Human_miRs_MSigdb_April_01_2025_symbol.gmt	entrezgene	18.65	5.0	3084 of 16540 protein-coding genes of the entrezgene file are missing, e.g. A1BG, A2ML1, AARD, ABCA12, ABCA3	baseline
+April_01_2025	drift	median_size_change	WARN		WIKIPATHWAYS	11.11	-1.00..1.00	18 -> 20 vs last release (2025-03-01 00:00:00)	baseline
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		391.0		gene sets with no genes; first at line(s) 76, 85, 93, 106, 136	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		5.0		gene sets with no genes; first at line(s) 1319, 1652, 3194, 5442, 6101	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2.0		gene sets with no genes; first at line(s) 623, 1946	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		15.0		gene sets with no genes; first at line(s) 14, 399, 501, 904, 1196	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_May_01_2025_symbol.gmt		2.0		gene sets with no genes; first at line(s) 15929, 20680	standing
+May_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_May_01_2025_symbol.gmt		1326.0		1326 IDs appear more than once, e.g. GO:0045727, GO:0070050, GO:0042823, GO:0086021, GO:0071870	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_May_01_2025_symbol.gmt		7.0		gene sets with no genes; first at line(s) 7589, 15652, 18000, 19660, 19932	standing
+May_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_May_01_2025_symbol.gmt		1383.0		1383 IDs appear more than once, e.g. GO:0045727, GO:0070050, GO:0042823, GO:0086021, GO:0031989	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 7589	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_with_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 872	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 706, 5457	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		5.0		gene sets with no genes; first at line(s) 1234, 2894, 3166, 3576, 4566	standing
+May_01_2025	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_May_01_2025_symbol.gmt		1.0		lines with fewer than 3 tab-separated fields; first at line(s) 23790	standing
+May_01_2025	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_May_01_2025_symbol.gmt		52108.0		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_May_01_2025_symbol.gmt		128.0		gene sets with no genes; first at line(s) 12, 419, 594, 637, 1302	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_May_01_2025_symbol.gmt		1.0		gene sets with no genes; first at line(s) 902	new
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_May_01_2025_symbol.gmt		7.0		gene sets with no genes; first at line(s) 18, 207, 638, 988, 1557	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_May_01_2025_symbol.gmt		3.0		gene sets with no genes; first at line(s) 155, 230, 932	standing
+May_01_2025	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_May_01_2025_symbol.gmt		3.0		gene sets with no genes; first at line(s) 35, 48, 1051	standing
+May_01_2025	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.77	5.0	901 of 5071 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+May_01_2025	content	genes_kept	FAIL	Human_IOB_May_01_2025_symbol.gmt	entrezgene	20.42	5.0	241 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+May_01_2025	content	genes_kept	FAIL	Human_MSigdb_May_01_2025_symbol.gmt	entrezgene	19.04	5.0	596 of 3131 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ABR, ACE, ACP1	standing
+May_01_2025	content	genes_kept	FAIL	Human_NetPath_May_01_2025_symbol.gmt	entrezgene	20.82	5.0	240 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+May_01_2025	content	genes_kept	FAIL	Human_PFOCR_May_01_2025_symbol.gmt	entrezgene	16.7	5.0	2352 of 14081 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABHD14B	standing
+May_01_2025	content	genes_kept	FAIL	Human_WikiPathways_May_01_2025_symbol.gmt	entrezgene	17.95	5.0	1530 of 8525 protein-coding genes of the entrezgene file are missing, e.g. ABCA1, ABCC4, ABI1, ABL1, ACAA1	standing
+May_01_2025	content	genes_kept	FAIL	Human_miRs_MSigdb_May_01_2025_symbol.gmt	entrezgene	16.5	5.0	2729 of 16540 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, AARD, ABCA12, ABCB7, ABCC4	standing
+May_01_2025	content	genes_kept	FAIL	Human_TranscriptionFactors_MSigdb_May_01_2025_symbol.gmt	entrezgene	16.12	5.0	2833 of 17573 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, AARD, ABCA12, ABCA7, ABCC4	standing
+May_01_2025	drift	median_size_change	WARN		IOB	-2.0	-1.00..1.00	25 -> 24.5 vs last release (2025-04-01 00:00:00)	new
+May_01_2025	drift	median_size_change	WARN		REACTOME	1.75	-1.00..1.00	14.25 -> 14.5 vs last release (2025-04-01 00:00:00)	new
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		393.0		gene sets with no genes; first at line(s) 76, 85, 93, 106, 136	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		5.0		gene sets with no genes; first at line(s) 1319, 1652, 3194, 5442, 6101	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2.0		gene sets with no genes; first at line(s) 623, 1945	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		15.0		gene sets with no genes; first at line(s) 14, 399, 501, 905, 1197	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_June_01_2025_symbol.gmt		3.0		gene sets with no genes; first at line(s) 14026, 15922, 20676	standing
+June_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_June_01_2025_symbol.gmt		1320.0		1320 IDs appear more than once, e.g. GO:0045727, GO:0070050, GO:0042823, GO:0086021, GO:0071870	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_June_01_2025_symbol.gmt		4.0		gene sets with no genes; first at line(s) 7337, 12440, 19639, 20320	standing
+June_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_June_01_2025_symbol.gmt		1375.0		1375 IDs appear more than once, e.g. GO:0045727, GO:0070050, GO:0042823, GO:0086021, GO:0031989	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 7337, 12440	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_no_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 680	new
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 704, 5458	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 2883, 3564	standing
+June_01_2025	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_June_01_2025_symbol.gmt		1.0		lines with fewer than 3 tab-separated fields; first at line(s) 23790	standing
+June_01_2025	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_June_01_2025_symbol.gmt		52108.0		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_June_01_2025_symbol.gmt		128.0		gene sets with no genes; first at line(s) 12, 419, 594, 637, 1302	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_June_01_2025_symbol.gmt		1.0		gene sets with no genes; first at line(s) 993	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_June_01_2025_symbol.gmt		7.0		gene sets with no genes; first at line(s) 18, 207, 638, 988, 1557	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_June_01_2025_symbol.gmt		3.0		gene sets with no genes; first at line(s) 483, 775, 785	standing
+June_01_2025	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_June_01_2025_symbol.gmt		3.0		gene sets with no genes; first at line(s) 35, 48, 1051	standing
+June_01_2025	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.74	5.0	899 of 5069 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+June_01_2025	content	genes_kept	FAIL	Human_IOB_June_01_2025_symbol.gmt	entrezgene	20.42	5.0	241 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+June_01_2025	content	genes_kept	FAIL	Human_MSigdb_June_01_2025_symbol.gmt	entrezgene	19.04	5.0	596 of 3131 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ABR, ACE, ACP1	standing
+June_01_2025	content	genes_kept	FAIL	Human_NetPath_June_01_2025_symbol.gmt	entrezgene	20.82	5.0	240 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+June_01_2025	content	genes_kept	FAIL	Human_PFOCR_June_01_2025_symbol.gmt	entrezgene	16.7	5.0	2352 of 14081 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABHD14B	standing
+June_01_2025	content	genes_kept	FAIL	Human_WikiPathways_June_01_2025_symbol.gmt	entrezgene	17.9	5.0	1532 of 8558 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ACAA1, ACAA2	standing
+June_01_2025	content	genes_kept	FAIL	Human_TranscriptionFactors_MSigdb_June_01_2025_symbol.gmt	entrezgene	16.12	5.0	2833 of 17573 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, AARD, ABCA12, ABCA7, ABCC4	standing
+June_01_2025	content	genes_kept	FAIL	Human_miRs_MSigdb_June_01_2025_symbol.gmt	entrezgene	16.5	5.0	2729 of 16540 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, AARD, ABCA12, ABCB7, ABCC4	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		399		gene sets with no genes; first at line(s) 76, 85, 93, 106, 136	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		5		gene sets with no genes; first at line(s) 1319, 1652, 3194, 5442, 6101	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2		gene sets with no genes; first at line(s) 623, 1945	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		15		gene sets with no genes; first at line(s) 14, 399, 501, 905, 1197	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_September_01_2025_symbol.gmt		6		gene sets with no genes; first at line(s) 10129, 11872, 12477, 15440, 17949	standing
+September_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_September_01_2025_symbol.gmt		1317		1317 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_September_01_2025_symbol.gmt		5		gene sets with no genes; first at line(s) 12386, 18595, 19619, 20306, 21829	standing
+September_01_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_September_01_2025_symbol.gmt		1367		1367 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		3		gene sets with no genes; first at line(s) 10129, 11872, 12477	new
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 12386	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		3		gene sets with no genes; first at line(s) 249, 2758, 3413	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		4		gene sets with no genes; first at line(s) 1885, 2909, 3596, 5119	standing
+September_01_2025	technical	file_not_empty	FAIL	Human/symbol/Pathways/Human_HumanCyc_September_01_2025_symbol.gmt				file is empty	new
+September_01_2025	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_September_01_2025_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+September_01_2025	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_September_01_2025_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_September_01_2025_symbol.gmt		121		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_September_01_2025_symbol.gmt		2		gene sets with no genes; first at line(s) 898, 986	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_September_01_2025_symbol.gmt		7		gene sets with no genes; first at line(s) 4, 18, 45, 114, 432	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_September_01_2025_symbol.gmt		3		gene sets with no genes; first at line(s) 161, 457, 577	standing
+September_01_2025	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_September_01_2025_symbol.gmt		3		gene sets with no genes; first at line(s) 35, 48, 1051	standing
+September_01_2025	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.89	5.0	916 of 5120 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+September_01_2025	content	genes_kept	FAIL	Human_IOB_September_01_2025_symbol.gmt	entrezgene	20.42	5.0	241 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+September_01_2025	content	genes_kept	FAIL	Human_MSigdb_September_01_2025_symbol.gmt	entrezgene	19.07	5.0	597 of 3131 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ABR, ACE, ACP1	standing
+September_01_2025	content	genes_kept	FAIL	Human_NetPath_September_01_2025_symbol.gmt	entrezgene	20.82	5.0	240 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+September_01_2025	content	genes_kept	FAIL	Human_PFOCR_September_01_2025_symbol.gmt	entrezgene	16.72	5.0	2382 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+September_01_2025	content	genes_kept	FAIL	Human_WikiPathways_September_01_2025_symbol.gmt	entrezgene	17.93	5.0	1551 of 8648 protein-coding genes of the entrezgene file are missing, e.g. AAMP, ABCC4, ABI1, ABL1, ACAA1	standing
+September_01_2025	content	genes_kept	FAIL	Human_TranscriptionFactors_MSigdb_September_01_2025_symbol.gmt	entrezgene	16.09	5.0	2827 of 17573 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, AARD, ABCA12, ABCA7, ABCC4	standing
+September_01_2025	content	genes_kept	FAIL	Human_miRs_MSigdb_September_01_2025_symbol.gmt	entrezgene	21.43	5.0	3544 of 16540 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, AACS, AAMDC, AARD, AASDH	standing
+September_01_2025	content	genes_kept	FAIL	Human_miRs_MSigdb_September_01_2025_symbol.gmt	uniprot	6.55	5.0	593 of 9049 protein-coding genes of the uniprot file are missing, e.g. ABCC10, ABI3, ACKR5, ACP6, ACVR1C	new
+September_01_2025	drift	unique_ids_change	WARN		GOCC no_GO_iea	1.39	-1.00..1.00	1872 -> 1898 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	unique_ids_change	WARN		GOMF no_GO_iea	1.31	-1.00..1.00	6090 -> 6170 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	unique_ids_change	WARN		PFOCR	7.29	-1.00..1.00	52107 -> 55904 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	unique_ids_change	WARN		REACTOME	1.07	-1.00..1.00	2722 -> 2751 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	unique_ids_change	WARN		WIKIPATHWAYS	1.7	-0.71..1.29	942 -> 958 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	median_size_change	WARN		GOMF no_GO_iea	-25.0	-1.00..1.00	4 -> 3 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	median_size_change	WARN		MSIGDB_C3	-1.68	-1.00..1.00	149 -> 146.5 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	drift	median_size_change	WARN		REACTOME	-3.45	-1.00..1.00	14.5 -> 14 vs last release (2025-06-01 00:00:00)	new
+September_01_2025	technical	source_present	FAIL		HUMANCYC			in the last release (2025-06-01 00:00:00) but missing now	new
+November_03_2025	technical	expected_file	FAIL	Human_WikiPathways_symbol.gmt				in the last release but missing now	new
+November_03_2025	technical	expected_file	FAIL	Human_miRs_MSigdb_symbol.gmt				in the last release but missing now	new
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		386		gene sets with no genes; first at line(s) 25, 77, 86, 94, 107	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		5		gene sets with no genes; first at line(s) 1319, 1651, 3194, 5442, 6101	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2		gene sets with no genes; first at line(s) 623, 1945	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		15		gene sets with no genes; first at line(s) 14, 399, 501, 905, 1196	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_November_03_2025_symbol.gmt		6		gene sets with no genes; first at line(s) 10055, 11786, 12390, 15354, 17857	standing
+November_03_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_November_03_2025_symbol.gmt		1307		1307 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_November_03_2025_symbol.gmt		5		gene sets with no genes; first at line(s) 12309, 18506, 19527, 20216, 21733	standing
+November_03_2025	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_November_03_2025_symbol.gmt		1357		1357 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		3		gene sets with no genes; first at line(s) 10055, 11786, 12390	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 12309	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		3		gene sets with no genes; first at line(s) 250, 2753, 3410	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		4		gene sets with no genes; first at line(s) 1883, 2904, 3593, 5110	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_November_03_2025_symbol.gmt		150		gene sets with no genes; first at line(s) 51, 52, 53, 54, 55	new
+November_03_2025	content	unique_ids	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_November_03_2025_symbol.gmt		150		50 IDs appear more than once, e.g. HALLMARK_GLYCOLYSIS, HALLMARK_P53_PATHWAY, HALLMARK_KRAS_SIGNALING_DN, HALLMARK_COMPLEMENT, HALLMARK_MYOGENESIS	new
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_HumanCyc_November_03_2025_symbol.gmt		6		gene sets with no genes; first at line(s) 8, 40, 66, 125, 342	new
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_MSigdb_November_03_2025_symbol.gmt		2928		gene sets with no genes; first at line(s) 489, 490, 491, 492, 493	new
+November_03_2025	content	unique_ids	FAIL	Human/symbol/Pathways/Human_MSigdb_November_03_2025_symbol.gmt		2928		488 IDs appear more than once, e.g. BIOCARTA_P53HYPOXIA_PATHWAY, BIOCARTA_GATA3_PATHWAY, BIOCARTA_FMLP_PATHWAY, PID_UPA_UPAR_PATHWAY, PID_GMCSF_PATHWAY	new
+November_03_2025	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_November_03_2025_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+November_03_2025	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_November_03_2025_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_November_03_2025_symbol.gmt		120		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_November_03_2025_symbol.gmt		1		gene sets with no genes; first at line(s) 932	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_November_03_2025_symbol.gmt		7		gene sets with no genes; first at line(s) 65, 210, 391, 1005, 1327	standing
+November_03_2025	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_November_03_2025_symbol.gmt		1316		gene sets with no genes; first at line(s) 1, 2, 3, 4, 5	new
+November_03_2025	content	unique_ids	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_November_03_2025_symbol.gmt		1316		658 IDs appear more than once, e.g. MZF1_02, AP3_Q6, RYTTCCTG_ETS2_B, YGTCCTTGR_UNKNOWN, GGGNNTTTCC_NFKB_Q6_01	new
+November_03_2025	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.79	5.0	914 of 5137 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+November_03_2025	content	genes_kept	FAIL	Human_IOB_November_03_2025_symbol.gmt	entrezgene	20.42	5.0	241 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+November_03_2025	content	genes_kept	FAIL	Human_MSigdb_November_03_2025_symbol.gmt	entrezgene	19.1	5.0	598 of 3131 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ABR, ACE, ACP1	standing
+November_03_2025	content	genes_kept	FAIL	Human_NetPath_November_03_2025_symbol.gmt	entrezgene	20.82	5.0	240 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+November_03_2025	content	genes_kept	FAIL	Human_PFOCR_November_03_2025_symbol.gmt	entrezgene	16.72	5.0	2382 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+November_03_2025	content	genes_kept	FAIL	Human_TranscriptionFactors_MSigdb_November_03_2025_symbol.gmt	entrezgene	16.62	5.0	2594 of 15609 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABCC4, ABHD14B	standing
+November_03_2025	drift	unique_ids_change	WARN		HUMANCYC			new series: not in the last release	new
+November_03_2025	drift	unique_ids_change	WARN		MSIGDB_C3	-82.28	-1.00..1.00	3713 -> 658 vs last release (2025-09-01 00:00:00)	new
+November_03_2025	drift	median_size_change	WARN		HUMANCYC			new series: not in the last release	new
+November_03_2025	drift	median_size_change	WARN		MSIGDBHALLMARK	-100.0	-1.00..1.00	143.5 -> 0 vs last release (2025-09-01 00:00:00)	new
+November_03_2025	drift	median_size_change	WARN		MSIGDB_C2	-100.0	-1.00..1.00	17 -> 0 vs last release (2025-09-01 00:00:00)	new
+November_03_2025	drift	median_size_change	WARN		MSIGDB_C3	-100.0	-1.00..1.00	146.5 -> 0 vs last release (2025-09-01 00:00:00)	standing
+November_03_2025	drift	median_size_change	WARN		REACTOME	1.79	-1.00..1.00	14 -> 14.25 vs last release (2025-09-01 00:00:00)	standing
+November_03_2025	technical	source_present	FAIL		WIKIPATHWAYS			in the last release (2025-09-01 00:00:00) but missing now	new
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		417		gene sets with no genes; first at line(s) 77, 86, 94, 107, 137	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		7		gene sets with no genes; first at line(s) 546, 1419, 1784, 3452, 4231	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2		gene sets with no genes; first at line(s) 659, 2074	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		10		gene sets with no genes; first at line(s) 16, 1173, 1310, 1475, 1696	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_March_02_2026_symbol.gmt		4		gene sets with no genes; first at line(s) 2974, 13833, 17727, 18385	standing
+March_02_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_March_02_2026_symbol.gmt		1297		1297 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_March_02_2026_symbol.gmt		7		gene sets with no genes; first at line(s) 3415, 13607, 17088, 17873, 18744	standing
+March_02_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_March_02_2026_symbol.gmt		1343		1343 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 2974	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		2		gene sets with no genes; first at line(s) 3415, 13607	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_no_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 724	new
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		2		gene sets with no genes; first at line(s) 2753, 3411	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		5		gene sets with no genes; first at line(s) 1243, 2028, 2899, 3588, 4230	standing
+March_02_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_March_02_2026_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+March_02_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_March_02_2026_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_March_02_2026_symbol.gmt		120		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Panther_March_02_2026_symbol.gmt		1		gene sets with no genes; first at line(s) 100	new
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_March_01_2026_symbol.gmt		7		gene sets with no genes; first at line(s) 221, 424, 873, 1520, 2018	standing
+March_02_2026	technical	file_not_empty	FAIL	Human/symbol/Pathways/Human_Reactome_March_02_2026_symbol.gmt				file is empty	new
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_March_02_2026_symbol.gmt		3		gene sets with no genes; first at line(s) 281, 472, 675	new
+March_02_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_March_02_2026_symbol.gmt		3		gene sets with no genes; first at line(s) 35, 47, 1052	standing
+March_02_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.73	5.0	920 of 5188 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+March_02_2026	content	genes_kept	FAIL	Human_IOB_March_02_2026_symbol.gmt	entrezgene	20.34	5.0	240 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+March_02_2026	content	genes_kept	FAIL	Human_NetPath_March_02_2026_symbol.gmt	entrezgene	20.73	5.0	239 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+March_02_2026	content	genes_kept	FAIL	Human_PFOCR_March_02_2026_symbol.gmt	entrezgene	16.61	5.0	2367 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+March_02_2026	content	genes_kept	FAIL	Human_WikiPathways_March_02_2026_symbol.gmt	entrezgene	17.84	5.0	1552 of 8699 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ACAA1, ACAA2	new
+March_02_2026	drift	unique_ids_change	WARN		DRUGBANK	9.92	-1.00..1.00	13209 -> 14519 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	unique_ids_change	WARN		GOBP with_GO_iea	-5.15	-1.00..1.00	14610 -> 13858 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	unique_ids_change	WARN		GOCC no_GO_iea	-1.84	-1.00..1.00	1900 -> 1865 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	unique_ids_change	WARN		GOCC with_GO_iea	-1.29	-1.00..1.00	2013 -> 1987 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	unique_ids_change	WARN		HPO	1.41	-1.00..1.00	11632 -> 11796 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	unique_ids_change	WARN		HUMANCYC	-7.37	-1.00..1.00	380 -> 352 vs last release (2025-11-03 00:00:00)	standing
+March_02_2026	drift	unique_ids_change	WARN		MSIGDB_C3	464.44	-1.00..1.00	658 -> 3714 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	unique_ids_change	WARN		WIKIPATHWAYS			new series: not in the last release	new
+March_02_2026	drift	median_size_change	WARN		GOBP with_GO_iea	-14.29	-1.00..1.00	7 -> 6 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	median_size_change	WARN		PANTHER PATHWAY	-6.25	-1.00..1.00	16 -> 15 vs last release (2025-11-03 00:00:00)	new
+March_02_2026	drift	median_size_change	WARN		REACTOME	1.75	-1.00..1.00	14.25 -> 14.5 vs last release (2025-11-03 00:00:00)	standing
+March_02_2026	drift	median_size_change	WARN		WIKIPATHWAYS			new series: not in the last release	new
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		417.0		gene sets with no genes; first at line(s) 77, 86, 94, 107, 137	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		7.0		gene sets with no genes; first at line(s) 548, 1420, 1785, 3456, 4235	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2.0		gene sets with no genes; first at line(s) 661, 2079	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		8.0		gene sets with no genes; first at line(s) 16, 1305, 1469, 1704, 3028	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_March_20_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 16774, 17697, 18358	standing
+March_20_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_March_20_2026_symbol.gmt		1296.0		1296 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_March_20_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 3562, 18677, 19366	standing
+March_20_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_March_20_2026_symbol.gmt		1344.0		1344 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 3562	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		3.0		gene sets with no genes; first at line(s) 1844, 2767, 3428	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 2907, 3596	standing
+March_20_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_March_20_2026_symbol.gmt		1.0		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+March_20_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_March_20_2026_symbol.gmt		55905.0		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_March_20_2026_symbol.gmt		120.0		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_March_20_2026_symbol.gmt		1.0		gene sets with no genes; first at line(s) 851	new
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_March_20_2026_symbol.gmt		7.0		gene sets with no genes; first at line(s) 221, 424, 873, 1520, 2018	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_March_20_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 7, 166, 377	standing
+March_20_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_March_20_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 35, 47, 1052	standing
+March_20_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.73	5.0	920 of 5188 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+March_20_2026	content	genes_kept	FAIL	Human_IOB_March_20_2026_symbol.gmt	entrezgene	20.34	5.0	240 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+March_20_2026	content	genes_kept	FAIL	Human_NetPath_March_20_2026_symbol.gmt	entrezgene	20.73	5.0	239 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+March_20_2026	content	genes_kept	FAIL	Human_PFOCR_March_20_2026_symbol.gmt	entrezgene	16.61	5.0	2367 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+March_20_2026	content	genes_kept	FAIL	Human_WikiPathways_March_20_2026_symbol.gmt	entrezgene	17.81	5.0	1550 of 8702 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ACAA1, ACAA2	standing
+March_20_2026	drift	median_size_change	WARN		PANTHER PATHWAY	6.67	-1.00..1.00	15 -> 16 vs last release (2026-03-02 00:00:00)	new
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		417.0		gene sets with no genes; first at line(s) 77, 86, 94, 107, 137	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt		7.0		gene sets with no genes; first at line(s) 547, 1420, 1784, 3456, 4235	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt		2.0		gene sets with no genes; first at line(s) 662, 2080	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt		8.0		gene sets with no genes; first at line(s) 16, 1304, 1469, 1704, 3029	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_April_01_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 16774, 17697, 18358	standing
+April_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_April_01_2026_symbol.gmt		1296.0		1296 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_April_01_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 3562, 18677, 19366	standing
+April_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_April_01_2026_symbol.gmt		1344.0		1344 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0042823, GO:0086021	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1.0		gene sets with no genes; first at line(s) 3562	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		3.0		gene sets with no genes; first at line(s) 1844, 2767, 3428	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		2.0		gene sets with no genes; first at line(s) 2907, 3596	standing
+April_01_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_April_01_2026_symbol.gmt		1.0		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+April_01_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_April_01_2026_symbol.gmt		55905.0		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_April_01_2026_symbol.gmt		120.0		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Panther_April_01_2026_symbol.gmt		1.0		gene sets with no genes; first at line(s) 132	new
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_April_01_2026_symbol.gmt		7.0		gene sets with no genes; first at line(s) 221, 424, 873, 1520, 2018	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_April_01_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 7, 166, 377	standing
+April_01_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_April_01_2026_symbol.gmt		3.0		gene sets with no genes; first at line(s) 35, 47, 1052	standing
+April_01_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.73	5.0	920 of 5188 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+April_01_2026	content	genes_kept	FAIL	Human_IOB_April_01_2026_symbol.gmt	entrezgene	20.34	5.0	240 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+April_01_2026	content	genes_kept	FAIL	Human_NetPath_April_01_2026_symbol.gmt	entrezgene	20.73	5.0	239 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+April_01_2026	content	genes_kept	FAIL	Human_PFOCR_April_01_2026_symbol.gmt	entrezgene	16.61	5.0	2367 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+April_01_2026	content	genes_kept	FAIL	Human_WikiPathways_April_01_2026_symbol.gmt	entrezgene	17.81	5.0	1550 of 8702 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ACAA1, ACAA2	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		417		gene sets with no genes; first at line(s) 77, 86, 94, 107, 137	standing
+May_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt				file is empty	new
+May_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt				file is empty	new
+May_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt				file is empty	new
+May_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_illicit_symbol.gmt				file is empty	new
+May_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_nutraceutical_symbol.gmt				file is empty	new
+May_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_withdrawn_symbol.gmt				file is empty	new
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_May_01_2026_symbol.gmt		9		gene sets with no genes; first at line(s) 2648, 15901, 17811, 17818, 18191	standing
+May_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_May_01_2026_symbol.gmt		1290		1290 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0071870	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_May_01_2026_symbol.gmt		5		gene sets with no genes; first at line(s) 15536, 17581, 18733, 19426, 21351	standing
+May_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_May_01_2026_symbol.gmt		1337		1337 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0031989	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 2648	new
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_with_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 1804	new
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		8		gene sets with no genes; first at line(s) 910, 2820, 2827, 3200, 3503	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		4		gene sets with no genes; first at line(s) 1761, 2913, 3606, 5531	standing
+May_01_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_May_01_2026_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+May_01_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_May_01_2026_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_May_01_2026_symbol.gmt		120		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_May_01_2026_symbol.gmt		7		gene sets with no genes; first at line(s) 28, 120, 196, 449, 872	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_May_01_2026_symbol.gmt		3		gene sets with no genes; first at line(s) 58, 132, 835	standing
+May_01_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_May_01_2026_symbol.gmt		3		gene sets with no genes; first at line(s) 35, 47, 1052	standing
+May_01_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	17.73	5.0	920 of 5188 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+May_01_2026	content	genes_kept	FAIL	Human_IOB_May_01_2026_symbol.gmt	entrezgene	20.34	5.0	240 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+May_01_2026	content	genes_kept	FAIL	Human_NetPath_May_01_2026_symbol.gmt	entrezgene	20.73	5.0	239 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+May_01_2026	content	genes_kept	FAIL	Human_PFOCR_May_01_2026_symbol.gmt	entrezgene	16.61	5.0	2367 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+May_01_2026	content	genes_kept	FAIL	Human_WikiPathways_May_01_2026_symbol.gmt	entrezgene	17.83	5.0	1552 of 8706 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ACAA1, ACAA2	standing
+May_01_2026	drift	unique_ids_change	WARN		GOCC no_GO_iea	5.53	-1.00..1.00	1880 -> 1984 vs last release (2026-04-01 00:00:00)	new
+May_01_2026	drift	unique_ids_change	WARN		GOCC with_GO_iea	4.45	-1.00..1.00	1999 -> 2088 vs last release (2026-04-01 00:00:00)	new
+May_01_2026	drift	unique_ids_change	WARN		GOMF no_GO_iea	2.25	-1.00..1.00	6180 -> 6319 vs last release (2026-04-01 00:00:00)	new
+May_01_2026	technical	source_present	FAIL		DRUGBANK			in the last release (2026-04-01 00:00:00) but missing now	new
+September_14_2026	technical	expected_file	FAIL	Human_miRs_MSigdb_symbol.gmt				in the last release but missing now	new
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		452		gene sets with no genes; first at line(s) 42, 79, 88, 96, 109	standing
+September_14_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt				file is empty	standing
+September_14_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt				file is empty	standing
+September_14_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt				file is empty	standing
+September_14_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_illicit_symbol.gmt				file is empty	standing
+September_14_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_nutraceutical_symbol.gmt				file is empty	standing
+September_14_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_withdrawn_symbol.gmt				file is empty	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_September_14_2026_symbol.gmt		5		gene sets with no genes; first at line(s) 4582, 13227, 16836, 17746, 18422	standing
+September_14_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_September_14_2026_symbol.gmt		1274		1274 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0071870	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_September_14_2026_symbol.gmt		3		gene sets with no genes; first at line(s) 6906, 18663, 19355	standing
+September_14_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_September_14_2026_symbol.gmt		1322		1322 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0031989	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 4582	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 6906	new
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_no_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 295	new
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		3		gene sets with no genes; first at line(s) 1915, 2825, 3501	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		2		gene sets with no genes; first at line(s) 2914, 3606	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_September_14_2026_symbol.gmt		300		gene sets with no genes; first at line(s) 51, 52, 53, 54, 55	new
+September_14_2026	content	unique_ids	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_September_14_2026_symbol.gmt		300		50 IDs appear more than once, e.g. HALLMARK_GLYCOLYSIS, HALLMARK_P53_PATHWAY, HALLMARK_KRAS_SIGNALING_DN, HALLMARK_COMPLEMENT, HALLMARK_MYOGENESIS	new
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_IOB_September_14_2026_symbol.gmt		1		gene sets with no genes; first at line(s) 26	new
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_MSigdb_September_14_2026_symbol.gmt		2928		gene sets with no genes; first at line(s) 1, 2, 3, 4, 5	new
+September_14_2026	content	unique_ids	FAIL	Human/symbol/Pathways/Human_MSigdb_September_14_2026_symbol.gmt		2928		488 IDs appear more than once, e.g. BIOCARTA_P53HYPOXIA_PATHWAY, BIOCARTA_GATA3_PATHWAY, BIOCARTA_FMLP_PATHWAY, PID_UPA_UPAR_PATHWAY, PID_GMCSF_PATHWAY	new
+September_14_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_September_14_2026_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+September_14_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_September_14_2026_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_September_14_2026_symbol.gmt		154		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_September_14_2026_symbol.gmt		1		gene sets with no genes; first at line(s) 869	new
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_September_14_2026_symbol.gmt		7		gene sets with no genes; first at line(s) 16, 214, 614, 1000, 1974	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_September_14_2026_symbol.gmt		2		gene sets with no genes; first at line(s) 134, 954	standing
+September_14_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_September_14_2026_symbol.gmt		787		gene sets with no genes; first at line(s) 48, 232, 242, 393, 394	new
+September_14_2026	content	unique_ids	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_September_14_2026_symbol.gmt		784		392 IDs appear more than once, e.g. CBX7_TARGET_GENES, GLI1_TARGET_GENES, E2F2_TARGET_GENES, FOXR2_TARGET_GENES, SUPT16H_TARGET_GENES	new
+September_14_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	18.58	5.0	968 of 5210 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+September_14_2026	content	genes_kept	FAIL	Human_IOB_September_14_2026_symbol.gmt	entrezgene	26.78	5.0	316 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+September_14_2026	content	genes_kept	FAIL	Human_IOB_September_14_2026_symbol.gmt	uniprot	8.07	5.0	43 of 533 protein-coding genes of the uniprot file are missing, e.g. ANAPC1, ANAPC2, CCNB2, CD44, CDC23	new
+September_14_2026	content	genes_kept	FAIL	Human_NetPath_September_14_2026_symbol.gmt	entrezgene	21.51	5.0	248 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+September_14_2026	content	genes_kept	FAIL	Human_PFOCR_September_14_2026_symbol.gmt	entrezgene	17.0	5.0	2422 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+September_14_2026	content	genes_kept	FAIL	Human_WikiPathways_September_14_2026_symbol.gmt	entrezgene	18.29	5.0	1595 of 8721 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ABLIM1, ACAA1	standing
+September_14_2026	drift	unique_ids_change	WARN		HPO	1.18	-1.00..1.00	11796 -> 11935 vs last release (2026-05-01 00:00:00)	new
+September_14_2026	drift	unique_ids_change	WARN		MSIGDB_C3	-89.45	-1.00..1.00	3714 -> 392 vs last release (2026-05-01 00:00:00)	new
+September_14_2026	drift	median_size_change	WARN		GOBP with_GO_iea	16.67	-1.00..1.00	6 -> 7 vs last release (2026-05-01 00:00:00)	new
+September_14_2026	drift	median_size_change	WARN		IOB	-6.12	-1.00..1.00	24.5 -> 23 vs last release (2026-05-01 00:00:00)	new
+September_14_2026	drift	median_size_change	WARN		MSIGDBHALLMARK	-100.0	-1.00..1.00	143.5 -> 0 vs last release (2026-05-01 00:00:00)	new
+September_14_2026	drift	median_size_change	WARN		MSIGDB_C2	-100.0	-1.00..1.00	17 -> 0 vs last release (2026-05-01 00:00:00)	new
+September_14_2026	drift	median_size_change	WARN		MSIGDB_C3	-100.0	-1.00..1.00	149 -> 0 vs last release (2026-05-01 00:00:00)	new
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		452		gene sets with no genes; first at line(s) 42, 79, 88, 96, 109	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt				file is empty	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt				file is empty	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt				file is empty	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_illicit_symbol.gmt				file is empty	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_nutraceutical_symbol.gmt				file is empty	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_withdrawn_symbol.gmt				file is empty	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_October_01_2026_symbol.gmt		19		gene sets with no genes; first at line(s) 4582, 12953, 13121, 13227, 13229	new
+October_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_October_01_2026_symbol.gmt		1274		1274 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0071870	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_October_01_2026_symbol.gmt		275		gene sets with no genes; first at line(s) 43, 58, 72, 102, 125	new
+October_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_October_01_2026_symbol.gmt		1322		1322 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0031989	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 4582	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		273		gene sets with no genes; first at line(s) 43, 58, 72, 102, 125	new
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_cc_no_GO_iea_symbol.gmt		15		gene sets with no genes; first at line(s) 21, 189, 295, 297, 487	new
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		3		gene sets with no genes; first at line(s) 1915, 2825, 3501	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		2		gene sets with no genes; first at line(s) 2914, 3606	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_October_01_2026_symbol.gmt		300		gene sets with no genes; first at line(s) 51, 52, 53, 54, 55	standing
+October_01_2026	content	unique_ids	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_October_01_2026_symbol.gmt		300		50 IDs appear more than once, e.g. HALLMARK_GLYCOLYSIS, HALLMARK_P53_PATHWAY, HALLMARK_KRAS_SIGNALING_DN, HALLMARK_COMPLEMENT, HALLMARK_MYOGENESIS	standing
+October_01_2026	technical	file_not_empty	FAIL	Human/symbol/Pathways/Human_HumanCyc_October_01_2026_symbol.gmt				file is empty	new
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_MSigdb_October_01_2026_symbol.gmt		2928		gene sets with no genes; first at line(s) 1, 2, 3, 4, 5	standing
+October_01_2026	content	unique_ids	FAIL	Human/symbol/Pathways/Human_MSigdb_October_01_2026_symbol.gmt		2928		488 IDs appear more than once, e.g. BIOCARTA_P53HYPOXIA_PATHWAY, BIOCARTA_GATA3_PATHWAY, BIOCARTA_FMLP_PATHWAY, PID_UPA_UPAR_PATHWAY, PID_GMCSF_PATHWAY	standing
+October_01_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_October_01_2026_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+October_01_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_October_01_2026_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_October_01_2026_symbol.gmt		154		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Panther_October_01_2026_symbol.gmt		4		gene sets with no genes; first at line(s) 30, 71, 72, 124	new
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_October_01_2026_symbol.gmt		2		gene sets with no genes; first at line(s) 432, 677	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_October_01_2026_symbol.gmt		7		gene sets with no genes; first at line(s) 16, 214, 614, 1000, 1974	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_October_01_2026_symbol.gmt		2		gene sets with no genes; first at line(s) 134, 954	standing
+October_01_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_October_01_2026_symbol.gmt		787		gene sets with no genes; first at line(s) 48, 232, 242, 393, 394	standing
+October_01_2026	content	unique_ids	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_October_01_2026_symbol.gmt		784		392 IDs appear more than once, e.g. CBX7_TARGET_GENES, GLI1_TARGET_GENES, E2F2_TARGET_GENES, FOXR2_TARGET_GENES, SUPT16H_TARGET_GENES	standing
+October_01_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	18.58	5.0	968 of 5210 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+October_01_2026	content	genes_kept	FAIL	Human_GO_bp_with_GO_iea_symbol.gmt	entrezgene	12.11	5.0	2028 of 16749 protein-coding genes of the entrezgene file are missing, e.g. A3GALT2, AAAS, AADAT, ABAT, ABCB11	new
+October_01_2026	content	genes_kept	FAIL	Human_GO_bp_with_GO_iea_symbol.gmt	uniprot	12.04	5.0	2030 of 16866 protein-coding genes of the uniprot file are missing, e.g. A3GALT2, AAAS, AADAT, ABAT, ABCB11	new
+October_01_2026	content	genes_kept	FAIL	Human_GO_cc_no_GO_iea_symbol.gmt	entrezgene	6.02	5.0	1041 of 17289 protein-coding genes of the entrezgene file are missing, e.g. AADACL3, AADACL4, ABCB1, ABCD4, ABHD16B	new
+October_01_2026	content	genes_kept	FAIL	Human_GO_cc_no_GO_iea_symbol.gmt	uniprot	6.03	5.0	1049 of 17401 protein-coding genes of the uniprot file are missing, e.g. AADACL3, AADACL4, ABCB1, ABCD4, ABHD16B	new
+October_01_2026	content	genes_kept	FAIL	Human_IOB_October_01_2026_symbol.gmt	entrezgene	21.1	5.0	249 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+October_01_2026	content	genes_kept	FAIL	Human_NetPath_October_01_2026_symbol.gmt	entrezgene	21.51	5.0	248 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+October_01_2026	content	genes_kept	FAIL	Human_PFOCR_October_01_2026_symbol.gmt	entrezgene	17.0	5.0	2422 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+October_01_2026	content	genes_kept	FAIL	Human_WikiPathways_October_01_2026_symbol.gmt	entrezgene	18.29	5.0	1595 of 8721 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ABLIM1, ACAA1	standing
+October_01_2026	drift	median_size_change	WARN		GOBP with_GO_iea	-14.29	-1.00..1.00	7 -> 6 vs last release (2026-09-14 00:00:00)	standing
+October_01_2026	drift	median_size_change	WARN		IOB	4.35	-1.00..1.00	23 -> 24 vs last release (2026-09-14 00:00:00)	new
+October_01_2026	drift	median_size_change	WARN		PANTHER PATHWAY	-6.25	-1.00..1.00	16 -> 15 vs last release (2026-09-14 00:00:00)	new
+October_01_2026	technical	source_present	FAIL		HUMANCYC			in the last release (2026-09-14 00:00:00) but missing now	new
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/DiseasePhenotypes/Human_DiseasePhenotypes_symbol.gmt		452		gene sets with no genes; first at line(s) 42, 79, 88, 96, 109	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt				file is empty	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_approved_symbol.gmt				file is empty	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_experimental_symbol.gmt				file is empty	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_illicit_symbol.gmt				file is empty	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_nutraceutical_symbol.gmt				file is empty	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/DrugTargets/Human_DrugBank_withdrawn_symbol.gmt				file is empty	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_November_01_2026_symbol.gmt		291		gene sets with no genes; first at line(s) 32, 81, 84, 137, 146	new
+November_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_no_GO_iea_November_01_2026_symbol.gmt		1276		1276 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0071870	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_November_01_2026_symbol.gmt		6		gene sets with no genes; first at line(s) 2368, 18636, 18695, 18955, 19389	standing
+November_01_2026	content	unique_ids	FAIL	Human/symbol/GO/Human_GOALL_with_GO_iea_November_01_2026_symbol.gmt		1321		1321 IDs appear more than once, e.g. GO:0010498, GO:0045727, GO:0070050, GO:0086021, GO:0031989	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_no_GO_iea_symbol.gmt		287		gene sets with no genes; first at line(s) 32, 81, 84, 137, 146	new
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_bp_with_GO_iea_symbol.gmt		1		gene sets with no genes; first at line(s) 2368	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_no_GO_iea_symbol.gmt		4		gene sets with no genes; first at line(s) 2819, 3341, 3448, 3495	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/GO/Human_GO_mf_with_GO_iea_symbol.gmt		5		gene sets with no genes; first at line(s) 2861, 2920, 3180, 3614, 4995	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_November_01_2026_symbol.gmt		300		gene sets with no genes; first at line(s) 51, 52, 53, 54, 55	standing
+November_01_2026	content	unique_ids	FAIL	Human/symbol/Pathways/Human_Hallmark_MSigdb_November_01_2026_symbol.gmt		300		50 IDs appear more than once, e.g. HALLMARK_GLYCOLYSIS, HALLMARK_P53_PATHWAY, HALLMARK_KRAS_SIGNALING_DN, HALLMARK_COMPLEMENT, HALLMARK_MYOGENESIS	standing
+November_01_2026	technical	file_not_empty	FAIL	Human/symbol/Pathways/Human_HumanCyc_November_01_2026_symbol.gmt				file is empty	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_MSigdb_November_01_2026_symbol.gmt		2928		gene sets with no genes; first at line(s) 1, 2, 3, 4, 5	standing
+November_01_2026	content	unique_ids	FAIL	Human/symbol/Pathways/Human_MSigdb_November_01_2026_symbol.gmt		2928		488 IDs appear more than once, e.g. BIOCARTA_P53HYPOXIA_PATHWAY, BIOCARTA_GATA3_PATHWAY, BIOCARTA_FMLP_PATHWAY, PID_UPA_UPAR_PATHWAY, PID_GMCSF_PATHWAY	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_NetPath_November_01_2026_symbol.gmt		2		gene sets with no genes; first at line(s) 8, 9	new
+November_01_2026	technical	three_fields	FAIL	Human/symbol/Pathways/Human_PFOCR_November_01_2026_symbol.gmt		1		lines with fewer than 3 tab-separated fields; first at line(s) 25556	standing
+November_01_2026	technical	name_format	FAIL	Human/symbol/Pathways/Human_PFOCR_November_01_2026_symbol.gmt		55905		names not NAME%SOURCE%ID; first at line(s) 1, 2, 3, 4, 5	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_PFOCR_November_01_2026_symbol.gmt		154		gene sets with no genes; first at line(s) 12, 445, 629, 678, 1393	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Panther_November_01_2026_symbol.gmt		1		gene sets with no genes; first at line(s) 147	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Pathbank_November_01_2026_symbol.gmt		14		gene sets with no genes; first at line(s) 582, 919, 920, 921, 922	new
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_Reactome_November_01_2026_symbol.gmt		7		gene sets with no genes; first at line(s) 22, 117, 208, 439, 1199	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/Pathways/Human_WikiPathways_November_01_2026_symbol.gmt		2		gene sets with no genes; first at line(s) 472, 702	standing
+November_01_2026	content	no_empty_sets	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_November_01_2026_symbol.gmt		787		gene sets with no genes; first at line(s) 48, 232, 242, 393, 394	standing
+November_01_2026	content	unique_ids	FAIL	Human/symbol/TranscriptionFactors/Human_TranscriptionFactors_MSigdb_November_01_2026_symbol.gmt		784		392 IDs appear more than once, e.g. CBX7_TARGET_GENES, GLI1_TARGET_GENES, E2F2_TARGET_GENES, FOXR2_TARGET_GENES, SUPT16H_TARGET_GENES	standing
+November_01_2026	content	genes_kept	FAIL	Human_DiseasePhenotypes_symbol.gmt	entrezgene	18.58	5.0	968 of 5210 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA12, ABCA7, ABHD16A, ABL1	standing
+November_01_2026	content	genes_kept	FAIL	Human_GO_bp_no_GO_iea_symbol.gmt	entrezgene	12.0	5.0	1947 of 16226 protein-coding genes of the entrezgene file are missing, e.g. A2ML1, ABCA4, ABCA7, ABCC3, ABCC4	new
+November_01_2026	content	genes_kept	FAIL	Human_GO_bp_no_GO_iea_symbol.gmt	uniprot	11.98	5.0	1955 of 16322 protein-coding genes of the uniprot file are missing, e.g. A2ML1, ABCA4, ABCA7, ABCC3, ABCC4	new
+November_01_2026	content	genes_kept	FAIL	Human_IOB_November_01_2026_symbol.gmt	entrezgene	21.1	5.0	249 of 1180 protein-coding genes of the entrezgene file are missing, e.g. ABI1, ABL1, ACP1, ACTB, AFAP1L2	standing
+November_01_2026	content	genes_kept	FAIL	Human_NetPath_November_01_2026_symbol.gmt	entrezgene	22.38	5.0	258 of 1153 protein-coding genes of the entrezgene file are missing, e.g. ABL1, ACBD6, ACP1, ACTB, AFAP1L2	standing
+November_01_2026	content	genes_kept	FAIL	Human_PFOCR_November_01_2026_symbol.gmt	entrezgene	17.0	5.0	2422 of 14247 protein-coding genes of the entrezgene file are missing, e.g. AARD, ABCA12, ABCA7, ABCC4, ABCD1	standing
+November_01_2026	content	genes_kept	FAIL	Human_WikiPathways_November_01_2026_symbol.gmt	entrezgene	18.28	5.0	1594 of 8721 protein-coding genes of the entrezgene file are missing, e.g. ABCC4, ABI1, ABL1, ABLIM1, ACAA1	standing
+November_01_2026	content	genes_kept	FAIL	Human_TranscriptionFactors_MSigdb_November_01_2026_symbol.gmt	uniprot	8.2	5.0	732 of 8924 protein-coding genes of the uniprot file are missing, e.g. AARS2, ABHD13, ABHD6, ACOX3, ACP4	new
+November_01_2026	drift	median_size_change	WARN		GOBP no_GO_iea	-16.67	-1.00..1.00	6 -> 5 vs last release (2026-10-01 00:00:00)	new
+November_01_2026	drift	median_size_change	WARN		GOBP with_GO_iea	16.67	-1.00..1.00	6 -> 7 vs last release (2026-10-01 00:00:00)	new
+November_01_2026	drift	median_size_change	WARN		NETPATH	-4.88	-1.00..1.00	41 -> 39 vs last release (2026-10-01 00:00:00)	new
+November_01_2026	drift	median_size_change	WARN		PANTHER PATHWAY	6.67	-1.00..1.00	15 -> 16 vs last release (2026-10-01 00:00:00)	new

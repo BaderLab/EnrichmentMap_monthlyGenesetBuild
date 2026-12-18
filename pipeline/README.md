@@ -92,8 +92,9 @@ finished. Rerunning after the fix ran only the Panther job.
 - Scope (agreed with Ruth, Dec 2026): the pipeline runs next to the legacy build. GO is fully ported. The
   other sources are downloaded here but still parsed by the legacy Java/Perl tools (`*_legacy` in
   `sources.yaml`). Porting them, and woodchuck conversion, is future work.
-- Night jobs (`scripts/nightly_archive.sh` on the build server's VM): `release_history`, false alarms of the
-  release checks, decay of HumanCyc / DrugBank / NetPath / MSigDB, the published legacy GO file for Aim 3.3.
+- Night jobs ran on 16-17 December 2026 (`release_history`, the mirror, false alarms, decay). Results and the
+  genes lost in the published symbol files: `docs/wiki/Modular-Build-and-Change-Tracking.md`, section 12.
+- Aim 1.1 build-log audit (needs the logs) and the EnrichmentMap themes of Aim 3.3 (needs Cytoscape).
 - Note: Ensembl 116 keeps human-rat pairs only in the human Compara dump and human-mouse pairs only in the
   mouse dump, so `orthology_benchmark.py` reads both.
 - Caveats: the archived GO files are the GO Consortium copies of the EBI GOA files the live build downloads.
